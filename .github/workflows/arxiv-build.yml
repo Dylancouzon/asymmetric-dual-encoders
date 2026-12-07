@@ -1,0 +1,53 @@
+# Builds the manuscript the way arXiv does: pdflatex on paper.tex plus figures/.
+# The staged folder is uploaded as an artifact, ready to tar and submit.
+name: arXiv build check
+
+on:
+  push:
+    paths:
+      - "m15/latex/**"
+      - "m15/figures/manuscript/**"
+      - ".github/workflows/arxiv-build.yml"
+  pull_request:
+    paths:
+      - "m15/latex/**"
+      - "m15/figures/manuscript/**"
+      - ".github/workflows/arxiv-build.yml"
+  workflow_dispatch:
+
+jobs:
+  pdflatex:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stage the arXiv upload
+        run: |
+          mkdir -p arxiv/figures
+          cp m15/latex/paper.tex arxiv/
+          cp m15/figures/manuscript/*.png arxiv/figures/
+
+      - name: Build with pdflatex
+        working-directory: arxiv
+        run: |
+          pdflatex -interaction=nonstopmode -halt-on-error paper.tex
+          pdflatex -interaction=nonstopmode -halt-on-error paper.tex
+          pdflatex --version | head -1
+
+      - name: Fail on dropped characters or missing references
+        working-directory: arxiv
+        run: |
+          if grep -E "Missing character|Reference .* undefined|Citation .* undefined" paper.log; then
+            echo "pdflatex dropped characters or left references undefined"; exit 1
+          fi
+          pdfinfo paper.pdf 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arxiv-source-and-pdf
+          path: |
+            arxiv/paper.tex
+            arxiv/figures/
+            arxiv/paper.pdf
+            arxiv/paper.log
