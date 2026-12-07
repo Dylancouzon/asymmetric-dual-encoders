@@ -15,7 +15,7 @@ title_line, body = source.split("\n", 1)
 title = title_line.removeprefix("# ")
 roster = json.loads(Path("../AUTHORS.json").read_text())
 names = [author["name"] for author in roster["authors"]]
-byline = ", ".join(names[:-1]) + ", and " + names[-1] + ". " + roster["affiliation"] + "."
+byline = ", ".join(names[:-1]) + ", and " + names[-1]
 metadata = {"title": title, "author": byline, "lang": "en", "secnumdepth": 0}
 header = "\n".join(f"{name}: {json.dumps(value)}" for name, value in metadata.items())
 
@@ -45,10 +45,40 @@ pandoc paper.md --standalone --from markdown+tex_math_dollars+pipe_tables --to l
   -V colorlinks=true -o paper.tex
 
 python3 - <<'PY'
+import json
+import re
+import sys
 from pathlib import Path
 
 paper = Path("paper.tex")
 text = paper.read_text()
+roster = json.loads(Path("../AUTHORS.json").read_text())
+
+
+def tex(value):
+    special = {"\\": r"\textbackslash{}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}"}
+    return "".join(special.get(c, "\\" + c if c in "&%$#_{}" else c) for c in value)
+
+
+authors = roster["authors"]
+if not authors:
+    sys.exit("AUTHORS.json lists no authors")
+users = []
+for author in authors:
+    user, at, domain = author["email"].partition("@")
+    if not (at and user and domain) or "@" in domain:
+        sys.exit(f"Bad email for {author['name']}: {author['email']!r}")
+    users.append((user, domain))
+if len({domain for _, domain in users}) != 1:
+    sys.exit("The byline groups emails under one domain, but AUTHORS.json has several")
+names = r" \quad ".join(tex(author["name"]) for author in authors)
+emails = r"\{" + ", ".join(tex(user) for user, _ in users) + r"\}@" + tex(users[0][1])
+byline = (r"\author{" + names + r"\\[1ex]" + tex(roster["affiliation"])
+          + r"\\[0.5ex]{\small\texttt{" + emails + "}}}")
+# Pandoc may wrap a long author list over several lines, so match up to the closing brace.
+text, count = re.subn(r"\\author\{[^{}]*\}", lambda _: byline, text, count=1)
+if count != 1:
+    sys.exit("Could not find the author line in paper.tex")
 text = text.replace(
     r"\begin{document}",
     "\n".join((r"\usepackage{float,needspace}", r"\widowpenalty=10000",

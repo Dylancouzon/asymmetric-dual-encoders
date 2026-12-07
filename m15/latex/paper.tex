@@ -41,8 +41,6 @@
   \KOMAoptions{parskip=half}}
 \makeatother
 \usepackage{longtable,booktabs,array}
-\usepackage{caption}
-\captionsetup[table]{skip=6pt}
 \newcounter{none} % for unnumbered tables
 \usepackage{calc} % for calculating minipage widths
 % Correct order of tables after \paragraph or \subparagraph
@@ -88,7 +86,7 @@
 \makeatother
 \hypersetup{
   pdftitle={Constella: Reducing the Cost of Dense Retrieval on a Frozen Index},
-  pdfauthor={Dylan Couzon, Evgeniya Sukhodolskaya, and Kumar Shivendu. Qdrant.},
+  pdfauthor={Dylan Couzon, Evgeniya Sukhodolskaya, and Kumar Shivendu},
   pdflang={en},
   colorlinks=true,
   linkcolor={Maroon},
@@ -99,8 +97,7 @@
 
 \title{Constella: Reducing the Cost of Dense Retrieval on a Frozen
 Index}
-\author{Dylan Couzon, Evgeniya Sukhodolskaya, and Kumar Shivendu.
-Qdrant.}
+\author{Dylan Couzon \quad Evgeniya Sukhodolskaya \quad Kumar Shivendu\\[1ex]Qdrant\\[0.5ex]{\small\texttt{\{dylan.couzon, jenny, kumar.shivendu\}@qdrant.com}}}
 \date{}
 
 \usepackage{float,needspace}
@@ -194,6 +191,12 @@ query and document distributions affect approximate retrieval {[}11,
 fully trained replacements evaluated on Stella's index. The exploratory
 graph study covered three workloads in Qdrant with a single graph
 configuration.
+
+We call a result registered when its datasets, metric and analysis were
+committed to the repository before the run {[}17{]}. Some registered
+tests also fixed a decision rule in advance, such as the threshold Nano
+had to clear against bge-small. Results without a decision rule are
+descriptive: they report a measurement but cannot confirm a claim.
 
 \subsection{2. Which teachers yield the strongest
 replacements?}\label{which-teachers-yield-the-strongest-replacements}
@@ -876,24 +879,30 @@ pooling test}.
 pooling recheck}.
 
 {[}2{]}
-\href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/results/m20_beir15_run.json}{Broad
-descriptive BEIR-15 aggregate.}
+\href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/results/m20_beir15_run.json}{BEIR-15
+results for all systems.}
 
-{[}3{]} \href{https://arxiv.org/abs/2306.11550}{Wang and Lyu. Query
-Encoder Distillation via Embedding Alignment is a Strong Baseline Method
-to Boost Dense Retriever Online Efficiency. 2023.}
+{[}3{]} \href{https://arxiv.org/abs/2306.11550}{Yuxuan Wang and Hong
+Lyu. Query Encoder Distillation via Embedding Alignment is a Strong
+Baseline Method to Boost Dense Retriever Online Efficiency. Fourth
+Workshop on Simple and Efficient Natural Language Processing
+(SustaiNLP), pages 290--298, 2023.}
 
-{[}4{]} \href{https://arxiv.org/abs/2301.12005}{Kim et al.~EmbedDistill:
-A Geometric Knowledge Distillation for Information Retrieval. 2023.}
+{[}4{]} \href{https://arxiv.org/abs/2301.12005}{Seungyeon Kim, Ankit
+Singh Rawat, Manzil Zaheer, et al.~EmbedDistill: A Geometric Knowledge
+Distillation for Information Retrieval. arXiv:2301.12005, 2023.}
 
-{[}5{]} \href{https://arxiv.org/abs/2509.12539}{Vujanic and Rueckstiess.
-LEAF: Knowledge Distillation of Text Embedding Models with
-Teacher-Aligned Representations.}
+{[}5{]} \href{https://arxiv.org/abs/2509.12539}{Robin Vujanic and Thomas
+Rueckstiess. LEAF: Knowledge Distillation of Text Embedding Models with
+Teacher-Aligned Representations. arXiv:2509.12539, 2025.}
 
-{[}6{]} \href{https://github.com/MinishLab/model2vec}{MinishLab.
-Model2Vec.}
+{[}6{]} \href{https://github.com/MinishLab/model2vec}{Stephan Tulkens
+and Thomas van Dongen. Model2Vec: Fast State-of-the-Art Static
+Embeddings. Software, 2024. doi:10.5281/zenodo.17270888.}
 
-{[}7{]} \href{https://github.com/stephantul/pynife}{Tulkens. pyNIFE.}
+{[}7{]} \href{https://github.com/stephantul/pynife}{Stéphan Tulkens.
+pyNIFE: Nearly Inference Free Embeddings in Python. Software, 2025.
+doi:10.5281/zenodo.17512919.}
 
 {[}8{]} Released model artifacts.
 \href{https://huggingface.co/Qdrant/constella-zero}{Constella Zero},
@@ -904,29 +913,40 @@ document encoder}.
 inference implementation}.
 
 {[}9{]}
-\href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/results/m15_e1_latency.json}{Registered
-query-encoding timing receipt.}
+\href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/results/m15_e1_latency.json}{Query-encoding
+timing results.}
 
-{[}10{]} \href{https://arxiv.org/abs/1603.09320}{Malkov and Yashunin.
-Efficient and Robust Approximate Nearest Neighbor Search Using
-Hierarchical Navigable Small World Graphs.}
+{[}10{]} \href{https://arxiv.org/abs/1603.09320}{Yury A. Malkov and D.
+A. Yashunin. Efficient and Robust Approximate Nearest Neighbor Search
+Using Hierarchical Navigable Small World Graphs. IEEE Transactions on
+Pattern Analysis and Machine Intelligence, 42(4):824--836, 2020.}
 
-{[}11{]} \href{https://arxiv.org/abs/2211.12850}{Jaiswal et
-al.~OOD-DiskANN: Efficient and Scalable Graph ANNS for
-Out-of-Distribution Queries.}
+{[}11{]} \href{https://arxiv.org/abs/2211.12850}{Shikhar Jaiswal,
+Ravishankar Krishnaswamy, Ankit Garg, Harsha Vardhan Simhadri, and
+Sheshansh Agrawal. OOD-DiskANN: Efficient and Scalable Graph ANNS for
+Out-of-Distribution Queries. arXiv:2211.12850, 2022.}
 
-{[}12{]} \href{https://www.vldb.org/pvldb/vol17/p2735-chen.pdf}{Chen et
-al.~RoarGraph: A Projected Bipartite Graph for Efficient Cross-Modal
-Approximate Nearest Neighbor Search. PVLDB, 2024.}
+{[}12{]} \href{https://www.vldb.org/pvldb/vol17/p2735-chen.pdf}{Meng
+Chen, Kai Zhang, Zhenying He, Yinan Jing, and X. Sean Wang. RoarGraph: A
+Projected Bipartite Graph for Efficient Cross-Modal Approximate Nearest
+Neighbor Search. PVLDB, 17(11):2735--2749, 2024.}
 
-{[}13{]} \href{https://github.com/beir-cellar/beir}{BEIR benchmark and
-evaluation software.}
+{[}13{]} Nandan Thakur, Nils Reimers, Andreas Rücklé, Abhishek
+Srivastava, and Iryna Gurevych. BEIR: A Heterogenous Benchmark for
+Zero-shot Evaluation of Information Retrieval Models. NeurIPS Datasets
+and Benchmarks Track, 2021.
+\href{https://arxiv.org/abs/2104.08663}{Paper} and
+\href{https://github.com/beir-cellar/beir}{evaluation software}.
 
-{[}14{]}
+{[}14{]} Dun Zhang, Jiacheng Li, Ziyang Zeng, and Fulong Wang. Jasper
+and Stella: Distillation of SOTA Embedding Models.
+\href{https://arxiv.org/abs/2412.19048}{arXiv:2412.19048}, 2024.
 \href{https://huggingface.co/NovaSearch/stella_en_400M_v5/tree/ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20}{Stella-en-400M-v5
 model card and exact revision.}
 
-{[}15{]}
+{[}15{]} Shitao Xiao, Zheng Liu, Peitian Zhang, et al.~C-Pack: Packed
+Resources for General Chinese Embeddings. SIGIR, 2024.
+\href{https://arxiv.org/abs/2309.07597}{arXiv:2309.07597}.
 \href{https://huggingface.co/BAAI/bge-small-en-v1.5}{bge-small-en-v1.5
 model card.}
 
@@ -937,6 +957,8 @@ model card.}
 1.19.1 release notes.}
 
 {[}17{]} Registered comparisons and held-out evaluation.
+\href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/39c9b547dc5c1aecd3aa6991eb9e9b57d54df9c9/m15/MEASUREMENTS.md}{Measurement
+plan for §2 and the search experiments}.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/m15/PAPER.md\#appendix-a-registered-evaluations}{Complete
 results}.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/1ee3760def23365864781df537460f30a42863d0/m10/final_run_registry.json}{Nano
@@ -949,23 +971,22 @@ registration}.
 encoder benchmarks}.
 
 {[}18{]}
-\href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/results/m15_e5_oracle.json}{Published
-registered routing aggregate, including its dataset membership and
-always-Stella reference.}
+\href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/results/m15_e5_oracle.json}{Routing
+results, including dataset membership and the always-Stella reference.}
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/540e2bb089a30c83225156945a76b1537beedcd3/results/m15_e6_router.json}{Query-text
 routing results}.
 
 {[}19{]} Matched Zero and Qdrant BM25 benchmark.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/964d3b164b037d87cd5ed816ff35890505cb5c76/results/m15_bm25_zero_msmarco1m.json}{Benchmark
-receipt} and
+results} and
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/964d3b164b037d87cd5ed816ff35890505cb5c76/m15src/bm25_zero_msmarco1m.py}{benchmark
 runner}.
 
 {[}20{]} Qdrant Edge throughput on Natural Questions.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/02b49de2ae04e4012d5219782433a7d539b27103/results/m15_talk_throughput_nq_gcp-c4-standard-8-warm_e2e.json}{Warm-cache
-receipt}.
+results}.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/02b49de2ae04e4012d5219782433a7d539b27103/results/m15_talk_throughput_nq_gcp-c4-standard-8-cold_e2e.json}{Unprimed-cache
-receipt}.
+results}.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/02b49de2ae04e4012d5219782433a7d539b27103/results/m15_talk_edge_nq.json}{Natural
 Questions search sweep}.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/02b49de2ae04e4012d5219782433a7d539b27103/m15/MEASUREMENTS.md\#L746-L772}{Benchmark
