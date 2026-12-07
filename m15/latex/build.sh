@@ -85,6 +85,8 @@ text = text.replace(
                r"\clubpenalty=10000", r"\begin{document}")),
 )
 text = text.replace(r"\begin{figure}", r"\begin{figure}[H]")
+# pdflatex, which arXiv uses, has no Unicode minus sign.
+text = text.replace("\u2212", r"\ensuremath{-}")
 text = text.replace(
     r"\subsection{Appendix B.",
     "\n".join((r"\setcounter{figure}{0}", r"\renewcommand{\thefigure}{B\arabic{figure}}",

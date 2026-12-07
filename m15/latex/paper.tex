@@ -729,7 +729,7 @@ backbone {[}1, 15{]}. An exact rerun requires recovering or
 reconstructing the cleaned fitting-query list and verifying it against
 the recorded hash {[}1{]}. Across the 26 models in the exploratory
 lookup-table comparison, Spearman's rank correlation was +0.09 (95\%
-interval −0.39 to +0.52) {[}1{]}.
+interval \ensuremath{-}0.39 to +0.52) {[}1{]}.
 
 Full training. Zero ran 16,000 steps of alignment and teacher-score
 matching at batch 512, then 2,500 contrastive steps with 32,768 bank
@@ -830,9 +830,9 @@ We evaluated eight systems once on FEVER, DBpedia-entity, and the
 Android and English CQADupStack forums. The descriptive contrasts
 exclude FEVER because Stella and Zero had seen it during training. We
 gave half the weight to DBpedia-entity and a quarter to each forum. Nano
-scored 0.0032 nDCG@10 above bge-small (95\% interval −0.0069 to +0.0134)
-and 0.0389 below LEAF (−0.0488 to −0.0290). Weighting each query equally
-put Nano 0.0121 below bge-small (−0.0219 to −0.0024) {[}17{]}.
+scored 0.0032 nDCG@10 above bge-small (95\% interval \ensuremath{-}0.0069 to +0.0134)
+and 0.0389 below LEAF (\ensuremath{-}0.0488 to \ensuremath{-}0.0290). Weighting each query equally
+put Nano 0.0121 below bge-small (\ensuremath{-}0.0219 to \ensuremath{-}0.0024) {[}17{]}.
 
 Zero's registered six-dataset gain over BM25 was 0.0165 nDCG@10 (raw
 95\% interval +0.0017 to +0.0311). Superiority remained unresolved
