@@ -861,3 +861,9 @@ E26 asks whether teacher anisotropy explains the spread, and whether centering h
   towers. Neither reading is causal: towers differ in many ways at once.
 - Script `m15src/m15_1_isotropy.py`; receipts `work/m15_1/<tower>.json`; result
   `results/m15_1_isotropy.json`. Time cap: one Mac night.
+- **Amendment (2026-12-11, post hoc, after six towers were scored).** Full query centering raised
+  every anisotropic table on the first six towers. One variant is added: `table_calibrated` serves
+  `P - (1 - s) * mu`, where `s` is the slope of the table's centered vectors on the teacher's over the
+  20,000 fit queries (no relevance labels). It keeps the share of the mean the table would have if its
+  centered part were not shrunk. Towers scored before this amendment are rescored from cache so all
+  26 carry it. Report it as a post-hoc variant.
