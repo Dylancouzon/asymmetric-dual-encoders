@@ -173,11 +173,6 @@ def one(name):
     rec = {"name": name, "lambda": lam, "solve": solve, "dim": int(Y.shape[1]),
            "query_mean_sq_norm": float(mu @ mu), "query_spectrum": spectrum(Y, mu),
            "fit_fidelity": fidelity(P_fit, Y[idx], mu), "sets": {}, "published": published(name)}
-    # Shrinkage of the table's centered part along the teacher's, from fit queries only (no labels).
-    # The table carries about s*(q - mu) plus all of mu, so serving (P - mu) + s*mu rescales the two
-    # parts back to the teacher's proportions: alpha = 1 - s.
-    shrink = float(np.sum((P_fit - mu) * (Y[idx] - mu)) / np.sum((Y[idx] - mu) ** 2))
-    rec["shrink_s"] = shrink
     del P_fit
     for ds in SETS:
         data = load_public(ds)
@@ -193,7 +188,6 @@ def one(name):
             "teacher": (Q, D), "teacher_qcenter": (unit(Q - mu), D),
             "table": (P, D), "table_qcenter50": (unit(P - 0.5 * mu), D),
             "table_qcenter": (unit(P - mu), D),
-            "table_calibrated": (unit(P - (1 - shrink) * mu), D),
             "teacher_bothcenter": (unit(Q - mu), Dc), "table_bothcenter": (unit(P - mu), Dc)}
         perq = {v: t.score(q, args[0], d, args[1], args[2]) for v, (q, d) in variants.items()}
         rec["sets"][ds] = {
@@ -229,7 +223,7 @@ def spearman(a, b):
 
 
 def assemble():
-    rows = {p.stem: json.loads(p.read_text()) for p in sorted(OUT.glob("*.json"))}
+    rows = {p.stem: json.loads(p.read_text()) for p in sorted(OUT.glob("*.json")) if not p.stem.startswith("fit_")}
     m4 = lambda r, v: float(np.mean([r["sets"][s]["ndcg10"][v] for s in SETS]))
     m4f = lambda r, k, f: float(np.mean([r["sets"][s][k][f] for s in SETS]))
     m4x = lambda r, k: float(np.mean([r["sets"][s][k] for s in SETS]))
@@ -238,10 +232,10 @@ def assemble():
         pub = r["published"]
         table[n] = {
             "dim": r["dim"], "lambda": r["lambda"],
-            "shrink_s": r.get("shrink_s"), "teacher4": m4(r, "teacher"), "table4": m4(r, "table"),
+            "teacher4": m4(r, "teacher"), "table4": m4(r, "table"),
             "table4_published": float(np.mean([pub["table"][s] for s in SETS])) if pub else None,
             "retention4": m4(r, "table") / m4(r, "teacher"),
-            **{f"{v}4": m4(r, v) for v in ("teacher_qcenter", "table_qcenter50", "table_qcenter", "table_calibrated",
+            **{f"{v}4": m4(r, v) for v in ("teacher_qcenter", "table_qcenter50", "table_qcenter",
                                             "teacher_bothcenter", "table_bothcenter")},
             "query_mean_sq_norm": r["query_mean_sq_norm"],
             "doc_mean_sq_norm4": m4x(r, "doc_mean_sq_norm"),
@@ -259,13 +253,13 @@ def assemble():
     col = lambda k: [table[n][k] for n in names]
     predictors = ("query_mean_sq_norm", "doc_mean_sq_norm4", "query_pr_over_dim", "query_top1_share",
                   "fit_raw_cos", "fit_centered_cos", "fit_centered_r2", "eval_raw_cos4",
-                  "eval_centered_cos4", "score_corr4", "hub_share_table4", "shrink_s", "teacher4",
+                  "eval_centered_cos4", "score_corr4", "hub_share_table4", "teacher4",
                   "dim")
     corr = {p: {o: spearman(col(p), col(o)) for o in ("table4", "retention4")} for p in predictors}
     centering = {v: {"mean_delta_vs_table4": float(np.mean([table[n][f"{v}4"] - table[n]["table4"]
                                                              for n in names])),
                      "towers_improved": int(sum(table[n][f"{v}4"] > table[n]["table4"] for n in names))}
-                 for v in ("table_qcenter50", "table_qcenter", "table_calibrated", "table_bothcenter")}
+                 for v in ("table_qcenter50", "table_qcenter", "table_bothcenter")}
     blob = {"status": "EXPLORATORY", "milestone": "M15.1", "sets": list(SETS), "n_towers": len(names),
             "towers": table, "spearman_vs_outcome": corr, "centering_effect": centering,
             "receipts": {n: str((OUT / f"{n}.json").relative_to(REPO)) for n in names}}
