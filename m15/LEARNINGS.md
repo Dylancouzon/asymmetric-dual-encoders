@@ -458,6 +458,14 @@ Historical renumbering is in [ROADMAP.md](../ROADMAP.md). Earlier documents reta
 
 L04/L05/L08/L09 offer a construction-focused alternative paper. L21 offers a narrowly scoped patch case study, but relevance evidence is not ready. L28/L29 would make a useful engineering article rather than strengthen this paper's central research claim. Do not discard these merely because they are not in the selected manuscript.
 
+### L49. A fitted table inherits the teacher's mean query vector in full but shrinks the rest; centering at serve time recovers part of the loss
+
+- **Observation:** On eight towers, subtracting the teacher's mean query vector from each table query vector and renormalizing raised four-set nDCG@10 on all eight (mean +0.042; +0.002 on isotropic minilm-l6, +0.056 to +0.072 on the most anisotropic). Centering the teacher lowered every teacher. Table rankings gave about twice the teacher's share of top-10 slots to the most frequent 1% of documents. Centered cosine fidelity tracked table quality (Spearman +0.86); raw cosine ran the other way (-0.62), which explains why the paper's raw-similarity predictor failed.
+- **Decision:** Owner stopped the sweep at eight of 26 towers (2026-12-11): the effect is consistent and the goal was the learning. Fit-time centering is a no-op for this ridge (algebra, 1e-14 check), so only serve-time centering matters.
+- **Evidence:** C34, MEASUREMENTS E26, `results/m15_1_isotropy.json`.
+- **Strength/reach:** Exploratory, eight towers up to 768 dimensions, four of six sets; Stella and released Zero untested; three towers' tables did not reproduce E8x (0.027-0.049 low, cause open), though their centered scores still exceed the published tables.
+- **Use:** Paper Section 2 can name a mechanism for "teacher quality does not predict table quality" and state centering as a cheap serve-time fix, labelled exploratory.
+
 ## Work that could materially strengthen a claim
 
 1. **Native precision remedy:** measure supported magnitude-preserving query precision, quality/recovery and total cost together, accounting for collection rebuild/graph variation. Strengthens L11's production applicability; no full retraining needed.

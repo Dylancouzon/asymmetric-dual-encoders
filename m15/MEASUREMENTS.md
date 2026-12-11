@@ -867,3 +867,4 @@ E26 asks whether teacher anisotropy explains the spread, and whether centering h
   20,000 fit queries (no relevance labels). It keeps the share of the mean the table would have if its
   centered part were not shrunk. Towers scored before this amendment are rescored from cache so all
   26 carry it. Report it as a post-hoc variant.
+- **Closed early (2026-12-11, owner).** Dylan stopped the sweep at eight towers: the effect was consistent and the goal was the learning. The calibrated variant was never scored and is removed from the script; the six towers that hit MPS memory limits, the 12 larger towers, Stella and released Zero were not run. Result: `results/m15_1_isotropy.json`, card C34, LEARNINGS L49.

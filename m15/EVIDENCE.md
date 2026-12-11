@@ -999,3 +999,34 @@ Corpus: 2.4e+17 FLOPs, mean 109 tokens per passage (Stella document path, trunca
 Query vector, first values: 0.018, -0.002, -0.053.
 
 **Cannot show.** One hand-picked query; it says nothing about average quality.
+
+## C34. Teacher anisotropy and query centering
+
+**Label:** exploratory (E26 / M15.1, pre-specified 2026-12-11; stopped at 8 of 26 towers by owner). **Source:** `results/m15_1_isotropy.json`, receipts `work/m15_1/`
+
+**Claim.** Subtracting the teacher's mean query vector from a fitted table's query vector, then renormalizing, raised the table on all 8 towers (mean +0.042 nDCG@10); the gain grows with the mean's size. Centering the teacher itself lowered every teacher. Centered fidelity tracks table quality; raw cosine runs the other way.
+
+| tower | mean sq. norm | teacher | table | published table | centered table | table change | teacher change | raw cos | centered cos |
+|---|---|---|---|---|---|---|---|---|---|
+| minilm-l6 | 0.05 | 0.4158 | 0.3486 | 0.3491 | 0.3509 | +0.0024 | -0.0025 | 0.740 | 0.742 |
+| bge-base-en-v1.5 | 0.28 | 0.4921 | 0.3386 | 0.3409 | 0.3752 | +0.0366 | -0.0138 | 0.795 | 0.693 |
+| bge-small-en-v1.5 | 0.37 | 0.4660 | 0.3507 | 0.3501 | 0.3801 | +0.0293 | -0.0193 | 0.856 | 0.754 |
+| arctic-embed-s | 0.43 | 0.4467 | 0.3280 | 0.3278 | 0.3750 | +0.0470 | -0.0205 | 0.850 | 0.743 |
+| e5-base-v2 | 0.68 | 0.4266 | 0.2532 | 0.2807 | 0.3253 | +0.0721 | -0.0059 | 0.880 | 0.607 |
+| bge-base-en-v1 | 0.69 | 0.4767 | 0.2963 | 0.2964 | 0.3525 | +0.0563 | -0.0145 | 0.906 | 0.684 |
+| e5-base-v1 | 0.69 | 0.4506 | 0.2582 | 0.2867 | 0.2944 | +0.0362 | -0.0507 | 0.885 | 0.614 |
+| gte-base | 0.72 | 0.4858 | 0.2600 | 0.3085 | 0.3199 | +0.0599 | -0.0159 | 0.887 | 0.601 |
+
+| predictor | Spearman vs table | vs retention |
+|---|---|---|
+| teacher4 | +0.07 | -0.38 |
+| query_mean_sq_norm | -0.76 | -0.90 |
+| eval_raw_cos4 | -0.62 | -0.76 |
+| eval_centered_cos4 | +0.86 | +0.90 |
+| fit_centered_r2 | +0.79 | +0.98 |
+| score_corr4 | +0.71 | +0.88 |
+| hub_share_table4 | -0.71 | -0.81 |
+
+Four sets (SciFact, NFCorpus, ArguAna, SCIDOCS), exact search. Fit list: M7's superset screened against the six and dev, not the registered list. Teachers reproduce E8/E8x to 5e-4; tables reproduce for five towers, but e5-base-v2, e5-base-v1 and gte-base fit 0.027-0.049 below their published tables (cause open).
+
+**Cannot show.** Eight towers, none above 768 dimensions, Stella not included; Spearman over eight points; three towers do not reproduce; four of the six sets; serve-time centering on unit vectors is one extra vector operation, not an exact table edit.
