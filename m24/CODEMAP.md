@@ -381,3 +381,13 @@ Run pair_budget.py collect locally in the offline Mac teacher environment after 
 In the FastEmbed environment run operator_bound.py, then operator_teacher.py for D16. They use already scored top-ten flags. Run active_basis.py for D17. Only the Active helper in that module reads model data alone. Keep its evaluation path and outputs out of training.
 
 After U54, run term_features.py, term_fit.py, term_scores.py, and public_eval.py u56 in the FastEmbed environment. Set VECLIB_MAXIMUM_THREADS=1 and OMP_NUM_THREADS=4. The export uses scikit-learn 1.9.0's histogram tree fields. Use only the exported numeric threshold arrays for evaluation. The reference keeps the U42 and U48 isolated probes and term statistics local.
+
+## U57 and D18
+
+Build U49 and U56 first. Run term_build.py and term_quality.py with the U56 environment, then public_eval.py u57. After local jobs stop use the original FastEmbed environment for term_timing.py and term_timing.py verify. Run term_precision.py in the U56 environment to compare independently unpacked features and outputs. Use a fresh output directory to rebuild. The loader requires trusted local assets in work/m24/term_native. Use the build receipt to identify model bytes. The shared library depends on the compiler and platform.
+
+```sh
+.venv/bin/python m24/term_native.py --model terms2 --query "why is the sky blue"
+```
+
+The wrapper uses NumPy and tokenizers. It shares the structure layout in native_public.py. The C++ code includes native_public.cpp. No Stella teacher, training data, or server changes are required for encoding. Pass the resulting single normalized 1,024-dimensional vector to the original dense search.

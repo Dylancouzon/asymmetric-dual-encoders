@@ -1,0 +1,281 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "trim": 0.8423781834647399,
+        "full": 0.8454831473319906,
+        "terms4": 0.8454530607301669,
+        "base4": 0.8424355086467333,
+        "terms2": 0.8445501430261532,
+        "base2": 0.8425098012986032
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "trim": 0.7562542683926734,
+        "full": 0.7610108167256677,
+        "terms4": 0.7604656469860223,
+        "base4": 0.7561809272266897,
+        "terms2": 0.7602599382429769,
+        "base2": 0.7561341497531927
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "trim": 0.6200268774005913,
+        "full": 0.6274867753344134,
+        "terms4": 0.625751947479016,
+        "base4": 0.6199788604361258,
+        "terms2": 0.6268929918289577,
+        "base2": 0.6171757350435289
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "trim": 0.5567272622169612,
+        "full": 0.561452384563181,
+        "terms4": 0.560644798750716,
+        "base4": 0.5564826448414107,
+        "terms2": 0.5603462434592635,
+        "base2": 0.5574118503622887
+      }
+    }
+  },
+  "script": "c3415f4d6490b4b6f7d3e2cd5ec50d6eebaf35284815e1afe0185d7f41671068",
+  "build": {
+    "scripts": {
+      "term_build.py": "5bb0dc2b43ea19cf55a68b862eb7e3eb4290e3ba6c67b81c5506625bd48cb250",
+      "term_native.cpp": "bfea5fa8e988ee89d7ee7e4c03a8e49c874c173a6223942ca4e9b3da72e0d713",
+      "term_native.py": "a5e33bfddf79da4fad8a7d7c593851d846fa428a8f71fc0dd6deabd4cdd2aa2f",
+      "native_public.cpp": "8a0a8b8d20c2fcbe23a5f7033b34239d80b5d7e5d6113d980f0ec86e0dceebd1",
+      "native_public.py": "dbfde075972e8194c470924ad076cce3326afc133216e14d2abcb28ce55b9f10",
+      "native_build.py": "37d551cb71d4b73282986203662bc6556131c8454f40461ff4aea47c1abf3edb",
+      "term_scores.py": "eeb3e43c6a945db34315e1a47d60e9d32cb792e54d6ce3ca41d23f6746f5ddd0",
+      "term_features.py": "55a92d8c7a0a522e6f5f40fc8dca7f28a0859f7aaa236efbacedab5437d3d64f",
+      "public_words.py": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae"
+    },
+    "u56": "ab69f6bc140cc8c56528780664368dd2fb0e4ef8af1cfde989c6da0a5541a420",
+    "u49": "ceb097aab6ee18fda78a2da93c735eaa1aa1429b5273a3a9bfaf3bf7720c6e1b",
+    "library": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2",
+    "flags": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-dynamiclib"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "numpy": "2.5.2",
+    "models": {
+      "terms4": {
+        "n": 514460,
+        "bits": 4,
+        "sha": "35e1bd65dfd79f5b11d80faa3bc57e86a1fbacae929db3bb9d0c57f8851b7e03",
+        "bytes": 765888324
+      },
+      "terms2": {
+        "n": 514460,
+        "bits": 2,
+        "sha": "6c75952a8f25bdb79c53bb5755a7bc8e17bd0cb7d89bbbaab958b5f0c0d13785",
+        "bytes": 506600484
+      }
+    },
+    "seconds": 14.341602833999787
+  },
+  "validation": {
+    "fixtures": {
+      "terms4": {
+        "count": 18,
+        "empty": 2,
+        "skipped": 3,
+        "terms": 91,
+        "branch_differences": 0,
+        "feature_error": 3.814697265625e-06,
+        "vector_error": 2.9802322387695312e-08,
+        "max_parent_error": 1.4901161193847656e-08
+      },
+      "terms2": {
+        "count": 18,
+        "empty": 2,
+        "skipped": 3,
+        "terms": 91,
+        "branch_differences": 0,
+        "feature_error": 3.814697265625e-06,
+        "vector_error": 2.9802322387695312e-08,
+        "max_parent_error": 1.4901161193847656e-08
+      }
+    },
+    "squad": {
+      "terms4": {
+        "count": 10570,
+        "empty": 0,
+        "skipped": 0,
+        "terms": 121557,
+        "branch_differences": 3381,
+        "feature_error": 3.814697265625e-06,
+        "vector_error": 5.960464477539063e-08,
+        "max_parent_error": 4.470348358154297e-08
+      },
+      "terms2": {
+        "count": 10570,
+        "empty": 0,
+        "skipped": 0,
+        "terms": 121557,
+        "branch_differences": 3385,
+        "feature_error": 3.814697265625e-06,
+        "vector_error": 5.960464477539063e-08,
+        "max_parent_error": 4.470348358154297e-08
+      }
+    },
+    "esci": {
+      "terms4": {
+        "count": 1024,
+        "empty": 0,
+        "skipped": 0,
+        "terms": 4039,
+        "branch_differences": 0,
+        "feature_error": 2.0265579223632812e-06,
+        "vector_error": 3.725290298461914e-08,
+        "max_parent_error": 2.9802322387695312e-08
+      },
+      "terms2": {
+        "count": 1024,
+        "empty": 0,
+        "skipped": 0,
+        "terms": 4039,
+        "branch_differences": 0,
+        "feature_error": 1.9073486328125e-06,
+        "vector_error": 3.725290298461914e-08,
+        "max_parent_error": 2.9802322387695312e-08
+      }
+    },
+    "physics": {
+      "terms4": {
+        "count": 1039,
+        "empty": 0,
+        "skipped": 1,
+        "terms": 10220,
+        "branch_differences": 170,
+        "feature_error": 2.86102294921875e-06,
+        "vector_error": 3.725290298461914e-08,
+        "max_parent_error": 2.9802322387695312e-08
+      },
+      "terms2": {
+        "count": 1039,
+        "empty": 0,
+        "skipped": 1,
+        "terms": 10220,
+        "branch_differences": 171,
+        "feature_error": 2.86102294921875e-06,
+        "vector_error": 4.470348358154297e-08,
+        "max_parent_error": 3.725290298461914e-08
+      }
+    },
+    "programmers": {
+      "terms4": {
+        "count": 876,
+        "empty": 0,
+        "skipped": 0,
+        "terms": 9254,
+        "branch_differences": 130,
+        "feature_error": 2.86102294921875e-06,
+        "vector_error": 3.725290298461914e-08,
+        "max_parent_error": 2.9802322387695312e-08
+      },
+      "terms2": {
+        "count": 876,
+        "empty": 0,
+        "skipped": 0,
+        "terms": 9254,
+        "branch_differences": 130,
+        "feature_error": 2.86102294921875e-06,
+        "vector_error": 3.725290298461914e-08,
+        "max_parent_error": 2.9802322387695312e-08
+      }
+    }
+  },
+  "quality": "ab69f6bc140cc8c56528780664368dd2fb0e4ef8af1cfde989c6da0a5541a420",
+  "changes": {
+    "terms4 minus v1": [
+      0.020860551085968775,
+      0.017304838510399146,
+      0.02451343326943556
+    ],
+    "terms4 minus full": [
+      -0.0007794175023329001,
+      -0.0014279211857394388,
+      -0.00017804649150464832
+    ],
+    "terms4 minus base4": [
+      0.004309378198740445,
+      0.002095803282907847,
+      0.006475244129378959
+    ],
+    "terms2 minus v1": [
+      0.020794016738826318,
+      0.017270316026256782,
+      0.024365428484839757
+    ],
+    "terms2 minus full": [
+      -0.0008459518494753574,
+      -0.0016009473337152609,
+      -9.670764406758198e-05
+    ],
+    "terms2 minus base2": [
+      0.00470444502493453,
+      0.002462788445617646,
+      0.0068902407273298705
+    ],
+    "terms2 minus terms4": [
+      -6.65343471424572e-05,
+      -0.0008557513403116596,
+      0.0007194370782007476
+    ],
+    "base2 minus trim": [
+      -0.0005387637543381822,
+      -0.0014166047321962198,
+      0.00028173879515686447
+    ],
+    "base4 minus trim": [
+      -7.716258100163635e-05,
+      -0.0004508703258365315,
+      0.0002513425900663924
+    ]
+  },
+  "paired": "757632ac0a28dad88fd38ce06c9d6bee8ffb6636ec8237d90d2d1a0ace082e04"
+}

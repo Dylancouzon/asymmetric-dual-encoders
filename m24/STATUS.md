@@ -1,7 +1,7 @@
 # M24. Constella Zero v2
 
-**Keep v1 selected.** [U56](u56.json) reached **+0.021640** equal-task exact nDCG@10 versus v1 on four adaptive development tasks. Both training halves exceeded +0.020 on the same tasks. The full paired 95% interval was +0.018073 to +0.025295. Two independent reviews found no result-changing error. This is a development result only.
+**Keep v1 selected for release.** [U57 terms2](u57.json) reached **+0.020794** mean exact nDCG@10 versus v1 on four adaptive development tasks. The paired interval was +0.017270 to +0.024365. [U56](u56.json) gained +0.021640 before packing. Both U56 training halves passed the development point target.
 
-U56 predicts two coefficients per term with small decision trees. Its research implementation needs several gigabytes of training probes and rejects empty text. U57 will test a bounded native implementation. Check exact gains after packing, full retrieval latency, and memory before choosing the artifact.
+[U57 warm local retrieval](u57_speed.json) took 0.756 ms median for 10 hits versus 0.749 ms with v1, including 4× oversampling and rescoring. This model uses 507 MB of files and 542 MB of additional private memory. [Run the CPU prototype](CODEMAP.md#u57-and-d18).
 
-See [findings](V2.md), [log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md). Verify exclusions and attribution, then freeze the artifact and fresh protocol before confirmation. Keep BEIR out of selection. Leave v1 and the paper unchanged.
+See [findings](V2.md), [log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md). Verify exclusions and attribution. Freeze the artifact and fresh protocol before confirmation. Keep BEIR out of selection. Leave the paper unchanged.
