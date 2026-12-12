@@ -1,0 +1,105 @@
+{
+  "script": "dc89e0a2a89347badc73176c88644c191b604d2baf9b0ca212b8004d4c639183",
+  "u56": "ab69f6bc140cc8c56528780664368dd2fb0e4ef8af1cfde989c6da0a5541a420",
+  "raw": "97891a5c8e4ddbd4efa0bfda3cc5efe9aa456985038490488d651096134a52e6",
+  "numpy": "2.5.2",
+  "scipy": "1.18.1",
+  "order": [
+    "unchanged",
+    "independent",
+    "coupled"
+  ],
+  "fit_half": [
+    "even",
+    "odd"
+  ],
+  "solves": {
+    "even": {
+      "independent": {
+        "steps": 70,
+        "relative": 7.688656569952475e-07,
+        "flag": 0,
+        "digest": "ab29088cb3258503ff4f15e1fa4acc1d11823e6beb713e4b345ebc52c4856e67"
+      },
+      "coupled": {
+        "steps": 83,
+        "relative": 8.844515713999128e-07,
+        "flag": 0,
+        "digest": "93d307be5ed13f8dee83cb5d534e4178f962c48ed06a0481965705e929c12c2f"
+      }
+    },
+    "odd": {
+      "independent": {
+        "steps": 69,
+        "relative": 9.46946395453634e-07,
+        "flag": 0,
+        "digest": "b12b7f433377c5547a915dc87c6fd861b9c57adeab4c31f98648f50a7c12fa8e"
+      },
+      "coupled": {
+        "steps": 82,
+        "relative": 9.604458171151584e-07,
+        "flag": 0,
+        "digest": "dd5a46eaf8fb8d1b1836c990e01846aa0df12b0f09decf753a5f5a7189dfd038"
+      }
+    }
+  },
+  "results": {
+    "even_squad-train": {
+      "vector": [
+        0.02428376782163889,
+        0.022018070315077732,
+        0.02136447343861133
+      ],
+      "coefficient": [
+        0.0011782663160317484,
+        0.0010589486159441007,
+        0.0010776973146265998
+      ],
+      "reduction": 0.12021587442564097,
+      "passes": true
+    },
+    "even_esci-us": {
+      "vector": [
+        0.010397878524390657,
+        0.009485069910574361,
+        0.009257859909692618
+      ],
+      "coefficient": [
+        0.0015815652659951498,
+        0.0014303840188435255,
+        0.0014531776580023043
+      ],
+      "reduction": 0.10963953964492446,
+      "passes": true
+    },
+    "odd_squad-train": {
+      "vector": [
+        0.024409670091415762,
+        0.022193037274994738,
+        0.021529775289353237
+      ],
+      "coefficient": [
+        0.0011759877834054873,
+        0.0010563279664644325,
+        0.0010761786371203145
+      ],
+      "reduction": 0.1179817175437905,
+      "passes": true
+    },
+    "odd_esci-us": {
+      "vector": [
+        0.010366268883732849,
+        0.009447601309142486,
+        0.009225247023894585
+      ],
+      "coefficient": [
+        0.0015748485526335602,
+        0.001426427692310035,
+        0.001446859920354384
+      ],
+      "reduction": 0.1100706409061798,
+      "passes": true
+    }
+  },
+  "label": "Training correction error on the opposite half only. No relevance results."
+}

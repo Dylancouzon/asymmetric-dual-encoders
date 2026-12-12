@@ -468,3 +468,7 @@ Use `refit.py` in a separate checkout with the U56 thread limits and environment
 ### D27
 
 Use `public_eval.py d27` and `sum_gap.py check` in the U56 environment to replay paired statistics and verify both parents. To regenerate on a separate checkout use `sum_gap.py` without arguments. It needs the development query teacher vectors. Keep its outputs out of model fitting.
+
+### D28
+
+In the U56 environment use `coupled.py check` for two dense controls and `coupled.py verify` to replay the training error summaries. Run without arguments to regenerate the diagnostic separately. Each array uses the named training half and records its errors on the opposite half. Rows correspond to 32,768 SQuAD and 32,768 shopping questions in that order. Columns contain the original predictions, the independent refit and the joint refit. The final axis separates squared vector error from the sum of squared coefficient errors.
