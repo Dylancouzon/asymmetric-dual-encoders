@@ -39,3 +39,5 @@ Run m25/headroom.py with the two authenticated M24 query matrices. Run m25/paire
 The original E4 replay failed exact weight identity. Never substitute replayed weights. E5 starts from a fresh seed with m25/retained.py, then runs m25/edits.py on that private package. For H1 through H8 use m25/repair.py grad H1 then train H1, replacing the arm name in order. Use a separate process per command. Finish with repair.py score.
 
 Run m25/multiview.py smoke. Run I1 through I6 individually as the first argument, then score. Load m25/ranking.py before development.py adds the M24 path. This keeps the ranking module name unambiguous.
+
+J uses m25/scaled.py. It samples from U56 after removing all 20,480 rows used by the A probes. Run smoke J1 through smoke J6 separately. The smoke uses 192 training rows, tests resumed optimization, and compares gradients on two real batch sizes. After review run mine, then fit J1 through fit J6 as separate processes, then score. Each complete training run keeps its own checkpoint before evaluation. Never use the generic single-seed advance field. Evaluate a follow-up separately if the pilot threshold passes.
