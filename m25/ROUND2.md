@@ -80,3 +80,22 @@ December 12, 2026. Test six architectures that change the meaning of the pooled 
 * G6 predicts a residual from differences between adjacent blocks of the existing readout. It tests whether disagreement among early and late representations helps.
 
 Use tanh gates centered at one with a maximum deviation of 0.25 and a residual scaling of 0.01. Use GELU inside the bottleneck. Keep the original linear head. Compare diagnostic similarity errors to the fixed 1,024 A anchors. Stop at the first failed criterion. Any successor must pass artifact parity including empty inputs and batch independence.
+
+## R2.8. Isolate denoising and protect intact queries
+
+December 12, 2026. C4, C5 and C7 repeated a clean loss. Test whether intact queries must move to repair an edited word. Keep the C4 batches, targets and first seed. Train for one pass of 8,192 strings. Use clean Nano as a constraint rather than an extra deployed network. For architecture variants freeze the original weights. Use a single 32-unit bottleneck and one pass at inference. No lexicon or second query encoder may ship.
+
+* H1 trains only the word embeddings with C4 at 0.00003. This tests whether subword meanings alone can repair an edit.
+* H2 trains the lowest four blocks plus embeddings at 0.000003. This locates recovery before the first head input.
+* H3 trains only blocks nine through twelve at 0.000003. This checks whether later context can recover meaning while preserving both earlier head inputs.
+* H4 uses C4 with an additional four times the clean Nano cosine distance on unedited examples. This tests whether stability regularization prevents damage.
+* H5 updates the full encoder toward clean Nano outputs for edited strings and original Nano outputs for the rest. This isolates self-distillation from continued teacher alignment.
+* H6 inserts a residual bottleneck after the fourth block. This lets the two later blocks of the head inherit corrected features. Train only the bottleneck at 0.001.
+* H7 adds a WordPiece continuation indicator to the bottleneck input and restricts the update to words split into multiple pieces. Include the initial token before a continuation. Derive the fixed 30,522 indicators from the shipped tokenizer. Count them conservatively toward the cap. This tests explicit control of false corrections on intact words.
+* H8 combines H7 with the H4 stability penalty. Compare H8 directly against each constituent and Nano. Do not add separate deltas.
+
+Use seed 25, AdamW, no weight decay, batch 64 and norm cap one. Require at least 0.005 mean improvement on the fixed substitution diagnostic and clean cosine losses under 0.0005 on both sources before scoring these robustness arms. Only a clean development gain of 0.002 earns two further fits under the original three-fit rule. Require direct clean nDCG and messy evaluation for any claim. Cap each fit at ten minutes. Stop for gradient disagreement with CPU above 0.001 relative error. Verify 8 and 64 mixed examples per path before fitting. Use the training-only masked mean and first special-token fallback for empty input where needed.
+
+## E5. Separate retained checkpoint diagnostic
+
+December 12, 2026. E4 failed its exact replay rule before export. Keep that failure. Test whether a newly fitted C4 recipe at seed 28 yields a verifiable export and a consistent response to the three E edits. Keep this checkpoint before measuring it. Match the serialized parameters to their in-memory digest after reloading and enforce E4 parity unchanged. Use the E panel, budget and stops. Do not pool its results with the earlier three fits. Treat all outcomes as diagnostics.
