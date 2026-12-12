@@ -1,0 +1,66 @@
+{
+  "graph_parameters": 34423354,
+  "conservative": 34571194,
+  "files": {
+    "config.json": "98fad585a266cd31954a97923401d745e971044cceb8edafde041057526980a4",
+    "model.onnx": "5e46def718d38b7d4dc984313ba6109f4b8a32fe5570d47dfad032db0ca164f3",
+    "special_tokens_map.json": "0c995ed077668e947c7a9eeb9547d422dd1c772fe62423438ad94cba6cb8e13f",
+    "tokenizer.json": "c8e5d69002efaed707fbbc7a56c7e9743e83ff6d04ff55b1c351eb430e3d095a",
+    "tokenizer_config.json": "f200fb1884378ce61e48f716aeb66f7cb243a5d6f58927ae45a6e18e2526f817",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "bytes": 138869570,
+  "source": "2bda23d29ac70c531991e3c6b30bbce29e13d965cdfb467aefb5d3d1dcad621d",
+  "table": "3749156f0908b93b8470cbfb9a5b4064fdf657263d6e7b193a54fdaa44fc8c39",
+  "checks": {
+    "batch": {
+      "1": {
+        "error": 6.967366839027989e-08,
+        "cosine": 0.9999999999998403,
+        "unit": 0.0
+      },
+      "3": {
+        "error": 5.756330480853611e-08,
+        "cosine": 0.9999999999998842,
+        "unit": 0.0
+      },
+      "11": {
+        "error": 6.723357315330247e-09,
+        "cosine": 0.9999999999999996,
+        "unit": 0.0
+      }
+    },
+    "squad": {
+      "error": 8.109033028391721e-09,
+      "cosine": 0.9999999999999993,
+      "unit": 5.960464477539063e-08,
+      "observed": {
+        "ndcg": 0.8560290980780269,
+        "tied_queries": 0,
+        "ranking": "1d2555555531afd8f0ddd347f69a813de03a208cebaa4cdd5d3740f88f024295"
+      },
+      "pilot": {
+        "ndcg": 0.8560290980780269,
+        "tied_queries": 0,
+        "ranking": "1d2555555531afd8f0ddd347f69a813de03a208cebaa4cdd5d3740f88f024295"
+      },
+      "same_top10": true
+    },
+    "esci": {
+      "error": 8.620036184847635e-09,
+      "cosine": 0.9999999999999992,
+      "unit": 5.960464477539063e-08,
+      "observed": {
+        "ndcg": 0.7677065658646562,
+        "tied_queries": 65,
+        "ranking": "dee17f929bc3ca6b87866c4a80859c5dd986259a375fa0c867d02705e3667cb4"
+      },
+      "pilot": {
+        "ndcg": 0.7677065658646562,
+        "tied_queries": 65,
+        "ranking": "dee17f929bc3ca6b87866c4a80859c5dd986259a375fa0c867d02705e3667cb4"
+      },
+      "same_top10": true
+    }
+  }
+}

@@ -9,25 +9,25 @@ import subprocess
 
 
 def bench(smoke=False):
-    label="C4-smoke" if smoke else "C4-timing"
+    label="both-smoke" if smoke else "both-timing"
     out=ROOT/"r2"/label
     out.mkdir()
     stamp=time.monotonic()
     panel=read(ROOT/"panel.json")
     assert len(panel)==128 and digest(panel)==read("m25/timing.json")["runs"][0]["panel"]
     artifacts={}
-    for name,directory in (("nano",BASE),("C4",ROOT/"C4"),("bge",BGE)):
+    for name,directory in (("nano",BASE),("C4",ROOT/"C4"),("K2",ROOT/"K2"),("bge",BGE)):
         files={p.name:sha(p) for p in directory.iterdir() if p.is_file()}
         if name=="bge":
             assert files["model_optimized.onnx"]=="51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431"
         else:
-            rec=read("m25/baseline.json" if name=="nano" else "m25/export.json")
+            rec=read("m25/"+{"nano":"baseline","C4":"export","K2":"idf_export"}[name]+".json")
             assert files==rec["files"]
         artifacts[name]=files
-    arms=[(b,m,p) for b in ("release","main") for m in ("nano","C4") for p in (CPU,CORE)]
+    arms=[(b,m,p) for b in ("release","main") for m in ("nano","C4","K2") for p in (CPU,CORE)]
     arms.extend((b,"bge",CPU) for b in ("release","main"))
     if smoke:
-        arms=[("main","C4",CPU),("release","nano",CPU)]
+        arms=[("main","C4",CPU),("release","nano",CPU),("main","K2",CORE),("release","K2",CPU)]
     results=[]
     rng=np.random.default_rng(251216)
     limit=int(os.environ["M25_STOP_UTC"])

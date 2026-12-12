@@ -4,16 +4,16 @@ from providers import MAIN,CPU,CORE
 import numpy as np
 
 
-def aggregate():
-    f=ROOT/"r2"/"C4-timing"/"report.json"
+def aggregate(candidate):
+    f=ROOT/"r2"/"both-timing"/"report.json"
     r=read(f)
     assert r["worker"]==sha("m25/serve.py") and r["source"]==sha("m25/retained_cost.py")
-    assert len(r["runs"])==30 and len({v["panel"] for v in r["runs"]})==1
+    assert len(r["runs"])==42 and len({v["panel"] for v in r["runs"]})==1
     report=dict(input=sha(f),source=sha(__file__),groups={})
     for version in ("0.9.1",MAIN):
         for provider in (CPU,CORE):
             group={}
-            for arm in (("nano","C4","bge") if provider==CPU else ("nano","C4")):
+            for arm in (("nano",candidate,"bge") if provider==CPU else ("nano",candidate)):
                 runs=[v for v in r["runs"] if (v["revision"],v["model"],v["provider"])==(version,arm,provider)]
                 assert sorted(v["repeat"] for v in runs)==[0,1,2] and all(v["n"]==128 for v in runs)
                 keys="process_baseline added incremental_peak total_rss peak server_rss bytes cold_first_vector_ms load_ms token_ms first_ms reads faults".split()
@@ -29,7 +29,7 @@ def aggregate():
                     for c in ("1","4"):
                         stats[c]={k:med([v[c][k] for v in runs]) for k in ("encode_ms","total_ms","qps")}
                 group[arm]=stats
-            a,b=group["nano"],group["C4"]
+            a,b=group["nano"],group[candidate]
             ratio={k:b[k]/a[k] for k in ("cold_first_vector_ms","incremental_peak","bytes")}
             criteria=[v<=1.2 for v in ratio.values()]
             for c in ("1","4"):
@@ -44,8 +44,9 @@ def aggregate():
             group["measured_limits_met"]=all(criteria)
             report["groups"][version+"/"+provider]=group
             print(version[:7],provider,ratio,all(criteria))
-    save(ROOT/"r2"/"cost_summary.json",report)
+    save(ROOT/"r2"/f"{candidate}_cost_summary.json",report)
 
 
 if __name__=="__main__":
-    aggregate()
+    for name in ("C4","K2"):
+        aggregate(name)

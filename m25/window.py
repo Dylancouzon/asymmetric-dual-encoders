@@ -12,7 +12,7 @@ if __name__=="__main__":
     assert start<stop and stop-start<=600 and 0<stop-time.time()<=900
     time.sleep(max(0,start-time.time()))
     checks=[]
-    while stop-time.time()>135:
+    while stop-time.time()>210:
         idle=psutil.cpu_times_percent(interval=5).idle
         ram=psutil.virtual_memory().available
         disk=shutil.disk_usage(ROOT).free
@@ -21,7 +21,7 @@ if __name__=="__main__":
         if idle>=85 and ram>=4*2**30 and disk>=8*2**30:
             break
     save(ROOT/"r2"/f"idle-{start}.json",checks)
-    if checks and checks[-1][1]>=85 and checks[-1][2]>=4*2**30 and checks[-1][3]>=8*2**30 and stop-time.time()>125:
+    if checks and checks[-1][1]>=85 and checks[-1][2]>=4*2**30 and checks[-1][3]>=8*2**30 and stop-time.time()>200:
         bench()
     else:
         raise RuntimeError("Insufficient quiet time")
