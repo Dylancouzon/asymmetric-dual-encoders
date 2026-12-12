@@ -434,3 +434,7 @@ Run `lineage.py` with the pinned export, U42, U48, U54 and U57 assets in a separ
 ### D21
 
 `hit_accounting.py t1` reads the saved hit grades and term counts only. The separate `t2_bounds` mode uses the enterprise sensitivity results. For that mode, recover the term limit flags by verifying vector parity on the same queries. No new search. Use separate destinations for reproductions.
+
+### D19 timings
+
+Run `fastzero_timing.py verify` in the FastEmbed environment to replay the saved timings. A separate reproduction uses the U57 local Qdrant binary and graph. Leave its GPU and CPU otherwise idle. Each fresh process measures memory after a full warm pass and a second timed pass. The time to first vector starts after Python imports. The comparison includes asset verification for the prototype. The live test uses the U57 launcher with a disposable graph copy, localhost gRPC, and the original seeds.
