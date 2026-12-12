@@ -1,0 +1,91 @@
+{
+  "input": "31b968ddb7d75f741c9deb6292c0dc12deb74cf0827cf4967b5cb5753d783da2",
+  "source": "0c12953031f2ca896faf1113793921ade1097934d149321f00950688df6578d5",
+  "arms": {
+    "C1": {
+      "first": "631136af8193b1ace56471bcfa265e81db83521d5374cf1232745c4b6e8e9b79",
+      "seeds": [
+        25
+      ],
+      "spelling": [
+        0.00023114681243896484
+      ],
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C2": {
+      "first": "d3bbd20fa828cd461a33e135172fe7d441b19dcd2a08ab39dcb61c641639d010",
+      "seeds": [
+        25
+      ],
+      "spelling": [
+        0.0007606446743011475
+      ],
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C3": {
+      "first": "130b705ebe99f6a554c3f19eba59048ea0cbf1d2acd5bead08dc64f303c453f8",
+      "seeds": [
+        25
+      ],
+      "spelling": [
+        0.0013746917247772217
+      ],
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C4": {
+      "first": "100c89f499af6d8e22e1c58834e433935d523ae5128282501df64a9cd5b09835",
+      "seeds": [
+        25
+      ],
+      "spelling": [
+        0.016336053609848022
+      ],
+      "refit": true,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C5": {
+      "first": "7c0ffaec4a47176e51484a9b9786a5151cae695e73cab7f16cb4ba99e86ff8e6",
+      "seeds": [
+        25
+      ],
+      "spelling": [
+        0.017738163471221924
+      ],
+      "refit": true,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C6": {
+      "first": "7bccf480fd0ca80e12987f67f9b9264eaaac1ffaec93615bfb7c18fd14d6d75a",
+      "seeds": [
+        25
+      ],
+      "spelling": [
+        0.004872024059295654
+      ],
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C7": {
+      "first": "21e8b6a36d39de75dbaee8964ba59cfa01ab2c40f388bf1ad7093f74cab582b6",
+      "seeds": [
+        25
+      ],
+      "spelling": [
+        0.014507144689559937
+      ],
+      "refit": true,
+      "conservative_parameters": 34540672,
+      "advance": false
+    }
+  },
+  "prior": null
+}

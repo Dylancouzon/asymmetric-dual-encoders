@@ -140,6 +140,8 @@ def diagnostic_scores(n,views,y):
 
 
 def run(arm,seed):
+    from stage import authorize
+    authorize(arm,seed)
     t=time.monotonic()
     assert arm in [f"C{i}" for i in range(1,8)]
     assert sha("m25/backbone.py")==read(OUT/"parity.json")["source"]
@@ -176,10 +178,13 @@ def run(arm,seed):
 
 
 def evaluate(tag,arms,seeds):
+    assert seeds in ([25],[25,26,27]) and len(set(arms))==len(arms)
+    from stage import authorize
     state={}
     records={}
     for arm in arms:
         for seed in seeds:
+            authorize(arm,seed)
             path=OUT/f"{arm}-{seed}.npz"
             r=read(path.with_suffix(".json"))
             assert r["predictions"]==sha(path) and (r["arm"],r["seed"])==(arm,seed)
