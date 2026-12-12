@@ -1,0 +1,57 @@
+{
+  "tokenizer": {
+    "source": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "pipeline": "9114256b104cca80e04367526f03f46aa3c443c2ed174904142a73bbf13b9fbb",
+    "runtime": "aa3d4e803d8034afa9da9cd2315b99ddc41ad6db437e6e811b4a12d0974c39ef"
+  },
+  "scope": "eligibility for disjoint repeat only",
+  "arms": {
+    "power0.85": {
+      "conservative_parameters": 34540672,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "power1.15": {
+      "conservative_parameters": 34540672,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "ends0": {
+      "conservative_parameters": 34540672,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "ends2": {
+      "conservative_parameters": 34540672,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "center0.5": {
+      "conservative_parameters": 34541696,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "center1.0": {
+      "conservative_parameters": 34541696,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "bias": {
+      "conservative_parameters": 34541696,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "ridge5": {
+      "conservative_parameters": 35590272,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "ridge50": {
+      "conservative_parameters": 35590272,
+      "quality": false,
+      "eligible_for_repeat": false
+    }
+  },
+  "input": "fa70bd974935ff5d012795be5d734622a57a3e8edc2707e8e3241d7f682d6f76",
+  "source": "82ba9ed5b5c63d3108f5b078fd2139d924336941589a052b8b06c6d5368007dd"
+}
