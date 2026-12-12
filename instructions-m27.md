@@ -1,5 +1,7 @@
 # M27. New query architectures for Constella Zero
 
+**Closed on December 12, 2026. Keep Zero V1.** See the [final decision](m27/STATUS.md) and [findings](m27/FINDINGS.md). The original mandate follows for reference. No further work is scheduled.
+
 Dylan authorized this successor on December 12, 2026. M24 closed with V1 retained. M25 and M26 belong to Nano. Read [the handoff](m27/HANDOFF.md), [status](m27/STATUS.md), [code map](m27/CODEMAP.md), and [experiment log](m27/LOG.md). Follow the shared and [project instructions](CLAUDE.md). Work autonomously within this scope.
 
 ## Decision

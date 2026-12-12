@@ -1,16 +1,18 @@
-# Start here. Constella Zero after M24
+# M27 closeout. Constella Zero after M24
 
-**Your job is to find a better general-purpose Zero for Qdrant to publish.** Dylan wants you to go wide across architectures, go deep on credible mechanisms, and invent things we have never tested. Work autonomously. Run experiments, keep a durable record, and stop weak branches. The job is open. P0 checked the environment only.
+**M27 closed on December 12, 2026. Keep Zero V1.** The [final check](restore.json) found no reliable improvement over Lean. No model advanced to confirmation or release. Keep the prototypes private and the reserved domains sealed.
 
-Use `m27-zero-architecture`. Read [the mandate](../instructions-m27.md), [M24 closeout](../m24/HANDOFF.md), [current status](STATUS.md), and [code map](CODEMAP.md). The [HTML comparison](../m24/COMPARISON.html) explains the models and their failures. Use [the log](LOG.md) to resume from the last actual decision.
+See the [decision](STATUS.md), [findings](FINDINGS.md), [experiment log](LOG.md), and [reproduction instructions](CODEMAP.md). The original research plan follows for reference. Its access restrictions still apply.
 
-## What success means
+## Original research plan
+
+### What success meant
 
 One model, built once, must serve unfamiliar collections. A user supplies arbitrary text and gets one vector for the existing Stella index. A standard Qdrant request does the rest. The model must tolerate short codes, unedited queries, typos, pasted messages, and long inputs on low-power hardware. Preserve the serving and evidence boundaries in the mandate.
 
 Aim for at least **+0.015 absolute equal-task mean exact nDCG@10 against released V1** on genuinely fresh tasks, with credible generalization. Preserve the prospective engineering screens of 50 MB added RSS and under 10% median end-to-end overhead. Expose regressions and uncertainty. The old +0.020 decision remains closed.
 
-## How to start the first round
+### First-round procedure
 
 1. Verify the controls with [P0](CODEMAP.md#check-the-starting-point). Inventory licensed training inputs and exposed domains. Reserve a separate set of fresh domains before fitting. Keep confirmation content sealed.
 2. Draft independent hypotheses before consulting the examples below. Ask lower-cost research agents to find recent primary work, nearest prior art, and counterexamples in parallel. Have at least one line of inquiry start from the product constraints alone. Give agents exact files and exclusions. Log their sources and access. Keep other Orca sessions quiet unless there is real contention.

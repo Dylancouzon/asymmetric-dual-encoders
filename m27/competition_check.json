@@ -1,0 +1,35 @@
+{
+  "script": "72473bfb75c6f722347a45008bd3bfba52cfcdc85a50ee5e92dacd3b088d8e99",
+  "panels": {
+    "squad": {
+      "reconstruction": 0,
+      "eigensolve": 0,
+      "changed_relevance": 841
+    },
+    "esci": {
+      "reconstruction": 0,
+      "eigensolve": 0,
+      "changed_relevance": 173
+    },
+    "physics": {
+      "reconstruction": 0,
+      "eigensolve": 0,
+      "changed_relevance": 141
+    },
+    "programmers": {
+      "reconstruction": 0,
+      "eigensolve": 0,
+      "changed_relevance": 132
+    },
+    "economics": {
+      "reconstruction": 0,
+      "eigensolve": 0,
+      "changed_relevance": 2
+    },
+    "psychology": {
+      "reconstruction": 0,
+      "eigensolve": 0,
+      "changed_relevance": 2
+    }
+  }
+}

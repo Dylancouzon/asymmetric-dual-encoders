@@ -1,0 +1,3754 @@
+{
+  "script": "6c4fa2b97baba8936a845840b2cb579e41169291320549e764258a10f4fbd55b",
+  "private": {
+    "linear": "78138de5306ea2eb15ac9dc09c74687660a234e5b9824cb65a4ac1fecfc4233e",
+    "context": "8a62bb47515addf03692109aa8a448b50846a4a533206e808b6cf1739a42311d",
+    "competition": "91f40423109b3b91bd00668e709ecb21f5e369895ecde8de3ec64e67c07ee708"
+  },
+  "seed": 20261211,
+  "draws": 5000,
+  "tasks": {
+    "squad": {
+      "n": 10570,
+      "events": {
+        "equal": {
+          "loss": 286,
+          "gain": 555,
+          "severe": {
+            "n": 88,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 88,
+            "r3_severe": 88,
+            "r3_and_parent_ok": 88,
+            "lost_first": 81,
+            "complete_miss": 7,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 5,
+              "fragment": 18,
+              "repeat": 6,
+              "code": 1,
+              "word": 19
+            }
+          },
+          "severe_gain": 190,
+          "first_lost": 81,
+          "first_gained": 151,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 3,
+          "increment_loss": 88,
+          "increment_gain": 190,
+          "increment_lost_first": 81,
+          "increment_gained_first": 151,
+          "increment_overlap_r3": 88
+        },
+        "single": {
+          "loss": 322,
+          "gain": 644,
+          "severe": {
+            "n": 105,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 105,
+            "r3_severe": 88,
+            "r3_and_parent_ok": 88,
+            "lost_first": 96,
+            "complete_miss": 9,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 6,
+              "fragment": 21,
+              "repeat": 8,
+              "code": 1,
+              "word": 23
+            }
+          },
+          "severe_gain": 227,
+          "first_lost": 96,
+          "first_gained": 181,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 5,
+          "increment_loss": 105,
+          "increment_gain": 227,
+          "increment_lost_first": 96,
+          "increment_gained_first": 181,
+          "increment_overlap_r3": 88
+        },
+        "fallback_plus": {
+          "loss": 508,
+          "gain": 935,
+          "severe": {
+            "n": 209,
+            "parent_severe": 145,
+            "parent_mild": 7,
+            "parent_ok": 57,
+            "r3_severe": 50,
+            "r3_and_parent_ok": 27,
+            "lost_first": 187,
+            "complete_miss": 22,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 15,
+              "fragment": 53,
+              "repeat": 8,
+              "code": 3,
+              "word": 63
+            }
+          },
+          "severe_gain": 418,
+          "first_lost": 187,
+          "first_gained": 322,
+          "first_to_miss": 0,
+          "miss_to_first": 2,
+          "third_or_lower": 24,
+          "increment_loss": 92,
+          "increment_gain": 193,
+          "increment_lost_first": 83,
+          "increment_gained_first": 159,
+          "increment_overlap_r3": 28
+        },
+        "lexical_plus": {
+          "loss": 527,
+          "gain": 1124,
+          "severe": {
+            "n": 229,
+            "parent_severe": 165,
+            "parent_mild": 6,
+            "parent_ok": 58,
+            "r3_severe": 53,
+            "r3_and_parent_ok": 31,
+            "lost_first": 203,
+            "complete_miss": 27,
+            "worst": 1,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": 40,
+            "severe_without_words": 184,
+            "cues": {
+              "short": 0,
+              "contrast": 13,
+              "fragment": 66,
+              "repeat": 9,
+              "code": 3,
+              "word": 83
+            }
+          },
+          "severe_gain": 574,
+          "first_lost": 203,
+          "first_gained": 444,
+          "first_to_miss": 1,
+          "miss_to_first": 18,
+          "third_or_lower": 29,
+          "increment_loss": 95,
+          "increment_gain": 190,
+          "increment_lost_first": 88,
+          "increment_gained_first": 162,
+          "increment_overlap_r3": 32
+        },
+        "u57_plus": {
+          "loss": 867,
+          "gain": 1306,
+          "severe": {
+            "n": 415,
+            "parent_severe": 321,
+            "parent_mild": 13,
+            "parent_ok": 81,
+            "r3_severe": 63,
+            "r3_and_parent_ok": 13,
+            "lost_first": 354,
+            "complete_miss": 60,
+            "worst": 1,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 17,
+              "fragment": 85,
+              "repeat": 18,
+              "code": 5,
+              "word": 121
+            }
+          },
+          "severe_gain": 722,
+          "first_lost": 354,
+          "first_gained": 557,
+          "first_to_miss": 1,
+          "miss_to_first": 22,
+          "third_or_lower": 66,
+          "increment_loss": 117,
+          "increment_gain": 143,
+          "increment_lost_first": 109,
+          "increment_gained_first": 125,
+          "increment_overlap_r3": 13
+        }
+      },
+      "slices": {
+        "all": {
+          "n": 10570,
+          "delta": {
+            "r3": 0.005278415337464746,
+            "single": 0.006506624796976648,
+            "r8": 0.017952879557771192,
+            "piece": 0.010814402185532836,
+            "word_effect": 0.007138477372238343,
+            "competition": 0.0048082413059894,
+            "piece_competition": 0.005365002836697504,
+            "trees_competition": 0.001109082654430688
+          },
+          "severe": {
+            "equal": 88,
+            "single": 105,
+            "fallback_plus": 209,
+            "lexical_plus": 229,
+            "u57_plus": 415
+          }
+        },
+        "short": {
+          "n": 36,
+          "delta": {
+            "r3": 0.00014142480468582526,
+            "single": 0.00014142480468582526,
+            "r8": 0.10465359340483857,
+            "piece": 0.025474447553808257,
+            "word_effect": 0.07917914585103031,
+            "competition": -0.0004009689200485435,
+            "piece_competition": -0.0007333347352178024,
+            "trees_competition": 0.013592167272665344
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "contrast": {
+          "n": 406,
+          "delta": {
+            "r3": 0.01083177164674197,
+            "single": 0.009998213453879842,
+            "r8": 0.013901194264434496,
+            "piece": 0.011450663642372913,
+            "word_effect": 0.0024505306220615757,
+            "competition": 0.007346131720150948,
+            "piece_competition": 0.01055641839330287,
+            "trees_competition": -0.0028139128547168264
+          },
+          "severe": {
+            "equal": 5,
+            "single": 6,
+            "fallback_plus": 15,
+            "lexical_plus": 13,
+            "u57_plus": 17
+          }
+        },
+        "fragment": {
+          "n": 2307,
+          "delta": {
+            "r3": 0.006546892719389282,
+            "single": 0.008382765765054642,
+            "r8": 0.03467098760139456,
+            "piece": 0.015390094348569026,
+            "word_effect": 0.019280893252825504,
+            "competition": 0.005272069401226874,
+            "piece_competition": 0.006203643475386157,
+            "trees_competition": 0.003460231103846035
+          },
+          "severe": {
+            "equal": 18,
+            "single": 21,
+            "fallback_plus": 53,
+            "lexical_plus": 66,
+            "u57_plus": 85
+          }
+        },
+        "repeat": {
+          "n": 469,
+          "delta": {
+            "r3": 0.0012974979401431197,
+            "single": 0.0001660573855023533,
+            "r8": 0.009761250030983338,
+            "piece": 0.004296540099648854,
+            "word_effect": 0.005464709931334479,
+            "competition": 0.002004743158185739,
+            "piece_competition": 0.0017995823581101363,
+            "trees_competition": 0.0007415508888766555
+          },
+          "severe": {
+            "equal": 6,
+            "single": 8,
+            "fallback_plus": 8,
+            "lexical_plus": 9,
+            "u57_plus": 18
+          }
+        },
+        "code": {
+          "n": 154,
+          "delta": {
+            "r3": 0.012415200704052097,
+            "single": 0.012257779011335604,
+            "r8": 0.019873156843179883,
+            "piece": 0.013044969303435676,
+            "word_effect": 0.006828187539744206,
+            "competition": 0.006603904308089863,
+            "piece_competition": 0.008754442938411435,
+            "trees_competition": 0.008802448339768823
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 3,
+            "lexical_plus": 3,
+            "u57_plus": 5
+          }
+        },
+        "over32": {
+          "n": 1
+        },
+        "word": {
+          "n": 3394,
+          "delta": {
+            "r3": 0.008483262864029319,
+            "single": 0.010053862587393003,
+            "r8": 0.03627597716590411,
+            "piece": 0.014044478690783431,
+            "word_effect": 0.022231498475120594,
+            "competition": 0.004449684943703839,
+            "piece_competition": 0.006183618172809509,
+            "trees_competition": 0.002964981334564673
+          },
+          "severe": {
+            "equal": 19,
+            "single": 23,
+            "fallback_plus": 63,
+            "lexical_plus": 83,
+            "u57_plus": 121
+          }
+        }
+      }
+    },
+    "esci": {
+      "n": 1024,
+      "events": {
+        "equal": {
+          "loss": 84,
+          "gain": 89,
+          "severe": {
+            "n": 1,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 1,
+            "r3_severe": 1,
+            "r3_and_parent_ok": 1,
+            "lost_first": 1,
+            "complete_miss": 0,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 1,
+              "contrast": 0,
+              "fragment": 1,
+              "repeat": 0,
+              "code": 0,
+              "word": 1
+            }
+          },
+          "severe_gain": 0,
+          "first_lost": 2,
+          "first_gained": 3,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 1,
+          "increment_gain": 0,
+          "increment_lost_first": 2,
+          "increment_gained_first": 3,
+          "increment_overlap_r3": 1
+        },
+        "single": {
+          "loss": 93,
+          "gain": 91,
+          "severe": {
+            "n": 1,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 1,
+            "r3_severe": 1,
+            "r3_and_parent_ok": 1,
+            "lost_first": 1,
+            "complete_miss": 0,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 1,
+              "contrast": 0,
+              "fragment": 1,
+              "repeat": 0,
+              "code": 0,
+              "word": 1
+            }
+          },
+          "severe_gain": 0,
+          "first_lost": 3,
+          "first_gained": 3,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 1,
+          "increment_gain": 0,
+          "increment_lost_first": 3,
+          "increment_gained_first": 3,
+          "increment_overlap_r3": 1
+        },
+        "fallback_plus": {
+          "loss": 206,
+          "gain": 201,
+          "severe": {
+            "n": 1,
+            "parent_severe": 1,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 0,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 0,
+              "fragment": 0,
+              "repeat": 0,
+              "code": 0,
+              "word": 0
+            }
+          },
+          "severe_gain": 4,
+          "first_lost": 9,
+          "first_gained": 17,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 2,
+          "increment_loss": 1,
+          "increment_gain": 1,
+          "increment_lost_first": 4,
+          "increment_gained_first": 4,
+          "increment_overlap_r3": 0
+        },
+        "lexical_plus": {
+          "loss": 219,
+          "gain": 228,
+          "severe": {
+            "n": 2,
+            "parent_severe": 2,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 1,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": 1,
+            "severe_without_words": 1,
+            "cues": {
+              "short": 0,
+              "contrast": 0,
+              "fragment": 0,
+              "repeat": 0,
+              "code": 1,
+              "word": 1
+            }
+          },
+          "severe_gain": 16,
+          "first_lost": 17,
+          "first_gained": 31,
+          "first_to_miss": 0,
+          "miss_to_first": 2,
+          "third_or_lower": 4,
+          "increment_loss": 0,
+          "increment_gain": 1,
+          "increment_lost_first": 5,
+          "increment_gained_first": 4,
+          "increment_overlap_r3": 0
+        },
+        "u57_plus": {
+          "loss": 232,
+          "gain": 254,
+          "severe": {
+            "n": 1,
+            "parent_severe": 1,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 1,
+            "complete_miss": 0,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 0,
+              "fragment": 0,
+              "repeat": 0,
+              "code": 1,
+              "word": 1
+            }
+          },
+          "severe_gain": 19,
+          "first_lost": 17,
+          "first_gained": 33,
+          "first_to_miss": 0,
+          "miss_to_first": 2,
+          "third_or_lower": 5,
+          "increment_loss": 1,
+          "increment_gain": 1,
+          "increment_lost_first": 3,
+          "increment_gained_first": 3,
+          "increment_overlap_r3": 0
+        }
+      },
+      "slices": {
+        "all": {
+          "n": 1024,
+          "delta": {
+            "r3": 0.0008502762818879445,
+            "single": 0.000594536949148292,
+            "r8": 0.010523062799204197,
+            "piece": 0.0026286103190513023,
+            "word_effect": 0.00789445248015289,
+            "competition": 0.0015002883936572919,
+            "piece_competition": 0.0009119675294800792,
+            "trees_competition": 0.00034809233726670213
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 1,
+            "lexical_plus": 2,
+            "u57_plus": 1
+          }
+        },
+        "short": {
+          "n": 556,
+          "delta": {
+            "r3": 5.2293040039272925e-05,
+            "single": 0.00013845244338111859,
+            "r8": 0.020661976223460367,
+            "piece": 0.003236856408700076,
+            "word_effect": 0.0174251198147603,
+            "competition": 0.0014016846153781918,
+            "piece_competition": 0.0012781170942765833,
+            "trees_competition": 0.00040793392634404517
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "contrast": {
+          "n": 47,
+          "delta": {
+            "r3": -0.0005431001968004985,
+            "single": -0.002133812144040772,
+            "r8": -0.005081896123289439,
+            "piece": 0.0013827356892296655,
+            "word_effect": -0.006464631812519106,
+            "competition": -0.0013136666651097934,
+            "piece_competition": -0.0051465235431028735,
+            "trees_competition": -0.005222068830038896
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "fragment": {
+          "n": 194,
+          "delta": {
+            "r3": -0.00045499298766410397,
+            "single": 0.00037590071655823444,
+            "r8": 0.027319966589869626,
+            "piece": 0.014727335229632604,
+            "word_effect": 0.012592631360237026,
+            "competition": 0.0025452614734580914,
+            "piece_competition": 0.003379276063350455,
+            "trees_competition": 0.0020558835836574185
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "repeat": {
+          "n": 6,
+          "delta": {
+            "r3": 0.0121665120195558,
+            "single": 0.0121665120195558,
+            "r8": -0.0018915910518353628,
+            "piece": -0.012299725819135058,
+            "word_effect": 0.010408134767299695,
+            "competition": 0.005879831596351248,
+            "piece_competition": 0.006096375747542145,
+            "trees_competition": -0.011651876656090493
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "code": {
+          "n": 68,
+          "delta": {
+            "r3": -0.0017199847436213324,
+            "single": -0.0018794668115204606,
+            "r8": 0.0012473736359126621,
+            "piece": -0.0022352802940521876,
+            "word_effect": 0.0034826539299648495,
+            "competition": -0.00012114207686652392,
+            "piece_competition": -0.005266714481766524,
+            "trees_competition": -0.003078454452837326
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 1,
+            "u57_plus": 1
+          }
+        },
+        "over32": {
+          "n": 0
+        },
+        "word": {
+          "n": 470,
+          "delta": {
+            "r3": 0.00015125984549865316,
+            "single": 0.00031032823493911093,
+            "r8": 0.02442678487081765,
+            "piece": 0.007226956488527093,
+            "word_effect": 0.01719982838229055,
+            "competition": 0.0007252240101007328,
+            "piece_competition": -0.000556564425893875,
+            "trees_competition": -0.0016031534559775077
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 0,
+            "lexical_plus": 1,
+            "u57_plus": 1
+          }
+        }
+      }
+    },
+    "physics": {
+      "n": 1039,
+      "events": {
+        "equal": {
+          "loss": 50,
+          "gain": 91,
+          "severe": {
+            "n": 3,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 3,
+            "r3_severe": 3,
+            "r3_and_parent_ok": 3,
+            "lost_first": 1,
+            "complete_miss": 2,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 0,
+              "fragment": 0,
+              "repeat": 1,
+              "code": 0,
+              "word": 1
+            }
+          },
+          "severe_gain": 12,
+          "first_lost": 3,
+          "first_gained": 10,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 3,
+          "increment_gain": 12,
+          "increment_lost_first": 3,
+          "increment_gained_first": 10,
+          "increment_overlap_r3": 3
+        },
+        "single": {
+          "loss": 58,
+          "gain": 92,
+          "severe": {
+            "n": 3,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 3,
+            "r3_severe": 3,
+            "r3_and_parent_ok": 3,
+            "lost_first": 1,
+            "complete_miss": 2,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 0,
+              "fragment": 0,
+              "repeat": 1,
+              "code": 0,
+              "word": 1
+            }
+          },
+          "severe_gain": 14,
+          "first_lost": 4,
+          "first_gained": 11,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 3,
+          "increment_gain": 14,
+          "increment_lost_first": 4,
+          "increment_gained_first": 11,
+          "increment_overlap_r3": 3
+        },
+        "fallback_plus": {
+          "loss": 99,
+          "gain": 148,
+          "severe": {
+            "n": 15,
+            "parent_severe": 14,
+            "parent_mild": 1,
+            "parent_ok": 0,
+            "r3_severe": 1,
+            "r3_and_parent_ok": 0,
+            "lost_first": 10,
+            "complete_miss": 5,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 1,
+              "fragment": 3,
+              "repeat": 0,
+              "code": 0,
+              "word": 9
+            }
+          },
+          "severe_gain": 31,
+          "first_lost": 18,
+          "first_gained": 24,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 1,
+          "increment_loss": 1,
+          "increment_gain": 11,
+          "increment_lost_first": 4,
+          "increment_gained_first": 13,
+          "increment_overlap_r3": 0
+        },
+        "lexical_plus": {
+          "loss": 112,
+          "gain": 186,
+          "severe": {
+            "n": 23,
+            "parent_severe": 21,
+            "parent_mild": 1,
+            "parent_ok": 1,
+            "r3_severe": 1,
+            "r3_and_parent_ok": 0,
+            "lost_first": 18,
+            "complete_miss": 5,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": 9,
+            "severe_without_words": 14,
+            "cues": {
+              "short": 1,
+              "contrast": 3,
+              "fragment": 5,
+              "repeat": 2,
+              "code": 0,
+              "word": 17
+            }
+          },
+          "severe_gain": 59,
+          "first_lost": 26,
+          "first_gained": 40,
+          "first_to_miss": 0,
+          "miss_to_first": 2,
+          "third_or_lower": 0,
+          "increment_loss": 2,
+          "increment_gain": 10,
+          "increment_lost_first": 4,
+          "increment_gained_first": 11,
+          "increment_overlap_r3": 0
+        },
+        "u57_plus": {
+          "loss": 124,
+          "gain": 213,
+          "severe": {
+            "n": 23,
+            "parent_severe": 21,
+            "parent_mild": 0,
+            "parent_ok": 2,
+            "r3_severe": 2,
+            "r3_and_parent_ok": 0,
+            "lost_first": 17,
+            "complete_miss": 6,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 2,
+              "contrast": 3,
+              "fragment": 4,
+              "repeat": 2,
+              "code": 0,
+              "word": 14
+            }
+          },
+          "severe_gain": 73,
+          "first_lost": 25,
+          "first_gained": 48,
+          "first_to_miss": 0,
+          "miss_to_first": 2,
+          "third_or_lower": 2,
+          "increment_loss": 7,
+          "increment_gain": 7,
+          "increment_lost_first": 7,
+          "increment_gained_first": 8,
+          "increment_overlap_r3": 0
+        }
+      },
+      "slices": {
+        "all": {
+          "n": 1039,
+          "delta": {
+            "r3": 0.005315702457019829,
+            "single": 0.005410154711914216,
+            "r8": 0.021416198425771252,
+            "piece": 0.009471577943939859,
+            "word_effect": 0.011944620481831394,
+            "competition": 0.003900131476956964,
+            "piece_competition": 0.005338884151993257,
+            "trees_competition": 0.000294607734440741
+          },
+          "severe": {
+            "equal": 3,
+            "single": 3,
+            "fallback_plus": 15,
+            "lexical_plus": 23,
+            "u57_plus": 23
+          }
+        },
+        "short": {
+          "n": 51,
+          "delta": {
+            "r3": 0.0,
+            "single": 0.0,
+            "r8": 0.034964126249967205,
+            "piece": 0.023776757167345352,
+            "word_effect": 0.011187369082621856,
+            "competition": 0.0019278589965227484,
+            "piece_competition": 0.004594832028522215,
+            "trees_competition": 0.00036843678335553
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 1,
+            "u57_plus": 2
+          }
+        },
+        "contrast": {
+          "n": 112,
+          "delta": {
+            "r3": 0.009187548554420971,
+            "single": 0.012100297440745445,
+            "r8": 0.020437404252803708,
+            "piece": 0.01738910066858883,
+            "word_effect": 0.003048303584214876,
+            "competition": 0.008443352997354105,
+            "piece_competition": 0.02170930202419093,
+            "trees_competition": -0.0030602367028272396
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 1,
+            "lexical_plus": 3,
+            "u57_plus": 3
+          }
+        },
+        "fragment": {
+          "n": 239,
+          "delta": {
+            "r3": 0.006530426756168936,
+            "single": 0.0062270355587510685,
+            "r8": 0.0661042251554078,
+            "piece": 0.011595547865550171,
+            "word_effect": 0.05450867728985764,
+            "competition": 0.005442699591016246,
+            "piece_competition": 0.008777939260207118,
+            "trees_competition": -0.002699221900198713
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 3,
+            "lexical_plus": 5,
+            "u57_plus": 4
+          }
+        },
+        "repeat": {
+          "n": 91,
+          "delta": {
+            "r3": 0.005111919863018688,
+            "single": 0.008104996239486866,
+            "r8": -0.0005164439567852787,
+            "piece": 0.00039782778796505937,
+            "word_effect": -0.0009142717447503387,
+            "competition": 0.002685316766211446,
+            "piece_competition": 0.006004659487516173,
+            "trees_competition": -0.005707983687228472
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 0,
+            "lexical_plus": 2,
+            "u57_plus": 2
+          }
+        },
+        "code": {
+          "n": 10,
+          "delta": {
+            "r3": -0.007665985192212737,
+            "single": -0.007665985192212737,
+            "r8": 0.09926635900044796,
+            "piece": -0.023363079552643717,
+            "word_effect": 0.12262943855309168,
+            "competition": -0.0007336409995520432,
+            "piece_competition": -0.023363079552643717,
+            "trees_competition": -0.0007336409995520432
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "over32": {
+          "n": 1
+        },
+        "word": {
+          "n": 422,
+          "delta": {
+            "r3": 0.007794649387194996,
+            "single": 0.007373075279824561,
+            "r8": 0.04024227012117835,
+            "piece": 0.01083359552254608,
+            "word_effect": 0.029408674598632268,
+            "competition": 0.004318062373561671,
+            "piece_competition": 0.007860394196696046,
+            "trees_competition": 0.0015071927571029926
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 9,
+            "lexical_plus": 17,
+            "u57_plus": 14
+          }
+        }
+      }
+    },
+    "programmers": {
+      "n": 876,
+      "events": {
+        "equal": {
+          "loss": 48,
+          "gain": 84,
+          "severe": {
+            "n": 6,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 6,
+            "r3_severe": 6,
+            "r3_and_parent_ok": 6,
+            "lost_first": 4,
+            "complete_miss": 2,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 1,
+              "fragment": 1,
+              "repeat": 0,
+              "code": 0,
+              "word": 2
+            }
+          },
+          "severe_gain": 11,
+          "first_lost": 9,
+          "first_gained": 9,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 6,
+          "increment_gain": 11,
+          "increment_lost_first": 9,
+          "increment_gained_first": 9,
+          "increment_overlap_r3": 6
+        },
+        "single": {
+          "loss": 52,
+          "gain": 91,
+          "severe": {
+            "n": 6,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 6,
+            "r3_severe": 6,
+            "r3_and_parent_ok": 6,
+            "lost_first": 4,
+            "complete_miss": 2,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 1,
+              "fragment": 1,
+              "repeat": 0,
+              "code": 0,
+              "word": 2
+            }
+          },
+          "severe_gain": 10,
+          "first_lost": 9,
+          "first_gained": 8,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 6,
+          "increment_gain": 10,
+          "increment_lost_first": 9,
+          "increment_gained_first": 8,
+          "increment_overlap_r3": 6
+        },
+        "fallback_plus": {
+          "loss": 74,
+          "gain": 162,
+          "severe": {
+            "n": 13,
+            "parent_severe": 10,
+            "parent_mild": 0,
+            "parent_ok": 3,
+            "r3_severe": 4,
+            "r3_and_parent_ok": 2,
+            "lost_first": 11,
+            "complete_miss": 2,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 2,
+              "fragment": 3,
+              "repeat": 1,
+              "code": 0,
+              "word": 8
+            }
+          },
+          "severe_gain": 34,
+          "first_lost": 20,
+          "first_gained": 24,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 3,
+          "increment_loss": 7,
+          "increment_gain": 16,
+          "increment_lost_first": 8,
+          "increment_gained_first": 11,
+          "increment_overlap_r3": 2
+        },
+        "lexical_plus": {
+          "loss": 71,
+          "gain": 188,
+          "severe": {
+            "n": 11,
+            "parent_severe": 9,
+            "parent_mild": 0,
+            "parent_ok": 2,
+            "r3_severe": 3,
+            "r3_and_parent_ok": 2,
+            "lost_first": 9,
+            "complete_miss": 2,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": 1,
+            "severe_without_words": 9,
+            "cues": {
+              "short": 0,
+              "contrast": 2,
+              "fragment": 4,
+              "repeat": 1,
+              "code": 0,
+              "word": 6
+            }
+          },
+          "severe_gain": 59,
+          "first_lost": 18,
+          "first_gained": 43,
+          "first_to_miss": 0,
+          "miss_to_first": 2,
+          "third_or_lower": 4,
+          "increment_loss": 2,
+          "increment_gain": 17,
+          "increment_lost_first": 5,
+          "increment_gained_first": 11,
+          "increment_overlap_r3": 2
+        },
+        "u57_plus": {
+          "loss": 90,
+          "gain": 208,
+          "severe": {
+            "n": 22,
+            "parent_severe": 15,
+            "parent_mild": 2,
+            "parent_ok": 5,
+            "r3_severe": 2,
+            "r3_and_parent_ok": 1,
+            "lost_first": 19,
+            "complete_miss": 4,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "short": 0,
+              "contrast": 6,
+              "fragment": 3,
+              "repeat": 2,
+              "code": 0,
+              "word": 8
+            }
+          },
+          "severe_gain": 66,
+          "first_lost": 27,
+          "first_gained": 46,
+          "first_to_miss": 1,
+          "miss_to_first": 2,
+          "third_or_lower": 9,
+          "increment_loss": 6,
+          "increment_gain": 6,
+          "increment_lost_first": 8,
+          "increment_gained_first": 7,
+          "increment_overlap_r3": 1
+        }
+      },
+      "slices": {
+        "all": {
+          "n": 876,
+          "delta": {
+            "r3": 0.003989898513621125,
+            "single": 0.004741856361362692,
+            "r8": 0.0319855980704326,
+            "piece": 0.014263293369208788,
+            "word_effect": 0.017722304701223813,
+            "competition": 0.007310790821008445,
+            "piece_competition": 0.004151156521174822,
+            "trees_competition": 0.002325729816016232
+          },
+          "severe": {
+            "equal": 6,
+            "single": 6,
+            "fallback_plus": 13,
+            "lexical_plus": 11,
+            "u57_plus": 22
+          }
+        },
+        "short": {
+          "n": 25,
+          "delta": {
+            "r3": 0.003211168434072498,
+            "single": 0.003211168434072498,
+            "r8": 0.007666529605177035,
+            "piece": 0.004486832573456125,
+            "word_effect": 0.0031796970317209093,
+            "competition": 0.0,
+            "piece_competition": 0.0,
+            "trees_competition": 0.0
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "contrast": {
+          "n": 180,
+          "delta": {
+            "r3": 0.011029483897031754,
+            "single": 0.011195803690193228,
+            "r8": 0.03229953895643865,
+            "piece": 0.01443004716701554,
+            "word_effect": 0.017869491789423122,
+            "competition": 0.013275510636466686,
+            "piece_competition": 0.010051795498487606,
+            "trees_competition": -6.046826655380243e-05
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 2,
+            "lexical_plus": 2,
+            "u57_plus": 6
+          }
+        },
+        "fragment": {
+          "n": 121,
+          "delta": {
+            "r3": 0.01106942374134474,
+            "single": 0.012984339634801853,
+            "r8": 0.0663978389652452,
+            "piece": 0.03510774331726735,
+            "word_effect": 0.031290095647977856,
+            "competition": 0.012618361665130978,
+            "piece_competition": 0.014577532111712426,
+            "trees_competition": -0.0023486845464343892
+          },
+          "severe": {
+            "equal": 1,
+            "single": 1,
+            "fallback_plus": 3,
+            "lexical_plus": 4,
+            "u57_plus": 3
+          }
+        },
+        "repeat": {
+          "n": 77,
+          "delta": {
+            "r3": 0.0100926016884218,
+            "single": 0.0057373098269120305,
+            "r8": 3.1467237786669173e-06,
+            "piece": -0.004978697118439758,
+            "word_effect": 0.00498184384221842,
+            "competition": 0.012919269761809625,
+            "piece_competition": 0.015311358237624972,
+            "trees_competition": 0.011587974211549865
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 1,
+            "lexical_plus": 1,
+            "u57_plus": 2
+          }
+        },
+        "code": {
+          "n": 6,
+          "delta": {
+            "r3": 0.05382839232080618,
+            "single": 0.053199190600268724,
+            "r8": 0.06016302217020599,
+            "piece": 0.016646368567687624,
+            "word_effect": 0.043516653602518364,
+            "competition": 0.028736104532257094,
+            "piece_competition": 0.0017322958021412649,
+            "trees_competition": 0.025033891478449782
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "over32": {
+          "n": 0
+        },
+        "word": {
+          "n": 289,
+          "delta": {
+            "r3": 0.0038963721879848126,
+            "single": 0.004504504591979129,
+            "r8": 0.06780137068690704,
+            "piece": 0.014082550900498536,
+            "word_effect": 0.053718819786408516,
+            "competition": 0.007954924470870527,
+            "piece_competition": -0.0016223753445421172,
+            "trees_competition": 0.002505522547290118
+          },
+          "severe": {
+            "equal": 2,
+            "single": 2,
+            "fallback_plus": 8,
+            "lexical_plus": 6,
+            "u57_plus": 8
+          }
+        }
+      }
+    },
+    "economics": {
+      "n": 103,
+      "events": {
+        "equal": {
+          "loss": 2,
+          "gain": 0,
+          "severe": {
+            "n": 0,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 0,
+            "complete_miss": 0,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 0,
+              "fragment": 0,
+              "code": 0,
+              "over32": 0
+            }
+          },
+          "severe_gain": 0,
+          "first_lost": 0,
+          "first_gained": 0,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 0,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 0,
+          "increment_overlap_r3": 0
+        },
+        "single": {
+          "loss": 3,
+          "gain": 0,
+          "severe": {
+            "n": 1,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 1,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 0,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 1,
+              "fragment": 0,
+              "code": 0,
+              "over32": 0
+            }
+          },
+          "severe_gain": 0,
+          "first_lost": 0,
+          "first_gained": 0,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 1,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 0,
+          "increment_overlap_r3": 0
+        },
+        "fallback_plus": {
+          "loss": 23,
+          "gain": 19,
+          "severe": {
+            "n": 3,
+            "parent_severe": 3,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 2,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 2,
+              "fragment": 1,
+              "code": 0,
+              "over32": 3
+            }
+          },
+          "severe_gain": 0,
+          "first_lost": 7,
+          "first_gained": 1,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 1,
+          "increment_loss": 0,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 0,
+          "increment_overlap_r3": 0
+        },
+        "lexical_plus": {
+          "loss": 24,
+          "gain": 21,
+          "severe": {
+            "n": 3,
+            "parent_severe": 2,
+            "parent_mild": 1,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 2,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": 0,
+            "severe_without_words": 2,
+            "cues": {
+              "contrast": 1,
+              "fragment": 1,
+              "code": 0,
+              "over32": 3
+            }
+          },
+          "severe_gain": 1,
+          "first_lost": 7,
+          "first_gained": 2,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 1,
+          "increment_loss": 1,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 0,
+          "increment_overlap_r3": 0
+        },
+        "u57_plus": {
+          "loss": 25,
+          "gain": 18,
+          "severe": {
+            "n": 3,
+            "parent_severe": 2,
+            "parent_mild": 1,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 2,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 1,
+              "fragment": 1,
+              "code": 0,
+              "over32": 3
+            }
+          },
+          "severe_gain": 1,
+          "first_lost": 7,
+          "first_gained": 2,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 1,
+          "increment_loss": 1,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 0,
+          "increment_overlap_r3": 0
+        }
+      },
+      "slices": {
+        "all": {
+          "n": 103,
+          "delta": {
+            "r3": -0.0022217883863593552,
+            "single": -0.0053468383038224425,
+            "r8": -0.00758998731578118,
+            "piece": -0.014883295949574507,
+            "word_effect": 0.007293308633793329,
+            "competition": -0.003427664936845936,
+            "piece_competition": -0.000179987568195224,
+            "trees_competition": -0.004662879792889402
+          },
+          "severe": {
+            "equal": 0,
+            "single": 1,
+            "fallback_plus": 3,
+            "lexical_plus": 3,
+            "u57_plus": 3
+          }
+        },
+        "short": {
+          "n": 0
+        },
+        "contrast": {
+          "n": 73,
+          "delta": {
+            "r3": -0.003134852106781008,
+            "single": -0.007544169113612488,
+            "r8": -0.0035214377953887398,
+            "piece": -0.009198983826241786,
+            "word_effect": 0.005677546030853048,
+            "competition": 0.0038103015640733617,
+            "piece_competition": 0.002807685911298978,
+            "trees_competition": 0.0028888124656181774
+          },
+          "severe": {
+            "equal": 0,
+            "single": 1,
+            "fallback_plus": 2,
+            "lexical_plus": 1,
+            "u57_plus": 1
+          }
+        },
+        "fragment": {
+          "n": 60,
+          "delta": {
+            "r3": 0.0,
+            "single": 0.0,
+            "r8": -0.010249590657840946,
+            "piece": -0.023512708988577692,
+            "word_effect": 0.01326311833073674,
+            "competition": 0.001421886584439648,
+            "piece_competition": 0.004289677198583851,
+            "trees_competition": 0.001421886584439648
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 1,
+            "lexical_plus": 1,
+            "u57_plus": 1
+          }
+        },
+        "repeat": {
+          "n": 103
+        },
+        "code": {
+          "n": 24,
+          "delta": {
+            "r3": 0.0,
+            "single": 0.0,
+            "r8": 0.021895651337868974,
+            "piece": -0.0012322024272370194,
+            "word_effect": 0.023127853765105996,
+            "competition": 0.005757421316181448,
+            "piece_competition": -0.0012658647841823564,
+            "trees_competition": 0.005757421316181448
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "over32": {
+          "n": 98,
+          "delta": {
+            "r3": 0.0,
+            "single": 0.0,
+            "r8": -0.01183269133724593,
+            "piece": -0.0190514615426407,
+            "word_effect": 0.007218770205394771,
+            "competition": -0.0037771267829783887,
+            "piece_competition": 0.0002480690839223457,
+            "trees_competition": -0.0037771267829783887
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 3,
+            "lexical_plus": 3,
+            "u57_plus": 3
+          }
+        }
+      }
+    },
+    "psychology": {
+      "n": 101,
+      "events": {
+        "equal": {
+          "loss": 2,
+          "gain": 0,
+          "severe": {
+            "n": 0,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 0,
+            "complete_miss": 0,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 0,
+              "fragment": 0,
+              "over32": 0
+            }
+          },
+          "severe_gain": 0,
+          "first_lost": 1,
+          "first_gained": 0,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 1,
+          "increment_loss": 0,
+          "increment_gain": 0,
+          "increment_lost_first": 1,
+          "increment_gained_first": 0,
+          "increment_overlap_r3": 0
+        },
+        "single": {
+          "loss": 3,
+          "gain": 0,
+          "severe": {
+            "n": 1,
+            "parent_severe": 0,
+            "parent_mild": 0,
+            "parent_ok": 1,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 1,
+            "complete_miss": 0,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 1,
+              "fragment": 0,
+              "over32": 0
+            }
+          },
+          "severe_gain": 0,
+          "first_lost": 1,
+          "first_gained": 0,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 1,
+          "increment_loss": 1,
+          "increment_gain": 0,
+          "increment_lost_first": 1,
+          "increment_gained_first": 0,
+          "increment_overlap_r3": 0
+        },
+        "fallback_plus": {
+          "loss": 22,
+          "gain": 25,
+          "severe": {
+            "n": 2,
+            "parent_severe": 2,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 1,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 0,
+              "fragment": 2,
+              "over32": 2
+            }
+          },
+          "severe_gain": 3,
+          "first_lost": 2,
+          "first_gained": 5,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 0,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 1,
+          "increment_overlap_r3": 0
+        },
+        "lexical_plus": {
+          "loss": 21,
+          "gain": 29,
+          "severe": {
+            "n": 2,
+            "parent_severe": 2,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 1,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": 1,
+            "severe_without_words": 1,
+            "cues": {
+              "contrast": 0,
+              "fragment": 2,
+              "over32": 1
+            }
+          },
+          "severe_gain": 3,
+          "first_lost": 2,
+          "first_gained": 7,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 0,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 1,
+          "increment_overlap_r3": 0
+        },
+        "u57_plus": {
+          "loss": 21,
+          "gain": 29,
+          "severe": {
+            "n": 2,
+            "parent_severe": 2,
+            "parent_mild": 0,
+            "parent_ok": 0,
+            "r3_severe": 0,
+            "r3_and_parent_ok": 0,
+            "lost_first": 1,
+            "complete_miss": 1,
+            "worst": 0,
+            "worst_parent_ok": 0,
+            "worst_r3": 0,
+            "recovered_without_words": null,
+            "severe_without_words": null,
+            "cues": {
+              "contrast": 0,
+              "fragment": 2,
+              "over32": 1
+            }
+          },
+          "severe_gain": 3,
+          "first_lost": 2,
+          "first_gained": 7,
+          "first_to_miss": 0,
+          "miss_to_first": 0,
+          "third_or_lower": 0,
+          "increment_loss": 0,
+          "increment_gain": 0,
+          "increment_lost_first": 0,
+          "increment_gained_first": 1,
+          "increment_overlap_r3": 0
+        }
+      },
+      "slices": {
+        "all": {
+          "n": 101,
+          "delta": {
+            "r3": -0.002569536867062475,
+            "single": -0.004425409860562009,
+            "r8": 0.026369130805788184,
+            "piece": 0.01514518468393761,
+            "word_effect": 0.011223946121850575,
+            "competition": 0.005004196839283124,
+            "piece_competition": 0.004711789828725895,
+            "trees_competition": 0.004267307424489895
+          },
+          "severe": {
+            "equal": 0,
+            "single": 1,
+            "fallback_plus": 2,
+            "lexical_plus": 2,
+            "u57_plus": 2
+          }
+        },
+        "short": {
+          "n": 0
+        },
+        "contrast": {
+          "n": 81,
+          "delta": {
+            "r3": -0.002896782259399732,
+            "single": -0.005210895498207793,
+            "r8": 0.03699847884904978,
+            "piece": 0.025352514310315988,
+            "word_effect": 0.011645964538733792,
+            "competition": 0.0040622627258126666,
+            "piece_competition": 0.00297395438297527,
+            "trees_competition": 0.0048912817580128685
+          },
+          "severe": {
+            "equal": 0,
+            "single": 1,
+            "fallback_plus": 0,
+            "lexical_plus": 0,
+            "u57_plus": 0
+          }
+        },
+        "fragment": {
+          "n": 73,
+          "delta": {
+            "r3": 0.0,
+            "single": -0.0010997152171481157,
+            "r8": 0.031154879861024692,
+            "piece": 0.017400054200372755,
+            "word_effect": 0.013754825660651948,
+            "competition": 0.006808393129210244,
+            "piece_competition": 0.005968673503828509,
+            "trees_competition": 0.005489061232305152
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 2,
+            "lexical_plus": 2,
+            "u57_plus": 2
+          }
+        },
+        "repeat": {
+          "n": 101
+        },
+        "code": {
+          "n": 4
+        },
+        "over32": {
+          "n": 95,
+          "delta": {
+            "r3": 0.0,
+            "single": 0.0,
+            "r8": 0.0350460901799116,
+            "piece": 0.0192283132879595,
+            "word_effect": 0.015817776891952108,
+            "competition": 0.0048745346182883535,
+            "piece_competition": 0.005096823404113249,
+            "trees_competition": 0.0048745346182883535
+          },
+          "severe": {
+            "equal": 0,
+            "single": 0,
+            "fallback_plus": 2,
+            "lexical_plus": 1,
+            "u57_plus": 1
+          }
+        }
+      }
+    }
+  },
+  "four": {
+    "all": {
+      "yes": {
+        "r3": {
+          "mean": 0.003858573147498411,
+          "ci": [
+            0.002456617204056513,
+            0.005335793029786075
+          ],
+          "leave_one_out": [
+            0.0033728633776579386,
+            0.004861338769368567
+          ]
+        },
+        "single": {
+          "mean": 0.004313293204850462,
+          "ci": [
+            0.0028057272290623746,
+            0.005895055031393034
+          ],
+          "leave_one_out": [
+            0.003582182674141734,
+            0.005552878623417853
+          ]
+        },
+        "r8": {
+          "mean": 0.020469434713294814,
+          "ci": [
+            0.017131616307477834,
+            0.02399154890248422
+          ],
+          "leave_one_out": [
+            0.016630713594248885,
+            0.023784892017991683
+          ]
+        },
+        "piece": {
+          "mean": 0.009294470954433197,
+          "ci": [
+            0.006904160623920321,
+            0.01174527509304039
+          ],
+          "leave_one_out": [
+            0.007638196816174666,
+            0.011516424499560494
+          ]
+        },
+        "word_effect": {
+          "mean": 0.011174963758861609,
+          "ci": [
+            0.008758384749125533,
+            0.013725188182356178
+          ],
+          "leave_one_out": [
+            0.008992516778074207,
+            0.012520459221069364
+          ]
+        },
+        "competition": {
+          "mean": 0.004379862999403026,
+          "ci": [
+            0.0029407249159290566,
+            0.00584468241063001
+          ],
+          "leave_one_out": [
+            0.0034028870588678852,
+            0.00533972120131827
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.003941752759836416,
+          "ci": [
+            0.0024678247604020508,
+            0.005472310041450277
+          ],
+          "leave_one_out": [
+            0.0034673360675493863,
+            0.004951681169955194
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0010193781355385908,
+          "ci": [
+            -0.0004495334550737912,
+            0.002525301741139495
+          ],
+          "leave_one_out": [
+            0.0005839275753793771,
+            0.001260968269237874
+          ]
+        }
+      }
+    },
+    "short": {
+      "yes": {
+        "r3": {
+          "mean": 0.0008512215696993991,
+          "ci": [
+            -0.002428248289128993,
+            0.003959942099403114
+          ],
+          "leave_one_out": [
+            6.457261490836613e-05,
+            0.001134962092932532
+          ]
+        },
+        "single": {
+          "mean": 0.0008727614205348604,
+          "ci": [
+            -0.002391476600647959,
+            0.004000331172294173
+          ],
+          "leave_one_out": [
+            9.329241602231457e-05,
+            0.0011636818940464805
+          ]
+        },
+        "r8": {
+          "mean": 0.04198655637086079,
+          "ci": [
+            0.023640098442692485,
+            0.0688230673945214
+          ],
+          "leave_one_out": [
+            0.021097544026201526,
+            0.05342656529275538
+          ]
+        },
+        "piece": {
+          "mean": 0.014243723425827453,
+          "ci": [
+            0.006097039378340835,
+            0.025533996199742427
+          ],
+          "leave_one_out": [
+            0.010500148716500518,
+            0.017912679098203245
+          ]
+        },
+        "word_effect": {
+          "mean": 0.027742832945033345,
+          "ci": [
+            0.013235373424209022,
+            0.048528484169499404
+          ],
+          "leave_one_out": [
+            0.010597395309701024,
+            0.03593054491613749
+          ]
+        },
+        "competition": {
+          "mean": 0.0007321436729630991,
+          "ci": [
+            -0.003242358372344969,
+            0.005911410616551632
+          ],
+          "leave_one_out": [
+            0.000333571898443216,
+            0.0011098478706336467
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.0012849035968952492,
+          "ci": [
+            -0.0024306556483369764,
+            0.006245892058595319
+          ],
+          "leave_one_out": [
+            0.00018159411968626023,
+            0.0019576497075995997
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.00359213449559123,
+          "ci": [
+            5.9726714563389156e-05,
+            0.012876651361605916
+          ],
+          "leave_one_out": [
+            0.0002587902365665251,
+            0.004789512660788306
+          ]
+        }
+      },
+      "no": {
+        "r3": {
+          "mean": 0.004174287528623231,
+          "ci": [
+            0.002678631293902552,
+            0.005735698281334155
+          ],
+          "leave_one_out": [
+            0.003702351369863497,
+            0.004966280819936801
+          ]
+        },
+        "single": {
+          "mean": 0.004535251589812996,
+          "ci": [
+            0.002927517205108721,
+            0.006181047688908277
+          ],
+          "leave_one_out": [
+            0.003870876152689257,
+            0.005668208474873204
+          ]
+        },
+        "r8": {
+          "mean": 0.017387788199056668,
+          "ci": [
+            0.014019947521479496,
+            0.020973854536341326
+          ],
+          "leave_one_out": [
+            0.012283709502553612,
+            0.023691155258185864
+          ]
+        },
+        "piece": {
+          "mean": 0.008988486429961376,
+          "ci": [
+            0.006398690896810919,
+            0.011585572613075117
+          ],
+          "leave_one_out": [
+            0.007134482424793587,
+            0.01134931751667835
+          ]
+        },
+        "word_effect": {
+          "mean": 0.008399301769095287,
+          "ci": [
+            0.0059863085788544506,
+            0.010954224816190312
+          ],
+          "leave_one_out": [
+            0.005149227077760016,
+            0.012341837741507511
+          ]
+        },
+        "competition": {
+          "mean": 0.004492744334034196,
+          "ci": [
+            0.002944997117208324,
+            0.006086834057114959
+          ],
+          "leave_one_out": [
+            0.0034818053089890346,
+            0.00545118142760486
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.003878302714205495,
+          "ci": [
+            0.0022793720878220656,
+            0.005509389190852638
+          ],
+          "leave_one_out": [
+            0.0033757889732106278,
+            0.005012080509417995
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0010070675263873928,
+          "ci": [
+            -0.0007621404358646412,
+            0.0028391893753393987
+          ],
+          "leave_one_out": [
+            0.0005447389506433474,
+            0.0012504238739910153
+          ]
+        }
+      },
+      "difference": {
+        "r3": {
+          "mean": -0.0033230659589238314,
+          "ci": [
+            -0.006887499258643627,
+            0.00012166147683234835
+          ],
+          "leave_one_out": [
+            -0.004163552281430523,
+            -0.0025673892769309645
+          ]
+        },
+        "single": {
+          "mean": -0.003662490169278135,
+          "ci": [
+            -0.007305208469425814,
+            -0.00013951564976694134
+          ],
+          "leave_one_out": [
+            -0.004550677395287096,
+            -0.002754335860204718
+          ]
+        },
+        "r8": {
+          "mean": 0.02459876817180412,
+          "ci": [
+            0.006257637403382724,
+            0.05157721996300665
+          ],
+          "leave_one_out": [
+            0.00379935289929866,
+            0.041142855790201764
+          ]
+        },
+        "piece": {
+          "mean": 0.005255236995866077,
+          "ci": [
+            -0.0031873766016801484,
+            0.016919358453199952
+          ],
+          "leave_one_out": [
+            0.0019924478389151245,
+            0.010361537951824309
+          ]
+        },
+        "word_effect": {
+          "mean": 0.019343531175938056,
+          "ci": [
+            0.004804344736778284,
+            0.0400309782546562
+          ],
+          "leave_one_out": [
+            0.0016957522880986925,
+            0.03078131783837747
+          ]
+        },
+        "competition": {
+          "mean": -0.0037606006610710965,
+          "ci": [
+            -0.008041999797268497,
+            0.0016299415708974656
+          ],
+          "leave_one_out": [
+            -0.004942218068780124,
+            -0.002505613745038235
+          ]
+        },
+        "piece_competition": {
+          "mean": -0.002593399117310246,
+          "ci": [
+            -0.006741716509521043,
+            0.002770129185753055
+          ],
+          "leave_one_out": [
+            -0.003724914744983191,
+            -0.0014181392656110285
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0025850669692038366,
+          "ci": [
+            -0.001647005811745471,
+            0.01215041244864815
+          ],
+          "leave_one_out": [
+            -0.0007284925827595549,
+            0.004244773710144958
+          ]
+        }
+      }
+    },
+    "contrast": {
+      "yes": {
+        "r3": {
+          "mean": 0.007626425975348549,
+          "ci": [
+            0.003341232382947298,
+            0.01211111851823801
+          ],
+          "leave_one_out": [
+            0.006492073334787481,
+            0.010349601366064899
+          ]
+        },
+        "single": {
+          "mean": 0.007790125610194436,
+          "ci": [
+            0.0027062114781482853,
+            0.013115183774436023
+          ],
+          "leave_one_out": [
+            0.006353401666677433,
+            0.011098104861606173
+          ]
+        },
+        "r8": {
+          "mean": 0.015389060337596855,
+          "ci": [
+            0.006240355879356439,
+            0.024917933200369117
+          ],
+          "leave_one_out": [
+            0.009752234131316255,
+            0.02221271249122562
+          ]
+        },
+        "piece": {
+          "mean": 0.011163136791801738,
+          "ci": [
+            0.003994079814967348,
+            0.018617850005223875
+          ],
+          "leave_one_out": [
+            0.009087815499539372,
+            0.014423270492659096
+          ]
+        },
+        "word_effect": {
+          "mean": 0.004225923545795117,
+          "ci": [
+            -0.002581846786377136,
+            0.01148541893655108
+          ],
+          "leave_one_out": [
+            -0.00032193253541421804,
+            0.007789441998566525
+          ]
+        },
+        "competition": {
+          "mean": 0.006937832172215486,
+          "ci": [
+            0.002155655610490384,
+            0.012016181256671142
+          ],
+          "leave_one_out": [
+            0.004825272684131753,
+            0.009688331784657245
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.009292748093219633,
+          "ci": [
+            0.003937240253300468,
+            0.015076401914403842
+          ],
+          "leave_one_out": [
+            0.005153896782895868,
+            0.014105838638660469
+          ]
+        },
+        "trees_competition": {
+          "mean": -0.002789171663534191,
+          "ci": [
+            -0.008262739513124813,
+            0.0026177469992790517
+          ],
+          "leave_one_out": [
+            -0.003698739462527654,
+            -0.0019782059413659563
+          ]
+        }
+      },
+      "no": {
+        "r3": {
+          "mean": 0.0032477791034324606,
+          "ci": [
+            0.0017519268191783209,
+            0.0048480064056672335
+          ],
+          "leave_one_out": [
+            0.002644843119530532,
+            0.004024603246097297
+          ]
+        },
+        "single": {
+          "mean": 0.0036918816221206347,
+          "ci": [
+            0.0021163413237291887,
+            0.00530609176566351
+          ],
+          "leave_one_out": [
+            0.0028001242879171113,
+            0.004680579451569318
+          ]
+        },
+        "r8": {
+          "mean": 0.020706837084267946,
+          "ci": [
+            0.017061648216290515,
+            0.02448607092841627
+          ],
+          "leave_one_out": [
+            0.01697431395836301,
+            0.023851195462688306
+          ]
+        },
+        "piece": {
+          "mean": 0.009053170784156853,
+          "ci": [
+            0.006395984940399509,
+            0.011685346349540967
+          ],
+          "leave_one_out": [
+            0.0073308385832033425,
+            0.011174712738031473
+          ]
+        },
+        "word_effect": {
+          "mean": 0.011653666300111084,
+          "ci": [
+            0.009129783543170263,
+            0.014314306937459375
+          ],
+          "leave_one_out": [
+            0.009643475375159655,
+            0.013096309415758687
+          ]
+        },
+        "competition": {
+          "mean": 0.0038654835757685503,
+          "ci": [
+            0.0023569008846810336,
+            0.005426886946645909
+          ],
+          "leave_one_out": [
+            0.0032312478114464803,
+            0.004608758841944138
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.003086798549103777,
+          "ci": [
+            0.001581965220798918,
+            0.0046559426067248316
+          ],
+          "leave_one_out": [
+            0.002396520651192166,
+            0.003714591393102738
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0013811572204527212,
+          "ci": [
+            -8.60801290396872e-05,
+            0.002877687395995542
+          ],
+          "leave_one_out": [
+            0.0008605929573421803,
+            0.001636191958088128
+          ]
+        }
+      },
+      "difference": {
+        "r3": {
+          "mean": 0.00437864687191609,
+          "ci": [
+            -0.00016240046687025043,
+            0.009088457759501012
+          ],
+          "leave_one_out": [
+            0.0028848065591698664,
+            0.006324998119967603
+          ]
+        },
+        "single": {
+          "mean": 0.004098243988073801,
+          "ci": [
+            -0.0012587595841093947,
+            0.009649196606634962
+          ],
+          "leave_one_out": [
+            0.002756634771428119,
+            0.006417525410036853
+          ]
+        },
+        "r8": {
+          "mean": -0.005317776746671088,
+          "ci": [
+            -0.015335702942517761,
+            0.004834558724875
+          ],
+          "leave_one_out": [
+            -0.007222079827046749,
+            -0.0016384829714626847
+          ]
+        },
+        "piece": {
+          "mean": 0.0021099660076448847,
+          "ci": [
+            -0.005724353729688996,
+            0.01000742479312156
+          ],
+          "leave_one_out": [
+            -0.00014475086463971594,
+            0.003248557754627624
+          ]
+        },
+        "word_effect": {
+          "mean": -0.007427742754315967,
+          "ci": [
+            -0.014863478764963148,
+            0.00011281062392745229
+          ],
+          "leave_one_out": [
+            -0.009965407910573874,
+            -0.004887040726090302
+          ]
+        },
+        "competition": {
+          "mean": 0.003072348596446936,
+          "ci": [
+            -0.001918115000623354,
+            0.008221529875990865
+          ],
+          "leave_one_out": [
+            0.0015940248726852733,
+            0.005079572942713109
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.006205949544115856,
+          "ci": [
+            0.0005213734595334217,
+            0.012117342126087227
+          ],
+          "leave_one_out": [
+            0.0021585029630953657,
+            0.010391247245557731
+          ]
+        },
+        "trees_competition": {
+          "mean": -0.004170328883986912,
+          "ci": [
+            -0.009899164942083304,
+            0.0014849718337197598
+          ],
+          "leave_one_out": [
+            -0.004559332419869834,
+            -0.0036143978994540842
+          ]
+        }
+      }
+    },
+    "fragment": {
+      "yes": {
+        "r3": {
+          "mean": 0.005922937557309714,
+          "ci": [
+            0.002123247638948269,
+            0.010516844897248967
+          ],
+          "leave_one_out": [
+            0.0042074421626313715,
+            0.00804891440563432
+          ]
+        },
+        "single": {
+          "mean": 0.00699251041879145,
+          "ci": [
+            0.002834563598028152,
+            0.01181563419987053
+          ],
+          "leave_one_out": [
+            0.004995234013454649,
+            0.009198046986202522
+          ]
+        },
+        "r8": {
+          "mean": 0.048623254577979294,
+          "ci": [
+            0.03677531079929768,
+            0.060759483180670086
+          ],
+          "leave_one_out": [
+            0.04269839311555732,
+            0.05572435057401585
+          ]
+        },
+        "piece": {
+          "mean": 0.019205180190254786,
+          "ci": [
+            0.012058938170979952,
+            0.026454311194652393
+          ],
+          "leave_one_out": [
+            0.013904325814583932,
+            0.021741724298489657
+          ]
+        },
+        "word_effect": {
+          "mean": 0.029418074387724508,
+          "ci": [
+            0.02057129753461022,
+            0.03884425346728261
+          ],
+          "leave_one_out": [
+            0.021054540087013462,
+            0.035026555396887
+          ]
+        },
+        "competition": {
+          "mean": 0.006469598032708048,
+          "ci": [
+            0.002166914895078171,
+            0.011020825836575715
+          ],
+          "leave_one_out": [
+            0.0044200101552337384,
+            0.0077777102191247
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.008234597727664038,
+          "ci": [
+            0.0039796071096136944,
+            0.012871702309459103
+          ],
+          "leave_one_out": [
+            0.006120286266314577,
+            0.009853038282435233
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.00011705206021758784,
+          "ci": [
+            -0.004480548003534477,
+            0.004264474252650102
+          ],
+          "leave_one_out": [
+            -0.0009973409543252278,
+            0.0010558100470230215
+          ]
+        }
+      },
+      "no": {
+        "r3": {
+          "mean": 0.0034719317478258582,
+          "ci": [
+            0.001974602974410611,
+            0.005031259449850861
+          ],
+          "leave_one_out": [
+            0.0029783078062181334,
+            0.00424412122510914
+          ]
+        },
+        "single": {
+          "mean": 0.0038038599981309036,
+          "ci": [
+            0.002201056273802151,
+            0.005440155082597564
+          ],
+          "leave_one_out": [
+            0.0030775423443527576,
+            0.004856600038907247
+          ]
+        },
+        "r8": {
+          "mean": 0.013604614331468631,
+          "ci": [
+            0.010332352645557256,
+            0.016959878901646762
+          ],
+          "leave_one_out": [
+            0.009315977874671514,
+            0.015940472607439946
+          ]
+        },
+        "piece": {
+          "mean": 0.0072743256261278855,
+          "ci": [
+            0.004645988889132219,
+            0.009926755539968088
+          ],
+          "leave_one_out": [
+            0.006058214278529212,
+            0.009765528974532036
+          ]
+        },
+        "word_effect": {
+          "mean": 0.006330288705340742,
+          "ci": [
+            0.0042200093620993325,
+            0.008664408277078142
+          ],
+          "leave_one_out": [
+            0.003257763596142297,
+            0.008697515436976472
+          ]
+        },
+        "competition": {
+          "mean": 0.003958561649234794,
+          "ci": [
+            0.002466672656675596,
+            0.005469905871036887
+          ],
+          "leave_one_out": [
+            0.0031246910300072963,
+            0.0048594016410463126
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.003064442400958993,
+          "ci": [
+            0.0014633206202105723,
+            0.0046802151471317935
+          ],
+          "leave_one_out": [
+            0.0023756374097510945,
+            0.0039741660952956805
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.001166365247536597,
+          "ci": [
+            -0.00035043065686116923,
+            0.002772778760709981
+          ],
+          "leave_one_out": [
+            0.000530195540225935,
+            0.0015721797123252766
+          ]
+        }
+      },
+      "difference": {
+        "r3": {
+          "mean": 0.0024510058094838545,
+          "ci": [
+            -0.0017764491522756797,
+            0.007267597267043128
+          ],
+          "leave_one_out": [
+            0.0005299662009515914,
+            0.0038047931805251785
+          ]
+        },
+        "single": {
+          "mean": 0.0031886504206605462,
+          "ci": [
+            -0.0013146006138347538,
+            0.00825023196764608
+          ],
+          "leave_one_out": [
+            0.0010637125487250089,
+            0.004341446947295274
+          ]
+        },
+        "r8": {
+          "mean": 0.03501864024651066,
+          "ci": [
+            0.022645933185256928,
+            0.047553911171334506
+          ],
+          "leave_one_out": [
+            0.027345328756975724,
+            0.039783877966575905
+          ]
+        },
+        "piece": {
+          "mean": 0.011930854564126903,
+          "ci": [
+            0.004277897475501779,
+            0.01950684301599805
+          ],
+          "leave_one_out": [
+            0.007846111536054723,
+            0.014988304106938738
+          ]
+        },
+        "word_effect": {
+          "mean": 0.023087785682383764,
+          "ci": [
+            0.014046366129986542,
+            0.032809322288612136
+          ],
+          "leave_one_out": [
+            0.012357024650036989,
+            0.02885161176397909
+          ]
+        },
+        "competition": {
+          "mean": 0.0025110363834732544,
+          "ci": [
+            -0.002068567359174228,
+            0.0073105504548395825
+          ],
+          "leave_one_out": [
+            0.0012953191252264417,
+            0.0031502727653353463
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.005170155326705045,
+          "ci": [
+            0.0005145575265719206,
+            0.010093497491150152
+          ],
+          "leave_one_out": [
+            0.0028610878893325815,
+            0.0065359450686722385
+          ]
+        },
+        "trees_competition": {
+          "mean": -0.0010493131873190091,
+          "ci": [
+            -0.005871232311061983,
+            0.003347528193520741
+          ],
+          "leave_one_out": [
+            -0.0024016111411347013,
+            0.0004087687222089787
+          ]
+        }
+      }
+    },
+    "repeat": {
+      "yes": {
+        "r3": {
+          "mean": 0.007167132877784852,
+          "ci": [
+            0.00046278749887275977,
+            0.015212441971574623
+          ],
+          "leave_one_out": [
+            0.005500673163861203,
+            0.009123677856998762
+          ]
+        },
+        "single": {
+          "mean": 0.006543718867864263,
+          "ci": [
+            -0.0005789430944117738,
+            0.015127061528348607
+          ],
+          "leave_one_out": [
+            0.004669454483967083,
+            0.008669606028651565
+          ]
+        },
+        "r8": {
+          "mean": 0.0018390904365353411,
+          "ci": [
+            -0.009928841655222967,
+            0.012122731827848596
+          ],
+          "leave_one_out": [
+            -0.0008016294282806579,
+            0.003082650932658909
+          ]
+        },
+        "piece": {
+          "mean": -0.003146013762490225,
+          "ci": [
+            -0.01320904863599285,
+            0.005578981546519663
+          ],
+          "leave_one_out": [
+            -0.005626865049869918,
+            -9.477641027528089e-05
+          ]
+        },
+        "word_effect": {
+          "mean": 0.004985104199025564,
+          "ci": [
+            -0.007456593099186947,
+            0.018522948607226156
+          ],
+          "leave_one_out": [
+            0.0031774273429341867,
+            0.006951562846950865
+          ]
+        },
+        "competition": {
+          "mean": 0.005872290320639515,
+          "ci": [
+            -0.00010745926133567084,
+            0.012892886866028496
+          ],
+          "leave_one_out": [
+            0.0035232971735828108,
+            0.0071614727081241066
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.007302993957698357,
+          "ci": [
+            0.0012232119663187142,
+            0.014251247908877463
+          ],
+          "leave_one_out": [
+            0.004633539197722818,
+            0.00913746449089443
+          ]
+        },
+        "trees_competition": {
+          "mean": -0.001257583810723111,
+          "ci": [
+            -0.009900154387552857,
+            0.006502956343404006
+          ],
+          "leave_one_out": [
+            -0.005539436484814104,
+            0.002207180471066016
+          ]
+        }
+      },
+      "no": {
+        "r3": {
+          "mean": 0.0037459687395264636,
+          "ci": [
+            0.0023167201420387163,
+            0.005270138489684871
+          ],
+          "leave_one_out": [
+            0.0031735404867093025,
+            0.0047334318489901245
+          ]
+        },
+        "single": {
+          "mean": 0.004281188366799717,
+          "ci": [
+            0.0027536604874879664,
+            0.005918432506486399
+          ],
+          "leave_one_out": [
+            0.0034412431634469596,
+            0.005532806897772735
+          ]
+        },
+        "r8": {
+          "mean": 0.021879691965434492,
+          "ci": [
+            0.01834586337589321,
+            0.025546216510357687
+          ],
+          "leave_one_out": [
+            0.017483668714877196,
+            0.025640844738229585
+          ]
+        },
+        "piece": {
+          "mean": 0.010073466054011292,
+          "ci": [
+            0.007537413928370612,
+            0.012706599179122818
+          ],
+          "leave_one_out": [
+            0.00805873710432763,
+            0.01252575587763937
+          ]
+        },
+        "word_effect": {
+          "mean": 0.011806225911423194,
+          "ci": [
+            0.009260576501444824,
+            0.014514778637508604
+          ],
+          "leave_one_out": [
+            0.009424931610549556,
+            0.013336237166563682
+          ]
+        },
+        "competition": {
+          "mean": 0.004299982241594198,
+          "ci": [
+            0.00283395686831148,
+            0.005810568410991057
+          ],
+          "leave_one_out": [
+            0.003476543286020442,
+            0.005241817734854163
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.0036906445470768195,
+          "ci": [
+            0.00221154307299021,
+            0.005260835566347069
+          ],
+          "leave_one_out": [
+            0.0030773430492740937,
+            0.0046270556974441586
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0009622238748873084,
+          "ci": [
+            -0.0005606724046103747,
+            0.0024880531694204044
+          ],
+          "leave_one_out": [
+            0.0008052574883600159,
+            0.001143358809837418
+          ]
+        }
+      },
+      "difference": {
+        "r3": {
+          "mean": 0.003421164138258389,
+          "ci": [
+            -0.0035554672335509165,
+            0.011441129317228101
+          ],
+          "leave_one_out": [
+            0.000767241314871079,
+            0.005950137370289461
+          ]
+        },
+        "single": {
+          "mean": 0.0022625305010645453,
+          "ci": [
+            -0.004965578456258278,
+            0.010950293427950583
+          ],
+          "leave_one_out": [
+            -0.0008633524138056519,
+            0.005228362865204606
+          ]
+        },
+        "r8": {
+          "mean": -0.020040601528899152,
+          "ci": [
+            -0.03260703082354917,
+            -0.009001144998783954
+          ],
+          "leave_one_out": [
+            -0.02386347688596818,
+            -0.015032597040756296
+          ]
+        },
+        "piece": {
+          "mean": -0.013219479816501518,
+          "ci": [
+            -0.0236300364591784,
+            -0.00405801100031486
+          ],
+          "leave_one_out": [
+            -0.015352475340993751,
+            -0.01059385641483468
+          ]
+        },
+        "word_effect": {
+          "mean": -0.006821121712397632,
+          "ci": [
+            -0.019689658692863134,
+            0.007199875295139725
+          ],
+          "leave_one_out": [
+            -0.009937661517656021,
+            -0.004397083161038467
+          ]
+        },
+        "competition": {
+          "mean": 0.0015723080790453169,
+          "ci": [
+            -0.004656269563820809,
+            0.008536069723285706
+          ],
+          "leave_one_out": [
+            4.675388756236887e-05,
+            0.003074299938884984
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.0036123494106215376,
+          "ci": [
+            -0.002528984839413322,
+            0.010688516330440627
+          ],
+          "leave_one_out": [
+            0.0007378940395227785,
+            0.0060601214416203366
+          ]
+        },
+        "trees_competition": {
+          "mean": -0.0022198076856104194,
+          "ci": [
+            -0.010864661607347859,
+            0.005704975047833351
+          ],
+          "leave_one_out": [
+            -0.00634469397317412,
+            0.0010638216612285985
+          ]
+        }
+      }
+    },
+    "code": {
+      "yes": {
+        "r3": {
+          "mean": 0.014214405772256052,
+          "ci": [
+            -0.0015606596296381795,
+            0.041441008510788205
+          ],
+          "leave_one_out": [
+            0.0010097435894060082,
+            0.021507869427078982
+          ]
+        },
+        "single": {
+          "mean": 0.013977879401967782,
+          "ci": [
+            -0.0031212695513357053,
+            0.04174865852699033
+          ],
+          "leave_one_out": [
+            0.0009041090025341351,
+            0.02119250093336129
+          ]
+        },
+        "r8": {
+          "mean": 0.04513747791243662,
+          "ci": [
+            0.007305549582709354,
+            0.10968524268940433
+          ],
+          "leave_one_out": [
+            0.027094517549766176,
+            0.059767512671277945
+          ]
+        },
+        "piece": {
+          "mean": 0.0010232445061068478,
+          "ci": [
+            -0.01424926898257049,
+            0.012592191826408238
+          ],
+          "leave_one_out": [
+            -0.004184463514420078,
+            0.009152019192357037
+          ]
+        },
+        "word_effect": {
+          "mean": 0.04411423340632978,
+          "ci": [
+            0.005531100920345953,
+            0.10629452689736475
+          ],
+          "leave_one_out": [
+            0.017942498357409145,
+            0.05765809323178475
+          ]
+        },
+        "competition": {
+          "mean": 0.008621306440982097,
+          "ci": [
+            -0.0007113916866811137,
+            0.020601078687522346
+          ],
+          "leave_one_out": [
+            0.0019163737438904309,
+            0.011739622254493478
+          ]
+        },
+        "piece_competition": {
+          "mean": -0.004535763823464386,
+          "ci": [
+            -0.0191541767073554,
+            0.00498996740942902
+          ],
+          "leave_one_out": [
+            -0.00896583274408966,
+            0.0017400080862620588
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.007506061091457308,
+          "ci": [
+            -0.0015745645366905033,
+            0.022280444065515465
+          ],
+          "leave_one_out": [
+            0.001663450962459817,
+            0.01103423293955552
+          ]
+        }
+      },
+      "no": {
+        "r3": {
+          "mean": 0.0038235105129483765,
+          "ci": [
+            0.002420170597940112,
+            0.005312678692118258
+          ],
+          "leave_one_out": [
+            0.003284060436193647,
+            0.004753647951985734
+          ]
+        },
+        "single": {
+          "mean": 0.004284251288497293,
+          "ci": [
+            0.002743058830666919,
+            0.005886928387083185
+          ],
+          "leave_one_out": [
+            0.003571803620956661,
+            0.005455497680649375
+          ]
+        },
+        "r8": {
+          "mean": 0.02038955908004942,
+          "ci": [
+            0.017024758636181313,
+            0.023922586249303546
+          ],
+          "leave_one_out": [
+            0.01658898843750738,
+            0.0234584654891792
+          ]
+        },
+        "piece": {
+          "mean": 0.00944838249939835,
+          "ci": [
+            0.007026943490326658,
+            0.011929160481554756
+          ],
+          "leave_one_out": [
+            0.007848890543251144,
+            0.011606317521267506
+          ]
+        },
+        "word_effect": {
+          "mean": 0.010941176580651066,
+          "ci": [
+            0.008573121781325584,
+            0.01345274837840731
+          ],
+          "leave_one_out": [
+            0.008740097894256229,
+            0.012207213777291582
+          ]
+        },
+        "competition": {
+          "mean": 0.004376376527354191,
+          "ci": [
+            0.002931071977456701,
+            0.005854801009717034
+          ],
+          "leave_one_out": [
+            0.0034474920242079424,
+            0.0052966286137623554
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.004112999659445859,
+          "ci": [
+            0.002637926699614153,
+            0.005656853159577345
+          ],
+          "leave_one_out": [
+            0.0036113946125143266,
+            0.005033514422166402
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0010152201253273412,
+          "ci": [
+            -0.0004503306208830877,
+            0.002533917857626609
+          ],
+          "leave_one_out": [
+            0.0006305862322527306,
+            0.0012520933559338795
+          ]
+        }
+      },
+      "difference": {
+        "r3": {
+          "mean": 0.010390895259307677,
+          "ci": [
+            -0.005476498859657779,
+            0.03782837331362548
+          ],
+          "leave_one_out": [
+            -0.002872875506782911,
+            0.018223808990885337
+          ]
+        },
+        "single": {
+          "mean": 0.00969362811347049,
+          "ci": [
+            -0.007461873945758907,
+            0.037484365625828915
+          ],
+          "leave_one_out": [
+            -0.0033390034323388432,
+            0.01732590951585113
+          ]
+        },
+        "r8": {
+          "mean": 0.024747918832387205,
+          "ci": [
+            -0.013399912363076473,
+            0.08905176122927345
+          ],
+          "leave_one_out": [
+            0.006794984475871925,
+            0.03630904718209874
+          ]
+        },
+        "piece": {
+          "mean": -0.008425137993291502,
+          "ci": [
+            -0.023928105643258063,
+            0.0034043432453916517
+          ],
+          "leave_one_out": [
+            -0.01203335405767122,
+            -0.00018226719839244815
+          ]
+        },
+        "word_effect": {
+          "mean": 0.03317305682567871,
+          "ci": [
+            -0.005513298013632535,
+            0.0959115930712998
+          ],
+          "leave_one_out": [
+            0.00697725167426438,
+            0.04580594526387307
+          ]
+        },
+        "competition": {
+          "mean": 0.0042449299136279066,
+          "ci": [
+            -0.005198762473833038,
+            0.016258519376408077
+          ],
+          "leave_one_out": [
+            -0.0015311182803175102,
+            0.007219507977837811
+          ]
+        },
+        "piece_competition": {
+          "mean": -0.008648763482910245,
+          "ci": [
+            -0.023282272888241366,
+            0.001067484019080885
+          ],
+          "leave_one_out": [
+            -0.012678202241010262,
+            -0.0018713865262522677
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.006490840966129968,
+          "ci": [
+            -0.002774385662319863,
+            0.02137348132171193
+          ],
+          "leave_one_out": [
+            0.0010328647302070872,
+            0.00987787997473763
+          ]
+        }
+      }
+    },
+    "over32": {
+      "no": {
+        "r3": {
+          "mean": 0.003859978278729542,
+          "ci": [
+            0.002456730625873729,
+            0.005337926806416467
+          ],
+          "leave_one_out": [
+            0.0033730298524217908,
+            0.004863212277676741
+          ]
+        },
+        "single": {
+          "mean": 0.0043147501368660185,
+          "ci": [
+            0.002807250045895483,
+            0.005896124606347626
+          ],
+          "leave_one_out": [
+            0.003583920039174461,
+            0.005554821199438595
+          ]
+        },
+        "r8": {
+          "mean": 0.02052762036333986,
+          "ci": [
+            0.017197432037775236,
+            0.024067031602143494
+          ],
+          "leave_one_out": [
+            0.016708294460975614,
+            0.023862472884718416
+          ]
+        },
+        "piece": {
+          "mean": 0.009305156267381404,
+          "ci": [
+            0.0069139644321370205,
+            0.011762876565706551
+          ],
+          "leave_one_out": [
+            0.007652443900105609,
+            0.011530671583491437
+          ]
+        },
+        "word_effect": {
+          "mean": 0.011222464095958451,
+          "ci": [
+            0.008800951840951523,
+            0.013768674271568502
+          ],
+          "leave_one_out": [
+            0.009055850560869997,
+            0.012583567865019718
+          ]
+        },
+        "competition": {
+          "mean": 0.004380916071964809,
+          "ci": [
+            0.002941240149600758,
+            0.005845826169845285
+          ],
+          "leave_one_out": [
+            0.0034042911556169293,
+            0.005341125298067313
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.00394529719560575,
+          "ci": [
+            0.0024728429384028154,
+            0.005475466705348808
+          ],
+          "leave_one_out": [
+            0.0034718927762808233,
+            0.004956407084314307
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0010194753254914623,
+          "ci": [
+            -0.00044948574448495227,
+            0.00252653002675946
+          ],
+          "leave_one_out": [
+            0.0005840571619832057,
+            0.001261003248348305
+          ]
+        }
+      }
+    },
+    "word": {
+      "yes": {
+        "r3": {
+          "mean": 0.005081386071176945,
+          "ci": [
+            0.002712829098594075,
+            0.007580879371641217
+          ],
+          "leave_one_out": [
+            0.0039474271402261535,
+            0.006724761479736375
+          ]
+        },
+        "single": {
+          "mean": 0.0055604426735339505,
+          "ci": [
+            0.0030679784206361885,
+            0.008160533607101245
+          ],
+          "leave_one_out": [
+            0.004062636035580933,
+            0.00731048081973223
+          ]
+        },
+        "r8": {
+          "mean": 0.04218660071120178,
+          "ci": [
+            0.0345595952554986,
+            0.050334553062312805
+          ],
+          "leave_one_out": [
+            0.03364834405263336,
+            0.04810653932466316
+          ]
+        },
+        "piece": {
+          "mean": 0.011546895400588784,
+          "ci": [
+            0.007074855019103056,
+            0.016117040733537973
+          ],
+          "leave_one_out": [
+            0.010701676900618866,
+            0.01298687503794268
+          ]
+        },
+        "word_effect": {
+          "mean": 0.03063970531061298,
+          "ci": [
+            0.024361155401250834,
+            0.03732838109839782
+          ],
+          "leave_one_out": [
+            0.02294666715201447,
+            0.035119664286720455
+          ]
+        },
+        "competition": {
+          "mean": 0.004361973949559192,
+          "ci": [
+            0.0020876800331467407,
+            0.0067769209374541894
+          ],
+          "leave_one_out": [
+            0.0031643237757887463,
+            0.005574223929378678
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.002966268149767391,
+          "ci": [
+            0.0002549471470602549,
+            0.005721488719927634
+          ],
+          "leave_one_out": [
+            0.0013348928007911726,
+            0.0044958159812038935
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.001343635795745069,
+          "ci": [
+            -0.0014242213903549595,
+            0.004043380188310791
+          ],
+          "leave_one_out": [
+            0.0008031872828052009,
+            0.0023258988796525945
+          ]
+        }
+      },
+      "no": {
+        "r3": {
+          "mean": 0.0032155244575710973,
+          "ci": [
+            0.0015077311907176216,
+            0.005023409295287237
+          ],
+          "leave_one_out": [
+            0.002942051045299513,
+            0.0038062643879113495
+          ]
+        },
+        "single": {
+          "mean": 0.0036477188412889845,
+          "ci": [
+            0.001803311424548548,
+            0.005600322909243628
+          ],
+          "leave_one_out": [
+            0.003244054227072564,
+            0.004585074239945801
+          ]
+        },
+        "r8": {
+          "mean": 0.007726618171240086,
+          "ci": [
+            0.005013180446200219,
+            0.010591127220088222
+          ],
+          "leave_one_out": [
+            0.005518064557006757,
+            0.010726328790834674
+          ]
+        },
+        "piece": {
+          "mean": 0.007726618171240091,
+          "ci": [
+            0.0050131804462002156,
+            0.010591127220088222
+          ],
+          "leave_one_out": [
+            0.005518064557006764,
+            0.010726328790834683
+          ]
+        },
+        "word_effect": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "leave_one_out": [
+            0.0,
+            0.0
+          ]
+        },
+        "competition": {
+          "mean": 0.004435901940404393,
+          "ci": [
+            0.00265575722546255,
+            0.0062928250751190596
+          ],
+          "leave_one_out": [
+            0.0035833152577783647,
+            0.005195257923934063
+          ]
+        },
+        "piece_competition": {
+          "mean": 0.004435901940404394,
+          "ci": [
+            0.002655757225462552,
+            0.006292825075119056
+          ],
+          "leave_one_out": [
+            0.003583315257778366,
+            0.005195257923934064
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0009843136129728516,
+          "ci": [
+            -0.0006753682025514383,
+            0.002748953035825354
+          ],
+          "leave_one_out": [
+            0.0005666808975564341,
+            0.001490666614927353
+          ]
+        }
+      },
+      "difference": {
+        "r3": {
+          "mean": 0.0018658616136058481,
+          "ci": [
+            -0.0011269550402168264,
+            0.0048546851526596446
+          ],
+          "leave_one_out": [
+            0.0009142722687269942,
+            0.0029184970918250262
+          ]
+        },
+        "single": {
+          "mean": 0.0019127238322449662,
+          "ci": [
+            -0.001214539246275334,
+            0.005050533691080381
+          ],
+          "leave_one_out": [
+            0.0008086455516563843,
+            0.00272540657978643
+          ]
+        },
+        "r8": {
+          "mean": 0.0344599825399617,
+          "ci": [
+            0.026531309127001013,
+            0.042976615012456414
+          ],
+          "leave_one_out": [
+            0.028130279495626607,
+            0.03738021053382849
+          ]
+        },
+        "piece": {
+          "mean": 0.003820277229348693,
+          "ci": [
+            -0.0015104320406780646,
+            0.00931106269356973
+          ],
+          "leave_one_out": [
+            0.0022605462471079994,
+            0.005183612343612103
+          ]
+        },
+        "word_effect": {
+          "mean": 0.03063970531061298,
+          "ci": [
+            0.024361155401250834,
+            0.03732838109839782
+          ],
+          "leave_one_out": [
+            0.02294666715201447,
+            0.035119664286720455
+          ]
+        },
+        "competition": {
+          "mean": -7.392799084520103e-05,
+          "ci": [
+            -0.002952148606371899,
+            0.0029291553720222833
+          ],
+          "leave_one_out": [
+            -0.0004189914819896173,
+            0.00037896600544461563
+          ]
+        },
+        "piece_competition": {
+          "mean": -0.0014696337906370033,
+          "ci": [
+            -0.004859573373640227,
+            0.0018128930555950467
+          ],
+          "leave_one_out": [
+            -0.003374881216498283,
+            0.0009125007234255276
+          ]
+        },
+        "trees_competition": {
+          "mean": 0.0003593221827722174,
+          "ci": [
+            -0.002929202199216585,
+            0.0035228542832964472
+          ],
+          "leave_one_out": [
+            -0.0004321286285173956,
+            0.0016813078515675723
+          ]
+        }
+      }
+    }
+  }
+}

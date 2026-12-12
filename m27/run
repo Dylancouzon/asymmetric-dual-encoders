@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+umask 077
+export VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=4 PYTHONPATH="$PWD/work/m27/fastembed-main:$PWD/m24:$PWD/m27"
+exec .venv/bin/python -Bu -c 'import subprocess,sys;subprocess.run([sys.executable,"-Bu",*sys.argv[2:]],timeout=int(sys.argv[1]),check=True)' "$@"

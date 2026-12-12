@@ -45,3 +45,52 @@ Use explicit paths. If working from a separate checkout, reference only the requ
 ## Recordkeeping
 
 Use one dated entry in [LOG.md](LOG.md) per decision. Keep [STATUS.md](STATUS.md) short. Record methods before observations, then add result digests and review outcomes. Put bounded experiment scripts and aggregate receipts in m27. Keep private inputs and checkpoints under work/m27. Commit and push coherent batches to the M27 branch. Inspect staged paths before committing.
+
+## December 12 experiments
+
+All paths below start at the repository root. The [launcher](run) pins the private FastEmbed import path and applies an outer timeout. The initial runs used its identical private copy at work/m27/run. No Studio account is necessary. Use the original .venv and the trusted local assets described above. Every package requires the local Mac CPU architecture, Python dependencies, and M24 inputs. The adapter has no network dependency.
+
+To try the smallest no-added-word model, use the private files already built under work/m27/packed. This call prints the output shape and norm.
+
+```sh
+sh m27/run 15 -c 'from packed import Query; import numpy as np; q=next(Query("lean").query_embed("find an invoice from 2019")); print(q.shape, np.linalg.norm(q))'
+```
+
+Keep the tokenizer, encoder.dylib, manifest.json and named binary together. The adapter loads just one weight file per process. The file called joint.bin adds the character correction and four bilinear features. The file called lean.bin uses four-bit lexical and fallback rows and additive code correction. Neither loads dedicated words. Source and training inputs still require provenance and rights checks before distribution.
+
+### Replay and reproduction
+
+Use a clean experiment destination when rebuilding. Preserve pre-existing receipts. The measured runs deliberately stop on existing output paths. Do not delete historical records. Scripts with relative imports require the launcher. Only run the requested screen. No command below requires a closed evaluation.
+
+| Measurement | Sources and replay |
+|---|---|
+| R1 | Run pieces.py full then dev.py r1. Use sh m27/run 300 m27/pieces.py full. Both steps depend on the U54 and U42 hashes. |
+| R2 through R5 | Run context.py, competition.py and energy.py. The [attribution replay](competition_check.json) compares six relevance streams. |
+| R6 | Run characters.py. The ordered and histogram estimates use the U54 prompted questions. |
+| R7 and R8 | Run competition.py then linear.py. The latter compiles linear.cpp into private temporary storage with the original M24 lexical implementation. |
+| Independent probes | See [roles](order_new.md), [self reconstruction](order_self.md), [anchors](target_new.md), [alternatives](novel_target.md), [morphology](morph_new.md), and [shuffled groups](morph_quad.md). |
+| R9 | Run prepare9.py. Use the worker commands below, then score9.py. Reuse the fixed compute budget and digest checks. |
+| Code families | Run codes.py, codes_repeat.py, codes_export.py and codes_add.py. Export compares the weight digests against codes.json. |
+| R10 | Run build10.py and check10.py. Rebuild only in a clean private package directory. Run replay.py after all 15 screens have finished. |
+| Robustness | See [agency snapshots](additional.md), [paired edits](stress.md) and [losses](losses.md). The two stress commands use the argument lists add plus lite codes and lean joint. |
+| Serving | See [startup, memory, and Qdrant loopback](bench.md). Keep ambient receipts separate from idle trials. |
+
+The R9 worker used a copy of the exact solver from characters.py. The independent fits ran concurrently. The following sequential equivalents require less memory. The worker verifies completed receipts on resume.
+
+```sh
+set -e
+umask 077
+sh m27/run 120 m27/prepare9.py
+.venv/bin/python -c 'import pathlib; s=pathlib.Path("m27/characters.py").read_text();pathlib.Path("work/m27/r9/solver.py").write_text("import numpy as np\n"+s[s.index("def solve("):s.index("def experiment(")])'
+cp m27/fit9.py work/m27/r9/fit9.py
+(
+    cd work/m27/r9
+    export VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+    ../../../.venv/bin/python -Bu fit9.py full smoke
+    ../../../.venv/bin/python -Bu fit9.py full smoke
+    for arm in byte even odd full sorted; do
+        ../../../.venv/bin/python -Bu fit9.py "$arm"
+    done
+)
+sh m27/run 300 m27/score9.py
+```
