@@ -1,0 +1,263 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "legacy4": 0.8457233929027865,
+        "legacy8": 0.8458249830207034,
+        "extended": 0.8458249830207034
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "legacy4": 0.7592295072978981,
+        "legacy8": 0.7602914337134622,
+        "extended": 0.7602914337134622
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "legacy4": 0.6202700409238575,
+        "legacy8": 0.6215102902978151,
+        "extended": 0.6215102902978151
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "legacy4": 0.5581637671127686,
+        "legacy8": 0.5592274297803634,
+        "extended": 0.5592274297803634
+      }
+    }
+  },
+  "script": "7f0ad461fd6c65085bf4a99c9f68617c74f131a777667608498e3a25a68d9231",
+  "build": {
+    "parent": "f2e41b8a992b8271e81c6f1b61ed713da00006e8c89f80b2b219a86d6f925ae3",
+    "u31": "6f4fb35699eef003e24bbf96a46b98bb17bd590eec716a15ee58004f0eae7be1",
+    "flags": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-dynamiclib"
+    ],
+    "scripts": {
+      "word_native.cpp": "735b3667e30663a4d37bd2cbf55128b93232a05ed49e383cdff4045709c2c4c8",
+      "word_native.py": "78cda7a1d489a45dea55b0ab0a77026cc0a98f397b8f19d502048dbc90ec624f",
+      "local_zero.py": "152169eceb2ff181218ad17386fdb5288047dd834c1650333c28f32b45d0d1cb",
+      "masks.cpp": "022505cbc5ea2eeb17a8229abeb5b7a54959e428c83c5032a42faf73f66ed0e5",
+      "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "legacy_native.cpp": "6d68a358f51e6fc0ca3258679ecac6041313128f7d347c08bfeb39842b8d1c26",
+      "legacy_native.py": "deec6c41eaceadce15f86ee195ca8bb7ac4a0bda5f10d8031bf154439b38fdb8",
+      "packed_rows.py": "7f977fd2c29144be216288580e6c6e07d3ac378574fb12b724d031fa3ced96cf",
+      "forms.py": "740a28cf4e40bbbb423fef46da573140cc86e60a33f9ed4d76c175abbf43521d"
+    },
+    "library": "a7f7b41f93a734dec286a79496d08fee3c7666830ac83679e40556a15d3a91f2",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "n": 543646,
+    "models": {
+      "legacy4": {
+        "files": {
+          "model.safetensors": {
+            "sha": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+            "bytes": 31376776
+          },
+          "tokenizer.json": {
+            "sha": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+            "bytes": 619472
+          },
+          "packed.npz": {
+            "sha": "5d186e7a53dcb9f8b811c90ecbdb154908aaa4480e6e67269d70d3b63d09c665",
+            "bytes": 1961202
+          },
+          "legacy4.npz": {
+            "sha": "901114dffc1894c2ae6b9f5485a2d8c093e5feaabbfb4cfd8dd7a832ac3415e4",
+            "bytes": 387088756
+          }
+        },
+        "bytes": 421046206
+      },
+      "legacy8": {
+        "files": {
+          "model.safetensors": {
+            "sha": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+            "bytes": 31376776
+          },
+          "tokenizer.json": {
+            "sha": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+            "bytes": 619472
+          },
+          "packed.npz": {
+            "sha": "5d186e7a53dcb9f8b811c90ecbdb154908aaa4480e6e67269d70d3b63d09c665",
+            "bytes": 1961202
+          },
+          "legacy8.npz": {
+            "sha": "03d5ac2528c475a6d92319eabbb9db5f8e035640eb2260eaceb49d775a513887",
+            "bytes": 632816748
+          }
+        },
+        "bytes": 666774198
+      }
+    }
+  },
+  "checks": {
+    "synthetic": {
+      "rows": 169,
+      "max_abs": {
+        "legacy4": 2.5562669550560635e-08,
+        "legacy8": 2.64298656016404e-08
+      },
+      "segmentation": 0
+    },
+    "squad": {
+      "rows": 10570,
+      "max_abs": {
+        "legacy4": 4.507483009064117e-08,
+        "legacy8": 3.573866304285023e-08
+      },
+      "segmentation": 0,
+      "max_vs_u50": 3.725290298461914e-08
+    },
+    "esci": {
+      "rows": 1024,
+      "max_abs": {
+        "legacy4": 2.947250107854238e-08,
+        "legacy8": 2.947250107854238e-08
+      },
+      "segmentation": 0,
+      "max_vs_u50": 2.9802322387695312e-08
+    },
+    "physics": {
+      "rows": 1039,
+      "max_abs": {
+        "legacy4": 3.230071540794022e-08,
+        "legacy8": 2.7055295948041902e-08
+      },
+      "segmentation": 0,
+      "max_vs_u50": 2.9802322387695312e-08
+    },
+    "programmers": {
+      "rows": 876,
+      "max_abs": {
+        "legacy4": 3.053056141233412e-08,
+        "legacy8": 2.762541198575441e-08
+      },
+      "segmentation": 0,
+      "max_vs_u50": 0.049545884132385254
+    }
+  },
+  "deps": {
+    "title_repeat": "0c161d812fa683b161964b0b590c1cc44551e30f1d7a2c5b9e886ee0939480ae",
+    "legacy_transfer": "6f21e199777bc59394d36e22f7420213cbbda3c1b22ccaf6a0aa28cf0eb76eb5",
+    "dict_inputs": "3dc65255ba118fa7644269cad7b9b2aa54c37ff0135e083b14b87f7ea5c4d1d1",
+    "word_check": "8d1a220a7017dbc4a714932502c30fdd86ee414bdb798a381fc18dbf205f00c5",
+    "unseen_repeat": "c803304902190896d0b99f086a5f8dbfd760c8b809518a78b7717b89feb6dcdf"
+  },
+  "changes": {
+    "legacy4 minus v1": [
+      0.01862836465881613,
+      0.015117410811090142,
+      0.022116006985831892
+    ],
+    "legacy4 minus extended": [
+      -0.0008668571437583452,
+      -0.0015499730707195845,
+      -0.0002530573328888935
+    ],
+    "legacy8 minus v1": [
+      0.019495221802574476,
+      0.01596219913631546,
+      0.023115904423442947
+    ],
+    "legacy8 minus extended": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "legacy4 minus legacy8": [
+      -0.0008668571437583452,
+      -0.0015499730707195845,
+      -0.0002530573328888935
+    ]
+  },
+  "paired": "a2f2728d7ec75a79d15492b7cd5f8bea2342abb28cf2708a258fa4e68d888236"
+}

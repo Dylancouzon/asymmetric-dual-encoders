@@ -1,0 +1,34 @@
+{
+  "u53": "b0d59e436abab0fcce7936a80a0d2ffd545b69255eea8238272c764ffd4c7c4b",
+  "script": "9a31a18458549dbbcceeb91245390668592803073bd8b00e246bb11f9d3049ce",
+  "tasks": {
+    "squad": {
+      "n": 10570,
+      "changed_segments": 0,
+      "changed_vectors": 0,
+      "matched_max": 3.725290298461914e-08,
+      "changed_max": 0.0
+    },
+    "esci": {
+      "n": 1024,
+      "changed_segments": 0,
+      "changed_vectors": 0,
+      "matched_max": 2.9802322387695312e-08,
+      "changed_max": 0.0
+    },
+    "physics": {
+      "n": 1039,
+      "changed_segments": 0,
+      "changed_vectors": 0,
+      "matched_max": 2.9802322387695312e-08,
+      "changed_max": 0.0
+    },
+    "programmers": {
+      "n": 876,
+      "changed_segments": 1,
+      "changed_vectors": 1,
+      "matched_max": 2.9802322387695312e-08,
+      "changed_max": 0.049545884132385254
+    }
+  }
+}

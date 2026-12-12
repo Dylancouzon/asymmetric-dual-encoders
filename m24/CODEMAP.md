@@ -359,3 +359,11 @@ Run legacy_transfer.py in the FastEmbed environment after U41 and U48. Verify wi
 Run forms_groups.py prepare locally after U48. On the offline U43 worker, use an empty run directory for quad inputs and outputs. Copy forms_groups.py and its quad_inputs.npz and quad_job.json, then run forms_groups.py worker and extract. The wrapper binds the U51 seeds, number of passes and script hashes in this process only. Copy quad_receipt.json, forms_receipt.json, and both forms_out arrays back to work/m24/forms_groups. Run forms_context.py locally. Use extended_scores.py u51 with FastEmbed.
 
 Run tail_forms.py prepare, probe, and train on the laptop. Use the offline Mac teacher for probe and the project interpreter for the other two. The wrapper reuses the U48 probe and quantization code with a separate output directory and validated inputs. Run extended_scores.py u52 in the FastEmbed environment. Check both trim hit arrays for equality. Both runs exclude derivatives from the trimmed parent.
+
+## U53
+
+Use the FastEmbed environment for legacy_native.py --build, legacy_quality.py, legacy_trace.py, legacy_timing.py, and legacy_timing.py verify. Run verify_changes.py u53. The CPU prototype reuses word_native.cpp and masks.cpp. The timing launcher is native_timing.py. The initial segmentation count in u53.json reapplied U16 to both tokenizers. Use u53_trace.json to count differences from U50. Use only trusted locally built files. Both variants inherit the historical training caveats.
+
+```sh
+.venv/bin/python m24/legacy_native.py legacy8 "why is the sky blue"
+```
