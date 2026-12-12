@@ -323,3 +323,7 @@ Run anchor_pairs.py check and prepare after U42. Run anchor_pairs.py probe in th
 ## U46
 
 Run deletion.py prepare locally with U43 available. Send deletion.py, del_inputs.npz and del_job.json to the same isolated offline U43 environment. Run deletion.py worker. Return del_receipt.json, del_out0.npy and del_out1.npy to work/m24/deletion. Use deletion_fit.py locally before deletion_scores.py with FastEmbed. The evaluator checks all contrasts and the parent's packed hits. The remote del_cache files use the quad checkpoint helper.
+
+## D13
+
+Run split_diagnostic.py with FastEmbed and the committed hit receipts. No new teacher evaluation. Values are contributions to the original equal-task mean.
