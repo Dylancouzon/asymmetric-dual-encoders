@@ -1,0 +1,11 @@
+{
+  "source": "f0cda9ef8e349b5e56acc4f5738eaec90669204ff810476dbfa0090bde8c349d",
+  "report": "8a54b1f6cc999289e7494fa98c5aee9baec9a8d1bb52e0b75348660d48a393f8",
+  "changed_queries": 1,
+  "changed_positions": 1,
+  "changed_sets": 1,
+  "largest_gap": 1.1025506063688795e-09,
+  "largest_coordinate": 2.9802322387695312e-08,
+  "utility_changes": 0,
+  "float64_mean_identical_to_stock": true
+}

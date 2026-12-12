@@ -1,0 +1,52 @@
+{
+  "timing": "58833d97c54c75d3bb4551bb2caeafa9a60eadcc27f9baddad8028ae15b4a580",
+  "source": "a210dee1bf622800ffeabdc3c3f8bc893e6b2892807f1bfa866c77a68f5504b3",
+  "worker": "0d008e732cdb75f4b55326449d503069af1d7b9ccafe86a1e3292e65608cdbb9",
+  "ids": "a7783f6dec348d6e00b8bc2f26d8638e164ff9a42aefe8652d4e84c65ed8119b",
+  "exact": {
+    "hnsw_ef": null,
+    "exact": true,
+    "quantization": {
+      "ignore": true,
+      "rescore": null,
+      "oversampling": null
+    },
+    "indexed_only": false,
+    "acorn": null,
+    "idf": null
+  },
+  "seed": 251212,
+  "draws": 10000,
+  "regions": {
+    "prefix": {
+      "n": 16,
+      "nano": 0.95625,
+      "m6": 0.9125,
+      "difference": [
+        -0.043750000000000004,
+        -0.09375000000000001,
+        0.0
+      ]
+    },
+    "rest": {
+      "n": 112,
+      "nano": 0.9732142857142858,
+      "m6": 0.9741071428571428,
+      "difference": [
+        0.0008928571428571437,
+        -0.008035714285714285,
+        0.010714285714285714
+      ]
+    },
+    "all": {
+      "n": 128,
+      "nano": 0.9710937500000001,
+      "m6": 0.96640625,
+      "difference": [
+        -0.0046875,
+        -0.014843750000000003,
+        0.0062499999999999995
+      ]
+    }
+  }
+}
