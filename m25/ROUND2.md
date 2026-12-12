@@ -24,3 +24,19 @@ Measure held-out change in teacher cosine and in agreement with teacher similari
 ## R2.2. Validate the readout screens
 
 December 12, 2026. Add the fixed head bias to each span to obtain a conservative upper bound for the affine map. For B1 and B2, regress the residual on pooled layer six or eight alone. Use the A3 ridge rule and 4,096 rows per source at each original fit seed. These fits add 394,240 parameters with a folded intercept. Measure exhaustive retrieval on both development tasks. Use the original development stops. Cap each at ten minutes. Treat any pass as preliminary until export and independent review.
+
+## R2.3. Learn inside Nano
+
+December 12, 2026. Test whether gradients inside attention and token representations can recover information that the linear screens cannot. Use [query alignment](https://aclanthology.org/2023.sustainlp-1.23/) and [EmbedDistill](https://arxiv.org/abs/2301.12005) as motivation. [Self-teaching for typos](https://arxiv.org/abs/2204.00716) motivates a paired clean target. [Cross-variation experiments](https://aclanthology.org/2024.findings-emnlp.248/) warn that narrow corruption training can harm other queries.
+
+Train on 4,096 distinct U56 rows per source per seed from the A training split. Fix the order by seed and use AdamW, zero weight decay, batch 64, gradient norm cap one, one pass with constant learning rate. Use clean Stella cosine loss. Use the unchanged trainable graph. Screen seed 25 first. For mixed views replace half the training inputs in expectation. Keep the clean teacher fixed. No teacher call at inference. Decode only for edits and verify the original token round trip. Record the changed fraction. Do not train on previous stress strings.
+
+* C1 updates the projection at 0.00003. It controls for the optimizer versus the analytic correction.
+* C2 updates all layer normalization parameters at 0.0001. This tests internal rescaling with minimal capacity.
+* C3 updates the whole model at 0.000003. This tests whether deeper updates help on clean text.
+* C4 uses C3 with one random interior character deletion or duplication in a word. Test whether context repairs fractured tokens.
+* C5 uses C3 with an extra space inside an alphabetic word. Test whether equivalent subwords recover the intact word.
+* C6 uses C3 with a masked input token. Test context recovery without choosing a spelling model.
+* C7 uses C3 with a uniform mixture of C4, C5 and a short irrelevant request prefix. Test breadth against specialized augmentation.
+
+Use the first 512 diagnostic rows per source. Compare clean cosine and two unseen edits against the same clean targets. Substitute a character or remove punctuation and function words. Keep numbers, negations, and boundary tokens in the latter. Report actual changes and unchanged rows. These edits approximate input shifts and can change meaning. Also measure exact clean development retrieval for each arm. Run two further fits for a clean gain of at least 0.002 or a mean spelling cosine gain above 0.005 with both clean task losses smaller than 0.010. Only the original three-fit rule permits a repeat. Stop after ten minutes per fit. Keep code, digests, predictions and losses private except for aggregate receipts. Save full weights only for follow-up. Smoke 32 and 64 rows and verify resumed optimization before extending.
