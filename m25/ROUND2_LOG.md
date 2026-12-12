@@ -55,3 +55,7 @@ J review. Both reviewers read only the named instructions, R2 executor and liste
 The synthetic gate check used no real predictions. It accepted the exact 0.002 threshold, rejected 0.00199, refused one negative seed and one negative task, accepted a qualifying three-seed result, and rejected a changed prediction file.
 
 J mining. Verified the source order independently with both U56 partitions and the frozen split. Recomputed top alternatives by full sorting for 128 sampled training rows. [All matched](mining_audit.json), including the student and teacher union. Mining took 31.63 seconds. No development queries or labels entered it.
+
+Both focused J reviews approved the separate decision command. The access logs matched the explicit guidance and six-file executor allowlist plus the plan. Use scaled_decision.py for every J decision. The pilot will score all six serialized fits together.
+
+K smoke completed on CPU. The learned maps used 1,025 through 65,601 additional parameters. The word-vote arms also count 30,522 fixed flags. No additional document calls are needed. The conditional weights are research simulations until exported.

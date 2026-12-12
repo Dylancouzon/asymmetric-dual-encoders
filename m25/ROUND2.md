@@ -131,3 +131,18 @@ Use full-model AdamW at 0.000003, batch 64, no decay and norm cap one. Keep exac
 ## E6. Retained checkpoint deployment diagnostic
 
 December 12, 2026. Check whether learned values in the unchanged graph preserve the measured dispatch and cost profile. Reuse the first-round fixed panel and Qdrant snapshot. Compare the retained seed 28 diagnostic against Nano in FastEmbed 0.9.1 and the pinned main build with matching provider requests. Recheck BGE CPU encoding in each build. Profile provider execution separately. Use the same 128 queries for three randomized blocks. Report Core ML failures separately. Use the original proposed cost criteria. Stop at the end of the agreed M5 window. This measurement has no role in quality selection.
+
+## R2.11. Change token pooling using document supervision
+
+December 12, 2026. The published output averages contextual token projections. It can overcount a word split into several pieces and underweight a discriminative token. Test whether document supervision can teach a better pooling rule. Reuse the training-only bank from D. Each query still requires one encoder pass and one vector. Every arm uses the unchanged document index. The model may multiply per-token output inside the graph before FastEmbed applies its standard mean and normalization. No separate service or lexical index may ship.
+
+* K1 uses one vote per WordPiece word. Divide all pieces of each word by its number of pieces. Keep special tokens at weight one. Count the inferred continuation mask as 30,522 auxiliary entries.
+* K2 estimates token specificity from the occurrence count across D training queries. Weight tokens by the square root of smoothed inverse document frequency divided by its vocabulary median. Count 30,522 learned entries. Keep special tokens at weight one.
+* K3 measures contextual distinctness. Add 0.5 times the cosine distance from the mean token to the token weight. Test whether atypical tokens contribute more than redundant ones.
+* K4 learns one scalar attention logit per contextual token with a linear map on the frozen 1,024-dimensional output. Use teacher alignment alone as a control.
+* K5 learns the same map with the clean joint I5 objective.
+* K6 predicts the logit from the token deviation from the mean and its elementwise product with the normalized mean. Use a 32-unit GELU hidden layer. Use the clean joint objective. Test whether context changes which tokens matter.
+* K7 directly combines K1 with K5 in a trained model. Compare it against each constituent. Keep query-independent token counts inside the model budget.
+* K8 uses a single learned scalar per vocabulary entry with the clean joint objective. Test whether context is necessary to reweight terms.
+
+Use verified ONNX outputs on CPU. Train each learned variant on the 8,192 D rows with batch 64, shuffle seed 25, two epochs of AdamW at 0.001 with no decay. Initialize the final map to zero. Use weights one plus 0.5 times tanh of the logit. Normalize each contextual token before applying the learned map. Verify the unweighted baseline on both tasks. Cap each test at ten minutes. Use exact task nDCG and original stops. Require 0.002 on learned pilots before two further fits. Deterministic variants require 0.003 and nonnegative effects on both tasks. No comparison with edited queries can replace a failed clean result.

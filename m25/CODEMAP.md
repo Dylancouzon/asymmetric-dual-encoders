@@ -47,3 +47,5 @@ Use only m25/scaled_decision.py pilot to score and decide J. Skip the legacy sco
 For retained E5 profiling run m25/dispatch.py release, then main with PYTHONPATH set to work/m25/main. Use M15_INPUT and the original panel from round one. Set M25_STOP_UTC to the agreed window end as Unix seconds. Run m25/retained_cost.py smoke before the window. Run it with full only during the agreed window. It reuses the original serving worker and its graph checks.
 
 Use m25/window.py with M25_START_UTC and M25_STOP_UTC in seconds. This calls the full timing run only after five seconds at 85% idle or better. Check the log and remaining budget. Use m25/cost_summary.py on a complete 30-run report. The output uses medians of three run statistics. The BGE ratio compares single-client CPU encoding only.
+
+Run m25/pooling.py smoke, fit, and score. The first command checks groups of 32 and 64 from the authenticated bank. The fit keeps the contextual token vectors in memory only. The third command reproduces the released output before checking alternatives. K1 and K3 are deterministic. Treat K2 and K4 through K8 as single pilots.
