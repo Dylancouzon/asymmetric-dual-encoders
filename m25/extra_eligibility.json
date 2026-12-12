@@ -1,0 +1,47 @@
+{
+  "tokenizer": {
+    "source": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "pipeline": "9114256b104cca80e04367526f03f46aa3c443c2ed174904142a73bbf13b9fbb",
+    "runtime": "aa3d4e803d8034afa9da9cd2315b99ddc41ad6db437e6e811b4a12d0974c39ef"
+  },
+  "scope": "eligibility for disjoint repeat only",
+  "arms": {
+    "margin0.5": {
+      "conservative_parameters": 34933888,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "margin1.5": {
+      "conservative_parameters": 34933888,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "margin_shared0.5": {
+      "conservative_parameters": 34933888,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "margin_shared1.5": {
+      "conservative_parameters": 34933888,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "layer12": {
+      "conservative_parameters": 34540672,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "layer8": {
+      "conservative_parameters": 34540672,
+      "quality": false,
+      "eligible_for_repeat": false
+    },
+    "layer4": {
+      "conservative_parameters": 34540672,
+      "quality": false,
+      "eligible_for_repeat": false
+    }
+  },
+  "input": "0e065730f691172e550cf85a49310b4426b343caef289e89c0e8796ce9ca8c17",
+  "source": "82ba9ed5b5c63d3108f5b078fd2139d924336941589a052b8b06c6d5368007dd"
+}
