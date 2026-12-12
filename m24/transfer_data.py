@@ -30,7 +30,7 @@ PINS = {
 }
 WEB = Path("work/m24/translation/eng-web_vpl.zip")
 VPL = "7101ebad4b893aefb965fcb7f067cc6a93f6d6a54cfb9e71e6e6854a3ac74773"
-COUNTS = {"cloud":61022,"govt":72422,"guten":2813}
+COUNTS = {"cloud":72442,"govt":49607,"guten":2813}
 
 
 def sources(download=False):
@@ -120,11 +120,18 @@ def passages(boundaries,stats):
     books = translation()
     locs = {b:[k for k,_ in rows] for b,rows in books.items()}
     used = Counter()
+    # The translation's own footnotes at ROM 16:25 and 14:26 specify this alias.
+    alias = [("ROM",(14,i)) for i in range(24,27)]
     for row in boundaries:
         a,c,v = verse(row["start"])
         b,h,w = verse(row["end"])
         if a!=b or a not in books or (c,v)>(h,w):
             raise ValueError(("range",a,b,c,v,h,w))
+        if (a,c,v,h,w)==("ROM",16,25,16,27):
+            if [(k,t) for k,t in books[a] if (c,v)<=k<=(h,w)]!=[((16,25),"")]:
+                raise ValueError("numbering changed")
+            c,v,h,w = 14,24,14,26
+            stats["numbering_alias"]+=1
         i,j = bisect_left(locs[a],(c,v)),bisect_right(locs[a],(h,w))
         seg = books[a][i:j]
         if not seg or not any(t for _,t in seg):
@@ -132,6 +139,8 @@ def passages(boundaries,stats):
         stats["unmatched_endpoints"]+=int(seg[0][0]!=(c,v))+int(seg[-1][0]!=(h,w))
         used.update((a,k) for k,_ in seg)
         yield row["doc_id"]," ".join(t for _,t in seg if t)
+    if stats["numbering_alias"]!=1 or any(used[k]!=1 for k in alias):
+        raise ValueError("ambiguous verse numbering")
     stats.update(verses=sum(map(len,books.values())),unused=sum(map(len,books.values()))-len(used),
                  repeated=sum(n>1 for n in used.values()),empty_verses=sum(not t for row in books.values() for _,t in row))
 
