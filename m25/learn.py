@@ -71,6 +71,8 @@ def build(arm):
         if arm=="C1":
             net.head.requires_grad_(True)
         else:
+            # Require the input gradient even when embeddings are frozen. See gradcheck.py.
+            net.ln.register_forward_pre_hook(lambda m,x:(x[0].requires_grad_(True),))
             for m in net.modules():
                 if isinstance(m,torch.nn.LayerNorm):
                     m.requires_grad_(True)
@@ -141,12 +143,15 @@ def run(arm,seed):
     t=time.monotonic()
     assert arm in [f"C{i}" for i in range(1,8)]
     assert sha("m25/backbone.py")==read(OUT/"parity.json")["source"]
+    check=read(OUT/"gradcheck.json")
+    assert check["graph"]==sha("m25/backbone.py") and check["source"]==sha("m25/gradcheck.py")
+    assert {(c["mode"],c["n"]) for c in check["cases"] if c["relative"]<1e-3}>={(k,n) for k in ("ln_input","full") for n in (8,64)}
     assert sha(BASE/"tokenizer.json")==read("m25/baseline.json")["files"]["tokenizer.json"]
     torch.manual_seed(seed)
     rows,y,meta=batches(arm,seed)
     n,p,o=build(arm)
     views,held,ix=diagnostic()
-    meta.update(source=sha(__file__),arm=arm,seed=seed,diagnostic_ids=ix,base=diagnostic_scores(n,views,held),
+    meta.update(source=sha(__file__),gradcheck=sha(OUT/"gradcheck.json"),arm=arm,seed=seed,diagnostic_ids=ix,base=diagnostic_scores(n,views,held),
                 trainable=sum(z.numel() for z in p),steps=[],views=digest(views),parity=sha(OUT/"parity.json"))
     for j in range(0,len(rows),64):
         pair=step(n,p,o,rows[j:j+64],y[j:j+64])
