@@ -262,3 +262,15 @@ Run anchors.py check and anchors.py prepare locally. Transfer anchors.py and anc
 ## U37
 
 Use the exact English Wikipedia title dump URL and hash in title_input.py, stored in work/m24/titles. Run title_input.py with FastEmbed. Run title_worker.py in the local teacher environment. Then run title_scores.py with FastEmbed and verify_changes.py u37. Keep the source attribution in the log and the receipt. The additional table contains raw piece IDs matched in order and int8 rows. Its reported byte count excludes base assets.
+
+## U38
+
+After both U33 fits run reliable_rows.py check and reliable_rows.py score in the FastEmbed environment. Run verify_changes.py u38. Each fit needs the original centered sums and returned teacher arrays. Keep both controls.
+
+## U37 repeat
+
+Run title_repeat.py after U33 repeat and U37, then verify_changes.py u37_repeat. The U37 scoring script expects at least one title match per development batch. Use the repeat module for an arbitrary batch, including no matches.
+
+## U39
+
+Run carriers.py check, then carriers.py prepare in the FastEmbed environment. The script saves numeric training carriers, a separate list of training indices and two local raw sums. Transfer only carriers.py, carrier_inputs.npz and carrier_job.json to the isolated Studio worker. Run carriers.py worker there and bring carrier_receipt.json and carrier_out.npy back to work/m24/carriers.
