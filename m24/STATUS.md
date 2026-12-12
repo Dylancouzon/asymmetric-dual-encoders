@@ -8,6 +8,8 @@ The [low-memory prototype](EDGE.md) added 44 MB of RSS after the development str
 
 [BEIR-15 document recovery](BEIR_RECOVERY.md) started on the Studio. The first batch queues 19 of 26 physical corpora. No paired scores yet.
 
+Dylan accepts +0.015 for a future model with better generalization. [Disabling dedicated words](GENERALIZATION.md) left +0.00694 on development. Short identifier coverage improved, but longer codes without dedicated rows showed no net gain in literal hits.
+
 A future cycle should address the 32-term cutoff and [release checks](INPUTS.md). Require fresh evaluation data. Keep T1, enterprise and full BEIR out of selection.
 
 See [findings](V2.md), [log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md).

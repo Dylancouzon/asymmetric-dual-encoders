@@ -55,3 +55,39 @@ The fit used 68,742 training forms and 7,187 active features. The [paired counts
 Use the D19 environment with FastEmbed main at `0873d9c029ba57d761dd18eaa768d20151a2260e` first on PYTHONPATH. Run `m24/generalize.py`, `m24/identifier_probe.py`, and `m24/identifier_fit.py` in order from the repository root with the project Python. Preserve existing receipts and use a clean checkout with the same assets for a rebuild. The first two accept `verify` to check the saved scores. G3 checks the training shards, probe identity, and baseline counts and ranks.
 
 Context independently reviewed G1 and G2. I checked its access list against the brief. It read the shared and repository guidance, instructions-m24.md, and m24/{GENERALIZATION.md,generalize.py,generalize.json,generalize_groups.json,identifier_probe.py,identifier_probe.json,public_eval.py,term_native.cpp,native_public.cpp,screen.py}. It reported no essential issues. It ran no code and opened no raw inputs. G3 is a negative screen.
+
+## G4. How much can Stella recover?
+
+Apply three independent diagnoses to the same G2 mixed queries without a dedicated row. First, run the pinned prompted Stella teacher on the original query. This is a diagnostic reference. Never expose its outputs to a candidate. Second, insert spaces at every transition between letters and digits. Sum the normalized V2 vectors of the original and spaced strings, then normalize. Third, remove the average direction of synthetic strings of the same length and starting character class from each unmodified V2 vector. Use 256 uniformly generated mixed strings per bin, seed 20261212, lowercase letters or digits equally likely per position. Exclude the two motivating examples. Subtract the unnormalized mean and renormalize. No fitted data from the four tasks. Verify original paired flags and both tokenizers. Only investigate a static change further if it gains at least 10 hits overall and improves binary nDCG@10 on shopping and one other task. Cap two minutes. No tuning. A positive result needs fresh development replication.
+
+G4 stopped both static variants. The original 128 hits became 123 with spaces and 116 after centering. The full Stella encoder reached 159 with the same documents, including 135 of 247 on shopping. It improved mean binary nDCG@10 on every task, with only two cases on SQuAD. This leaves room in the frozen index. It does not establish that a static model can close the gap.
+
+The first attempt failed before scores with a Transformers attention mask argument error and an MPS exception on exit. Run `m24/identifier_views.py` in the G1 environment. It now calls the pinned `.venv-mac` worker for Stella and removes temporary teacher vectors on exit. Both tokenizers agreed on all prompted inputs.
+
+## G5. Reuse short strings as overlapping features
+
+Can a code longer than three characters reuse the existing table of two- and three-character forms? Test one training-free variant. Gather each contiguous three-character window of a missing mixed code. Average the normalized V2 window vectors. Average that vector with the normalized original V2 vector, then normalize again. Give each window equal weight. Use G2's missing mixed queries and unchanged labels. Exclude the two motivating strings from window calls as a diagnostic precaution. Do not add any rows. This is a representation test with extra encoder work. Apply G4's stop rule and cap at 60 seconds. [Bag of Subwords](https://aclanthology.org/D18-1059/) motivates character windows. This variant reuses vectors from the frozen model.
+
+G5 stopped with 115 hits, including 98 on shopping. The other corpora had one, four, and 12 hits, respectively. Additional lookups did not earn their cost.
+
+Context independently checked G4 and found no essential issues. I verified the access list. It covered shared and repository guidance, instructions-m24.md, and m24/{GENERALIZATION.md,identifier_views.py,identifier_views.json,identifier_probe.py,identifier_probe.json,dict_worker.py,screen.py,quad.py}. No raw data access, network, or project execution. Shopping accounted for 27 of the 31 net extra teacher hits.
+
+## G6. Does the improvement reach the original length class?
+
+Separate two- and three-character mixed identifiers from longer codes on the G2 development sample. The U48 generator enumerates the entire shorter class. Count original single pieces, dedicated V2 rows, and remaining fragmented codes for every lowercase ASCII letter-digit string in that class except the two motivating examples. Validate the exact decoded spelling. Rebuild G2 ordering and partitions and recover paired hits and binary nDCG@10 from its stored flags. Report coverage and literal retrieval separately. Never extrapolate to real query prevalence or relevance. Descriptive follow-up only, one minute.
+
+### G6 results
+
+Every one of the 28,598 tested lowercase mixed codes had a single representation. The original vocabulary covered 35. The expanded model supplied the other 28,563. The generator does not need to know which of these codes a user might search for.
+
+| Fragmented mixed codes in G2 | Pairs | V1 hits | V2 hits | New hits | Lost hits |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Two or three characters | 359 | 77 | 113 | 38 | 2 |
+| Longer with a dedicated row | 116 | 42 | 62 | 20 | 0 |
+| Longer without a dedicated row | 305 | 128 | 128 | 8 | 8 |
+
+The first group improved on all four development corpora. Even with complete coverage, 246 of those 359 cases missed a literal match in the first ten. Disabling dedicated rows gave 82 hits on those same 359 cases. The larger count of 113 depends on the additional rows. Common aliases and the meaning of a new code require separate evidence.
+
+Run `m24/identifier_windows.py` and `m24/identifier_length.py` in the G1 environment. I verified the saved probe and source hashes, recomputed G3 through G5 counts and nDCG@10 from binary ranks, and reconciled G6 counts against G2 for all three models. The [length receipt](identifier_length.json) includes each corpus separately.
+
+Context independently reviewed G6 and found no essential issues. I checked the access list against the brief. It covered shared and repository guidance, instructions-m24.md, and m24/{GENERALIZATION.md,identifier_length.py,identifier_length.json,identifier_probe.py,identifier_probe.json,term_native.py,generalize.py}. No project code ran and no raw data was read.

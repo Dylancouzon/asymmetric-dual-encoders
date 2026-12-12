@@ -1055,3 +1055,7 @@ FastEmbed main revision 0873d9c029ba57d761dd18eaa768d20151a2260e matched the D19
 ### G1 through G3. December 12
 
 Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions](../instructions-m24.md) for the new target and [generalization](GENERALIZATION.md) for the ablation, short-query failure, negative correction, and independent review. No selection on T1, T2, or BEIR.
+
+### G4 through G6. December 12
+
+[The short-code follow-up](GENERALIZATION.md#g6-results) found complete representation of the tested short letter-digit combinations and partial literal recovery. The offline teacher gained 31 net hits over V2 for longer missing codes. Stop the spacing, centering, and overlapping-window variants. Preserve all four negative static tests. Keep the same model and frozen comparisons.
