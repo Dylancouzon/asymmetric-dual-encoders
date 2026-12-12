@@ -11,7 +11,7 @@ import pyarrow.parquet as pq
 import prepare
 from public_words import sha,save,read,STELLA
 
-OUT = Path("work/m24/long_docs")
+OUT = Path("work/m24/long_docs_replay")
 REV = "8c3fa985016abc6b0e914d82dd01950e0669c0b7"
 PINS = {
     "economics": ("f3ba8a0fbc9a9aed07b4970cc686e32cfefcd06d6922402587adf871f006394c",
@@ -67,10 +67,14 @@ def worker(deadline):
         t.SPEC.post_dense!="2_Dense_1024"):
         raise ValueError("document encoder")
     start = time.monotonic()
-    def run(texts):
-        if time.monotonic()-start>290 or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")>deadline:
+    until = datetime.strptime(deadline,"%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+    def check_time():
+        if time.monotonic()-start>=290 or datetime.now(timezone.utc)>=until:
             raise TimeoutError("local GPU window")
+    def run(texts):
+        check_time()
         x = t.encode(texts,prefix="",batch_tokens=4096,dtype=torch.float16)
+        check_time()
         m = torch.mps.driver_allocated_memory()
         print(task,len(x),round(time.monotonic()-start,2),m,flush=True)
         if (m>11*2**30 or x.dtype!=np.float32 or x.shape!=(len(texts),1024) or
@@ -81,6 +85,12 @@ def worker(deadline):
         rec,texts,*_ = data(task)
         manifest = OUT/(task+".json")
         model = dict(data=rec,teacher=sha("m7src/teacher.py"),revision=STELLA,torch=torch.__version__,dtype="fp16 MPS, float32 output")
+        if manifest.exists():
+            _,prior = matrix(task,rec)
+            if any(prior[k]!=v for k,v in model.items()):
+                raise ValueError("different completed model")
+            print(task,"verified existing",sha(manifest),flush=True)
+            continue
         small = run(texts[:16])
         large = run(texts[:64])
         parts = []
@@ -101,6 +111,7 @@ def worker(deadline):
         agreement = min(float(np.min((a*x[:len(a)]).sum(1))) for a in (small,large))
         if agreement<.999 or first!=parts[0]:
             raise ValueError("alignment")
+        check_time()
         save(manifest,dict(**model,parts=parts,agreement=agreement))
         print(task,"complete",sha(manifest),flush=True)
 

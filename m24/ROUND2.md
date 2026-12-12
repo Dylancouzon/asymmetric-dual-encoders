@@ -69,3 +69,54 @@ The G13 reader stopped before encoding because all 103 Economics records use the
 Papers reviewed G8, G9 and G11 without finding an essential issue. I checked its access list. It read the shared and repository guidance, instructions-m24.md and m24/{ROUND2.md,repair_input.py,repair_input.json,challenge.py,challenge.json,shop_edits.py,shop_edits.json,shop_audit.py,shop_audit.json,long_input.py,public_eval.py,prepare.py,screen.py}. No project execution or raw data access.
 
 Directions found two G13 worker issues during the first embedding pass. A restart after one completed task could fail on its pre-existing manifest. The worker checked its deadline before a batch only. Preserve that version for the record and repeat within the window with both issues fixed. Compare document digests before scoring. I verified its read list against shared guidance, repository guidance, instructions-m24.md and m24/{ROUND2.md,long_docs.py,long_scores.py,long_input.py,generalize.py,screen.py,term_native.cpp,term_native.py,prepare.py}. No execution or raw data.
+
+## G14. Bound the serving cost of 80 terms
+
+Measure the 80-term cap independently of any G13 decision. Use the S4 disk reader with one immutable U57 package and 14.2 MB row cache. Move wide scratch arrays to thread-local memory, reject inspection buffers, and require exact vectors against G7 for the four original development tasks and both G13 panels. Check four concurrent readers. Measure incremental RSS after touching the panel, original development data and longer inputs in fresh processes. Keep process RSS distinct from total cache. No spelling replacement, window selector, retraining or extra table rows.
+
+Reuse the stock D19 loopback server on a disposable copy of the same graph with ef 256, 4x oversampling and native rescoring. Test released V1 and the wide private FastEmbed API with one and four callers, 10 and 100 hits. Use four shuffled passes over each of the original 512 and 204 G13 texts in separate panels. No relevance claims from timing. Verify graph and parameter identity, request counts and all timestamp summaries. Cap at 90 seconds during a Nano quiet window. Report encoder and full-request p50/p95 including long inputs.
+
+G13's corrected worker checks time after each batch and before recording completion. It verifies and reuses already finished tasks. Directions rechecked these fixes in long_docs.py with the three guidance files, with no essential blockers. I audited its reads. A single active call still requires an external timeout for an immediate interruption. Both complete runs finished inside the window in 104.37 and 102.42 seconds of worker time. All 32 document shard SHA-256 values matched between the first and second builds. A second launch of the corrected worker verified both complete manifests. Twelve synthetic query lengths including both boundaries passed. No GPU jobs were left running.
+
+The natural result reversed the synthetic conclusion. Across the reduced tasks, original U57 gained +0.00656 against V1 (−0.00755 to +0.02102). It lost 0.00856 in Economics and gained 0.02167 in Psychology. The extended limit, chunks, and combined rule changed U57 by −0.01063, −0.00548, and −0.01370. All three intervals include zero. The wide-only change affected the 101 cases in the middle length band. Eleven questions were short and 92 exceeded 80 terms. Stop these three rules.
+
+## G15. Transfer the geometry of whole queries
+
+Fit a global low-rank correction to U57 with the verified U54 training questions and their prompted Stella targets. This tests whether shared corrections transfer to unfamiliar inputs, with no new lexical entries or per-token decisions. Fit the residual after centering input and target, with ridge equal to one tenth of the mean diagonal of the input Gram matrix. Use the first 32 singular directions of the whitened cross covariance for minimum regularized prediction error at fixed rank. Compare the mean residual alone and the full correction. Include independent even and odd fits, with their own means. Each model adds one constant vector and at most 65,536 multiply-adds per query, with no activation or neural encoder. Compare the combined fit on G1 forced misses and report the natural no-hit subset separately. Require both half fits to improve and the full fit to clear the clean advancement rule. Stop after four minutes. A teacher-fit gain alone cannot qualify a candidate.
+
+### G14 measurement
+
+The guarded launch ran at 13:32 UTC during Nano's confirmed quiet window. An external process-group watchdog enforced the deadline at 13:33:26. The timing process completed in 23.49 seconds. All 22,912 request timings replayed. The unchanged graph contained 57,638 FiQA vectors. The two query panels are unrelated to its judgments. This is a warm loopback cost measurement. The wider private reader matched G7 on all 13,713 texts. Median incremental RSS after this stream was 42.71 MB, with 207.13 MB total process RSS. This includes Python and all input strings in the baseline. Cold file-cache behavior remains unresolved.
+
+| Panel, one caller | V1 encoder p50 / p95, ms | Wide encoder p50 / p95, ms | V1 request p50 / p95, ms | Wide request p50 / p95, ms |
+| --- | --- | --- | --- | --- |
+| Standard, 10 hits | 0.048 / 0.072 | 0.074 / 0.147 | 0.719 / 0.813 | 0.759 / 0.908 |
+| Standard, 100 hits | 0.069 / 0.090 | 0.086 / 0.159 | 1.417 / 1.522 | 1.435 / 1.558 |
+| Long, 10 hits | 0.175 / 0.384 | 0.411 / 0.959 | 0.870 / 1.097 | 1.123 / 1.678 |
+| Long, 100 hits | 0.201 / 0.395 | 0.431 / 0.986 | 1.565 / 1.766 | 1.822 / 2.362 |
+
+See [the full timings](wide_cost.json) for all four-caller cells. On the long panel the single-caller median request rose 29.14% and the p95 rose 52.95% at 10 hits. This reinforces the decision against raising the limit without new evidence. This comparison includes loader and model differences relative to V1. It cannot isolate the cost of changing the limit alone.
+
+Context recomputed G13 scores from all ten sets of rank flags. I verified its read list. It read the shared and project instructions, instructions-m24.md and m24/{ROUND2.md,wide_cost.py,wide_memory.json,long_input.py,long_scores.py,long_scores.json,long_docs.py,row_io.py,row_slots.py,row_slots.h,row_test.py,fastzero_timing.py,native_timing.py}. The reviewer flagged the need for external enforcement of the timing deadline before execution. No project execution or raw data access.
+
+G15's joint correction lost 0.00025 versus U57. Applying it to forced misses added +0.00025. Both intervals included zero. The natural no-hit subset changed by +0.00028, with losses on shopping and physics. Stop this approach.
+
+## G16. Reduce precision while preserving every word
+
+Keep every word and the original term cutoff. Compare the full U57 package to three fixed variants. Compress only the second direction, only the lexical residual, and both together. For each block of 64 residual coordinates, keep the sign and the mean absolute magnitude of the decoded two-bit values times the old scale, rounded to float16. Leave projection coefficients intact. Reconstruct the signed residual as a two-bit representation using only the two middle codes for this development test. Verify that the one-bit and reconstructed coordinates agree, keep the unmodified U57 rank flags as the paired control, and retain deployment and quality conclusions separately. Use the same four development tasks. Report exact payload differences. Require mean development loss at most 0.001 versus U57, lower paired bound above −0.002, no task loss over 0.002 and at least +0.015 over V1 to warrant a physical build. Prefer the smallest passing payload. This is a cost screen only. It cannot establish improved generalization. Cap four minutes.
+
+G16 passed only for compressing the second direction. It saved 82,313,600 payload bytes and changed U57 by −0.00009 (−0.00030 to +0.00009). The lexical signs and both signs lost 0.00211 and 0.00220 respectively. Do not compress the lexical residuals.
+
+## G17. Can the two directions share the same row?
+
+Test the limiting case before building the reader. Keep the full vocabulary and original lexical math. For every extra term set the second vector equal to the first before the final normalization. Leave base token directions intact. Compare to U57 and G16 using the original four tasks. Apply the G16 gate. Prefer this smaller package only if it clears the same gate. Cap two minutes. A G17 failure means building the passing G16 package, with no search over quantizer settings.
+
+G17 passed the cost screen. It gained +0.020014 on development versus V1 (0.01650 to 0.02350), losing 0.000780 versus U57 (−0.001334 to −0.000290). The loss is measurable and the mean clears the screen by only 0.00022. The 0.00143 loss on shopping was the largest task loss. Do not transfer the original external result.
+
+## G18. Build a private G17 package
+
+Remove the second-direction residual, projection and step arrays for extra words, preserving the original vocabulary. Apply S1's exact split packing to all static features. Keep columns 0 and 4 unchanged, with little-endian split bin codes for the other 21 columns stored together per row. Verify every static threshold decision. Restore unit vectors using the first direction. Preserve S4 row caching, 32-term limit and one private immutable checkpoint per process. Test only local trusted Mac assets.
+
+Require exact vector parity with the simulated single-row model on the original four tasks, both long panels, and edge cases, with rank parity on the original four tasks. Run a four-thread parity test. Report natural no-hit and hit subgroup differences versus V1 and U57, measured package size and three fresh RSS snapshots. Check the same two timing panels as G14 with an external whole-group deadline, including 4x oversampling and rescoring. No release claim. Stop if representation or concurrent replay differs. Cap local build and validation at three minutes and timing at 90 seconds.
+
+Papers checked G14 and G16 to G17. No essential issue. I verified the access list against the brief. It read the shared and repository guidance, instructions-m24.md, and m24/{ROUND2.md,sign_rows.py,sign_rows.json,shared_row.py,shared_row.json,generalize.py,term_native.cpp,wide_cost.py,wide_cost.json,wide_memory.json,public_eval.py,fastzero_timing.py}. It inspected only array metadata for wide_cost_long.npz and wide_cost_normal.npz. No project execution or raw data access.
