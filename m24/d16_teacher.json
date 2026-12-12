@@ -1,0 +1,26 @@
+{
+  "d16": "a78e19acbe95e68b471593b6c5d3a23773d2fc246515c072d60448fe902b5905",
+  "d5": "883c6cc79f293fdb32e8d70f1625dbbe5215474ac0fd99101cc7cfe1ad947347",
+  "script": "05914cebba21cf05cbc22fc85e1668d5d35bf4294fa25d17f16dedfa94c0ce6d",
+  "tasks": {
+    "squad": {
+      "teacher": 0.0015089631149236885,
+      "oracle": 0.0020753818841038364
+    },
+    "esci": {
+      "teacher": 0.0,
+      "oracle": 0.0
+    },
+    "physics": {
+      "teacher": 0.0016405208190041608,
+      "oracle": 0.0021345779953646092
+    },
+    "programmers": {
+      "teacher": 0.0016779851726524543,
+      "oracle": 0.0018274483616609672
+    }
+  },
+  "label": "Privileged selection between teacher and parent. Diagnostic only.",
+  "teacher": 0.001206867276645076,
+  "oracle": 0.0015093520602823532
+}

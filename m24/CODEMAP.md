@@ -375,3 +375,9 @@ Use natural_input.py prepare in the FastEmbed environment. The preparation needs
 ## D15
 
 Run pair_budget.py collect locally in the offline Mac teacher environment after U54 and D8. Run pair_budget.py score with FastEmbed. Never use this diagnostic artifact in a model. It contains per-query sums from Stella calls on evaluation terms.
+
+## D16, D17 and U56
+
+In the FastEmbed environment run operator_bound.py, then operator_teacher.py for D16. They use already scored top-ten flags. Run active_basis.py for D17. Only the Active helper in that module reads model data alone. Keep its evaluation path and outputs out of training.
+
+After U54, run term_features.py, term_fit.py, term_scores.py, and public_eval.py u56 in the FastEmbed environment. Set VECLIB_MAXIMUM_THREADS=1 and OMP_NUM_THREADS=4. The export uses scikit-learn 1.9.0's histogram tree fields. Use only the exported numeric threshold arrays for evaluation. The reference keeps the U42 and U48 isolated probes and term statistics local.
