@@ -96,3 +96,50 @@ The three means were +0.00316, +0.00340, and +0.00382. The seed standard deviati
 On the [fixed edited inputs](m6_edits.json), M6 beat Nano by +0.00607 after a letter substitution, +0.00693 after shortening, and +0.00735 after appending a polite request. The original strings on that panel gave +0.00654. Each panel used 256 rows per task. Only 44 shopping queries changed under the shortening rule.
 
 [Paired changes from the original strings](sensitivity.json) show why the overall gain needs care. Substitution cost Nano 0.07384 and M6 0.07432. The difference was -0.00047 with a 95% interval of [-0.00633, +0.00534]. On shopping alone, M6 lost 0.09952. The differential changes for shorter and longer requests were +0.00039 and +0.00081. Both intervals included zero. The tests provide no clear evidence of increased tolerance to edits. The edits can also change the intended answer. We retained the original labels for this diagnostic.
+
+## Frozen development repeat
+
+The [repeat](repeat_report.json) used seed 25 only, with original query spelling. The [new inputs](repeat_cohort.json) exclude initial SQuAD paragraphs, prior shopping panels, and repeated token bags. All 37 [Stella title shards](repeat_done.json) passed digest and order checks. The original 2,067 paragraphs and 18,793 new shopping titles each formed one complete development collection. Only an exact product counted as relevant. Both models searched identical vectors.
+
+| Task | Nano | M6 | Absolute change | Paired 95% interval | Wins / losses / ties |
+|---|---:|---:|---:|---:|---:|
+| SQuAD | 0.85948 | 0.86657 | +0.00710 | [+0.00290, +0.01152] | 65 / 29 / 930 |
+| US ESCI | 0.76394 | 0.76551 | +0.00156 | [-0.00047, +0.00366] | 167 / 131 / 726 |
+| Equal-task mean | 0.81171 | 0.81604 | +0.00433 | [+0.00193, +0.00676] | |
+
+An [independent calculation](repeat_audit.json) reproduced the means and intervals using 714 paragraph groups and 1,024 shopping queries. The 187 shopping inputs containing punctuation or digits gained 0.00164. This small descriptive subset cannot establish robustness. The repeat exceeded +0.003. Its upper interval endpoint fell below the proposed +0.010. The exposure checks do not rule out historical or teacher overlap. Both tasks share domains with training. This result stops M6 before external confirmation.
+
+The SQuAD Nano baseline initially produced a different top-ten checksum in the independent control. [A precision check](rounding.json) reproduced both checksums. Accumulating the masked sum in float32 changed one position in one query. The competing scores differed by 1.1 billionths. Every per-query nDCG remained identical. Computing the masked mean in float64 and returning float32 reproduced the stock vectors exactly. ESCI matched in both implementations.
+
+## Deployment of the frozen model
+
+We measured the actual six-file M6 package with the stock Nano registration and a local model path. It needs one query call, 34,571,194 parameters by the conservative count, and 138,869,570 bytes. The only added component is a 30,522-entry table inside the graph. The unchanged Stella collection still serves the same 1,024-dimensional vectors. A private local package does not establish a new FastEmbed model registration.
+
+The [main revision](m6_current_dispatch-main.json) was 12fa81769817ab89d6e17735c07ed7e0590a616c. Its fixed length 64 path used two Core ML partitions covering 435 of 436 nodes. The CPU handled Expand. Maximum batch-16 coordinate error was 0.00000031. Single requests used CPU. [Release 0.9.1](m6_dispatch-release.json) supported 349 of 627 nodes over 99 partitions and failed the Core ML batch of 16. We omitted that failing configuration from timing. The earlier [main profile](m6_dispatch-main.json) agrees with the refreshed revision.
+
+The local M5 Pro passed the [idle check](m6_idle.json) at 94.8%. The [30 randomized workers](m6_timing.json) used the original 128 inputs and the unchanged Qdrant 1.19.1 collection. Input lengths ranged from three to 28 tokens, with a median of nine. We used ef 256, fourfold oversampling, and native binary rescoring for every measured search. The [cost report](M6_cost_summary.json) gives medians over three blocks. Times below measure text to top ten in milliseconds. Throughput uses requests per second.
+
+| Requested path | Nano one client p50 / p95 | M6 one client p50 / p95 | Nano four clients p50 / p95 | M6 four clients p50 / p95 | M6 one / four clients per second |
+|---|---:|---:|---:|---:|---:|
+| Release CPU | 2.42 / 2.84 | 2.44 / 2.90 | 4.13 / 5.50 | 4.49 / 5.83 | 407 / 856 |
+| Release Core ML | 15.44 / 16.97 | 15.37 / 17.35 | 23.41 / 26.16 | 23.59 / 26.42 | 65 / 168 |
+| Main CPU | 2.42 / 2.90 | 2.40 / 2.81 | 4.74 / 6.08 | 4.36 / 5.98 | 408 / 861 |
+| Main Core ML | 2.41 / 2.81 | 2.42 / 2.96 | 4.42 / 5.66 | 4.50 / 5.66 | 406 / 870 |
+
+On main CPU, M6 tokenization took 0.010 ms at p50. Encoding including tokenization took 1.81 ms against Nano at 1.80 and BGE-small at 1.82. The first vector took 62.83 ms including 60.42 ms to load. The client started at 135.3 MiB RSS. Loading added 208.1 MiB. The peak increase was 236.0 MiB, with 371.3 MiB total peak and 371.1 MiB final RSS. The separate server used 606.0 MiB. Median input blocks and major page faults were zero. New processes reused filesystem and compilation caches. These times exclude downloads and first compilation.
+
+On main, Core ML reduced batch-16 p50 from 16.09 to 12.01 ms. The first vector took 223.66 ms, and client RSS peaked at 660.0 MiB. All measured configurations met the proposed relative cost limits. The short trials provide no evidence of a reliable speed advantage. This M6 run used AC power. Only [first-round diagnostics](FINDINGS.md) ran on battery in low-power mode. M6 energy use and sustained performance on smaller devices remain unknown.
+
+The timing prefix showed lower top-ten overlap with exact unquantized neighbors for M6. A [separate check](neighbors.json) reproduced 91.25% against Nano's 95.63% on the first 16 queries. The remaining 112 gave 97.41% against 97.32%. Across all 128, M6 reached 96.64% against 97.11%. The difference was -0.47 percentage points with a paired interval of [-1.48, +0.62]. This diagnostic uses mixed-domain queries on a fixed FiQA collection. It measures approximate neighbor fidelity only.
+
+The [main CPU check](cpu-main.json) compared the entire repeat against [0.9.1](cpu-release.json). Across 4,096 vectors the maximum coordinate difference was below 0.00000013. Every cosine exceeded 0.99999999. The builds produced slightly different bytes for all four matrices. The [private rebuild](rebuild.py) separately regenerated the table from training and matched the six package file hashes exactly. This checks export reproducibility given the saved checkpoint. It does not promise bitwise replay of training.
+
+## Decision and what would change it
+
+**Keep current Nano. Retain M6 as a private research candidate.** Across both rounds we screened 61 student variants directly against the incumbent. These include the [first 16](FINDINGS.md), [38 continuation variants](clean.json), [joint pooling](combination.json), and [six source controls and combinations](sources.json). The three training samples and separate development block support a small gain in these two domains. The proposed research target remains unmet. This result supplies no evidence of equivalence.
+
+Training-query frequencies account for most of the observed improvement. They can suppress useful words in an unfamiliar domain. The shopping interval includes a small loss. Further adjustments on the same tests would increase the risk of overfitting. The strongest reason to retain M6 is that a small ranking update added to this signal on matched samples while keeping the Stella index and BGE-small-like CPU cost. The repeat tested the whole model. It did not isolate those two contributions again.
+
+A future attempt needs a stronger training signal and separate development domains. One credible test would train on diverse, independently licensed pairs with difficult alternatives expressing a different intent. It should measure whether the model can distinguish those alternatives while handling real spelling variation and preserving intact requests. The current evidence does not establish an architectural ceiling. Even the full teacher gained only 0.01308 here. Hitting 0.010 would require about 76% of that observed difference. More training on the same two sources, changing pooling alone, and matching edited strings to clean targets all fell short.
+
+Require disjoint development evidence meeting the proposed gain, regression, and cost criteria before committing fresh evaluation access. Record exposure checks and a new dated registration with two independent executor reviews. The M6 stop leaves the external tasks unopened. No V2 BEIR-15 score is available. The [historical roster](FINDINGS.md#historical-beir-15-context) is descriptive for the incumbent only. Broad compatibility remains blocked by the released Core ML batch failure. Production use would also require independent domain and messy-query evidence, distribution notices for all inputs, and the existing release review. No release gate changed.

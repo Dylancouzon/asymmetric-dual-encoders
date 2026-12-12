@@ -185,3 +185,11 @@ Reproduce Nano independently before comparing M6. Use original scoring, grouping
 ## R2.16. Check what robustness means
 
 December 12, 2026. A general quality gain can persist after substitutions even if a model still loses as much from the edit as Nano. Check that distinction using only the existing E arrays. For each query subtract the intact M6 minus Nano gain from the edited gain. Average by task and use the same paired cluster resampling. Keep all three edit types including unchanged strings. Report the change in each model's score from each edit. This is an exploratory interpretation of observed scores. No selection or new claim about real traffic follows. Cap the analysis at two minutes.
+
+## R2.17. Check approximate search over the whole serving panel
+
+December 12, 2026. The 16-query prefix in the timing run showed lower approximate neighbor overlap for M6. Measure the remaining 112 queries once, and reproduce the first 16 separately. On main CPU, compare each frozen model's normal top ten with its own exact unquantized top ten from the same stock collection. Use single-text requests, the original order, and no label access. Report the prefix, remaining queries, and all 128. Bootstrap paired query differences with 10,000 draws, seed 251212. Stop after this one panel or two minutes. This measures neighbor fidelity on a mixed-domain workload. It has no role in model selection.
+
+## R2.18. Check all frozen CPU outputs on main
+
+December 12, 2026. The selection and repeat used the released FastEmbed CPU path. Verify the complete output matrices on the same repeat texts with both revisions of the runtime under the same settings. Require output shape, float32, unit norm, maximum coordinate error 0.00001, and minimum cosine 0.9999. Report byte identity separately. Use no new relevance scores, editing or model selection. Cap each pass at two minutes.
