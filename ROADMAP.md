@@ -30,6 +30,7 @@ with confirmation sealed and released Zero v1 retained.
 | M22 | Official Nano release: card revision with M20 tables, verification, storage-retirement request | **Deferred by owner (2026-10-07)**; measurements are complete, object storage blocks storage retirement only. `instructions-m22.md` |
 | M23 | Upstream FastEmbed PRs (padding, dtype, registrations) | **Complete, verified 2026-10-07**: padding fixed upstream; registrations #751 and dtype fix #754 included in FastEmbed 0.9.0 on PyPI. `instructions-m23.md`, `m22/UPSTREAM_FASTEMBED.md` |
 | M24 | Zero v2, one publishable static model for all Stella indexes | **Exploratory, opened 2026-12-11**. [Instructions](instructions-m24.md), [status](m24/STATUS.md), [log](m24/LOG.md) |
+| M25 | Nano V2, same Stella index | **Exploratory, opened 2026-12-12**. [Instructions](instructions-m25.md), [status](m25/STATUS.md), [log](m25/LOG.md) |
 
 ## Migration map
 
