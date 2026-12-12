@@ -230,3 +230,7 @@ Build after U30 with the commands below. These create local scratch assets and u
 .venv/bin/python m24/word_native.py --build
 .venv/bin/python m24/word_native.py --bits 4 --query 'How does vector search work?'
 ```
+
+## U32
+
+Keep the two U28 float32 mean arrays from the Studio until this check completes. Copy them into work/m24/random_queries, verify their digests, and run control_repeat.py. The compact and union tables share spellings under different row IDs. Some initial quantized probes differ slightly. Use both the updated-row and starting-row transfers. Run verify_changes.py u28 u32.
