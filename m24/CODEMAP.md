@@ -426,3 +426,7 @@ For a separate reproduction use the two verified Parquet files under work/m24/en
 ### Enterprise ID sensitivity
 
 Strict T2 failed at input validation. See [the separate exploratory treatment](BOUNDS.md). Run `.venv/bin/python m24/enterprise_bounds.py check` and use `verify` for saved results. For a separate reproduction use the T2 sequence with enterprise_bounds.py for query generation and scoring. Use worker modes bounds-smoke, bounds-run and bounds-rank. Keep all rows. Never reuse the diagnostic as a strict T2 result.
+
+### D20
+
+Run `lineage.py` with the pinned export, U42, U48, U54 and U57 assets in a separate checkout without a D20 receipt. It recreates the vocabulary and token inventory under a temporary directory. The [source notes](INPUTS.md) identify inputs, required notices and unresolved release checks.
