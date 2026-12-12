@@ -190,3 +190,7 @@ For U23 run lex_synthetic.py prepare in the same environment. In the private Stu
 ## D8 and U24
 
 Run edge_effects.py collect with .venv-mac, then edge_effects.py score with FastEmbed. Never give the resulting diagnostic vectors to training code. The training inputs for U24 come from role_inputs.py screen stats. These are exploration-only teacher residuals and numeric token lists, under work/m24/roles. Run role_fit.py run from that directory with the laptop environment and then role_scores.py from the repository root. The sparse factors are indexed by direction, marker, and principal component. Use verify_changes.py d8 u24 to check scores.
+
+## U25
+
+Use sketch_inputs.py with the U24 source under work/m24/roles, then sketch.py fit and sketch.py score. The fit includes an explicit third-order tensor check. Run verify_changes.py u25. Both seeded hash maps use the same teacher targets.

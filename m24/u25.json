@@ -1,0 +1,211 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "wp64_rules": 0.8392285709281249,
+        "sum0": 0.8384418494326475,
+        "tensor0": 0.8388737903825292,
+        "sum1": 0.8386827830951616,
+        "tensor1": 0.8388642497304977
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "wp64_rules": 0.7549804293926192,
+        "sum0": 0.7547046235587727,
+        "tensor0": 0.7548910457342277,
+        "sum1": 0.7544003743975732,
+        "tensor1": 0.7551517752033985
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "wp64_rules": 0.6074368051678587,
+        "sum0": 0.6074532208253004,
+        "tensor0": 0.6081275612234356,
+        "sum1": 0.6082888917571525,
+        "tensor1": 0.6081282011050331
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "wp64_rules": 0.5445371359255929,
+        "sum0": 0.5422953091395595,
+        "tensor0": 0.5468298382247018,
+        "sum1": 0.5432859760265557,
+        "tensor1": 0.5433312010304001
+      }
+    }
+  },
+  "sketch": {
+    "source": {
+      "source": {
+        "source": "85b45c94908ae46106036d1b2bbd1b350c80ad172094c6051e6cc9c3dad29ba5",
+        "cache": "ee6cbe9b72b8751fb563d34eaab07f5c7399ea5b5a04ac92e6a7b6076ead75b0",
+        "meta": "3f56966d805c0c949c6e0df9abfb65e788e061e46127a00d0bd95676ed8dff57",
+        "shards": "1a339caaf37f1f4aaac691dc9ceb0e4d1fe1921776bfa16cf48ebd3a517fd3da",
+        "scripts": {
+          "role_inputs": "5cb0626855612116398d9137032d24e731e787d74209dfb70273bfffa0824bbf",
+          "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+          "judgments": "6252185607d4d02d6769f8f5cd12530c8646f6ac5135fc143174c77a126b20cb",
+          "words": "3fc29189e14a585a4ddcdd9e598d46b71e2ff108437a81c7f89de86dfa30da7c",
+          "rank_loss": "e0c465b4f8920199e21e5512c3944f4bafd5cfe85c38165e0e9cf53d75fdd705",
+          "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+          "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65"
+        },
+        "u14": "b5081c0af6518c117473778e359994d00c88ce283cf1ab7851a8d446b3fb63ac",
+        "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+        "u19": "5058eefbda977022be76289cbcaf76e999ca9fab760b21162a64cb2f58b8cc45",
+        "n": 307244,
+        "bags": "a80097223b4fbb7974916a5d02fe665f1a4322de8e82a39c3f2b16828cef4662",
+        "residual": "aab6b38f60971b0018cd856a69a97f591677d6763e271dc8fa562523329a68da"
+      },
+      "script": "b555d4e719d7c3fe5884cb920fe4b5af36a2be5c0c2e14be1f43ff11673520f0",
+      "tokens": "f037ded47acb18f0378a71688173a5eea2f2a348d149941e2bc9ece95bf617b6"
+    },
+    "script": "98cf7303339fda464a9fece8c22e6d56884475ddec159ba46eecad0fe4f98b60",
+    "output": "eee52f6d33579b83167ea6c493b16929a9dfbcea6680bef6f9bfe7b04410df2b",
+    "seconds": 25.09266245897743,
+    "errors": {
+      "sum0": 1.0219479179856864e-15,
+      "tensor0": 2.0680566190416367e-15,
+      "sum1": 9.9116864554311e-16,
+      "tensor1": 2.016329749103234e-15
+    },
+    "seeds": [
+      20261211,
+      20261212
+    ],
+    "penalty": 256
+  },
+  "changes": {
+    "sum0 minus wp64_rules": [
+      -0.0008219846144788996,
+      -0.0019490939908717517,
+      0.0003402217795438389
+    ],
+    "sum0 minus v1": [
+      0.008505438338558532,
+      0.00554000144866562,
+      0.011515745483986338
+    ],
+    "sum1 minus wp64_rules": [
+      -0.00038122903443819315,
+      -0.0015674057135031168,
+      0.0008125235894306677
+    ],
+    "sum1 minus v1": [
+      0.008946193918599242,
+      0.005997267095789442,
+      0.011988403976229274
+    ],
+    "tensor0 minus wp64_rules": [
+      0.0006348235376745673,
+      -3.9260445599367484e-05,
+      0.0013751815011649464
+    ],
+    "tensor0 minus v1": [
+      0.009962246490712,
+      0.007038602656965127,
+      0.012980935863827614
+    ],
+    "tensor1 minus wp64_rules": [
+      -0.00017687858621664835,
+      -0.0008016773105487787,
+      0.00044197986557410144
+    ],
+    "tensor1 minus v1": [
+      0.009150544366820784,
+      0.0062888711444996186,
+      0.01213199242116023
+    ],
+    "tensor0 minus sum0": [
+      0.0014568081521534667,
+      0.00029551373288957576,
+      0.0026037473474576395
+    ],
+    "tensor1 minus sum1": [
+      0.00020435044822154463,
+      -0.0010337438586473303,
+      0.001385506041662378
+    ]
+  },
+  "paired": "06676b5676ede4390b21c0632db2fc7d4de320fb79b6ff1971727180e05f1746"
+}
