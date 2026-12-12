@@ -1,0 +1,934 @@
+{
+  "pins": {
+    "b4_cost.py": "bccf626543b900288003d2d02494053e5effd916ce94afbd21fc27f5a8348cea",
+    "compact_check.json": "e103865a94bada5a236c7cfb8466c3e2d9ec103e5067ff671d062261b1bb916a",
+    "compact_speed.json": "dde44bc6dfa7d8be9635e38b78505392bfa9ac81b2ac593559abcae7ceea2df7",
+    "row_cache.py": "0d7a59a59e727f8eee5bab9c3d157c436fbdd5ef103cf3e290901f054deb747f",
+    "d19.json": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+    "d19_speed.json": "da0beaf80de03c48ad192022d5c191da383742b9eb6a87187130d9ecde590a98",
+    "fastzero_timing.py": "f5643590354c683cb70d265e624259eb781f439a81db808e6cfc74bd8e5f30b1",
+    "native_timing.py": "2b1aa6163f5c997ec879481143a00764ada7bdde9b0097bcd4fd9a37772576f4"
+  },
+  "memory": [
+    {
+      "kind": "v1",
+      "base": {
+        "rss": 163840000,
+        "resident": 163872768,
+        "footprint": 119358256,
+        "read": 5017600,
+        "peak": 163872768
+      },
+      "first_ns": 15676417,
+      "loaded": {
+        "rss": 210976768,
+        "resident": 210976768,
+        "footprint": 164512608,
+        "read": 5083136,
+        "peak": 210976768
+      },
+      "first": {
+        "before": {
+          "rss": 210976768,
+          "resident": 210976768,
+          "footprint": 164512608,
+          "read": 5099520,
+          "peak": 210976768
+        },
+        "after": {
+          "rss": 211058688,
+          "resident": 211058688,
+          "footprint": 164545376,
+          "read": 5099520,
+          "peak": 211058688
+        },
+        "digest": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359"
+      },
+      "repeat": {
+        "before": {
+          "rss": 211058688,
+          "resident": 211058688,
+          "footprint": 164545376,
+          "read": 5099520,
+          "peak": 211058688
+        },
+        "after": {
+          "rss": 211058688,
+          "resident": 211058688,
+          "footprint": 164545376,
+          "read": 5099520,
+          "peak": 211058688
+        },
+        "digest": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359"
+      },
+      "tasks": {
+        "squad": {
+          "before": {
+            "rss": 211058688,
+            "resident": 211058688,
+            "footprint": 164545376,
+            "read": 5099520,
+            "peak": 211058688
+          },
+          "after": {
+            "rss": 211156992,
+            "resident": 211156992,
+            "footprint": 164627296,
+            "read": 5099520,
+            "peak": 211156992
+          },
+          "digest": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e"
+        },
+        "esci": {
+          "before": {
+            "rss": 211156992,
+            "resident": 211156992,
+            "footprint": 164627296,
+            "read": 5099520,
+            "peak": 211156992
+          },
+          "after": {
+            "rss": 211156992,
+            "resident": 211156992,
+            "footprint": 164627296,
+            "read": 5099520,
+            "peak": 211156992
+          },
+          "digest": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76"
+        },
+        "physics": {
+          "before": {
+            "rss": 211156992,
+            "resident": 211156992,
+            "footprint": 164627296,
+            "read": 5099520,
+            "peak": 211156992
+          },
+          "after": {
+            "rss": 211173376,
+            "resident": 211173376,
+            "footprint": 164643680,
+            "read": 5099520,
+            "peak": 211173376
+          },
+          "digest": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46"
+        },
+        "programmers": {
+          "before": {
+            "rss": 211173376,
+            "resident": 211173376,
+            "footprint": 164643680,
+            "read": 5099520,
+            "peak": 211173376
+          },
+          "after": {
+            "rss": 211189760,
+            "resident": 211189760,
+            "footprint": 164660064,
+            "read": 5099520,
+            "peak": 211189760
+          },
+          "digest": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+        }
+      },
+      "idle": [
+        [
+          91.0,
+          90.1,
+          91.1,
+          91.4,
+          90.9
+        ]
+      ]
+    },
+    {
+      "kind": "compact",
+      "base": {
+        "rss": 163823616,
+        "resident": 163856384,
+        "footprint": 119341872,
+        "read": 1560576,
+        "peak": 163856384
+      },
+      "first_ns": 115367250,
+      "loaded": {
+        "rss": 178569216,
+        "resident": 178569216,
+        "footprint": 131728224,
+        "read": 2068480,
+        "peak": 178569216
+      },
+      "first": {
+        "before": {
+          "rss": 178569216,
+          "resident": 178569216,
+          "footprint": 131728224,
+          "read": 2068480,
+          "peak": 178569216
+        },
+        "after": {
+          "rss": 200376320,
+          "resident": 200376320,
+          "footprint": 143934304,
+          "read": 2068480,
+          "peak": 200376320
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "repeat": {
+        "before": {
+          "rss": 200376320,
+          "resident": 200376320,
+          "footprint": 143934304,
+          "read": 2068480,
+          "peak": 200376320
+        },
+        "after": {
+          "rss": 200392704,
+          "resident": 200392704,
+          "footprint": 143950688,
+          "read": 2068480,
+          "peak": 200392704
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "tasks": {
+        "squad": {
+          "before": {
+            "rss": 200392704,
+            "resident": 200392704,
+            "footprint": 143950688,
+            "read": 2068480,
+            "peak": 200392704
+          },
+          "after": {
+            "rss": 204161024,
+            "resident": 204161024,
+            "footprint": 144687968,
+            "read": 2068480,
+            "peak": 204161024
+          },
+          "digest": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616"
+        },
+        "esci": {
+          "before": {
+            "rss": 204161024,
+            "resident": 204161024,
+            "footprint": 144687968,
+            "read": 2068480,
+            "peak": 204161024
+          },
+          "after": {
+            "rss": 204308480,
+            "resident": 204308480,
+            "footprint": 144720736,
+            "read": 2068480,
+            "peak": 204308480
+          },
+          "digest": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45"
+        },
+        "physics": {
+          "before": {
+            "rss": 204308480,
+            "resident": 204308480,
+            "footprint": 144720736,
+            "read": 2068480,
+            "peak": 204308480
+          },
+          "after": {
+            "rss": 204341248,
+            "resident": 204341248,
+            "footprint": 144753504,
+            "read": 2068480,
+            "peak": 204341248
+          },
+          "digest": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf"
+        },
+        "programmers": {
+          "before": {
+            "rss": 204341248,
+            "resident": 204341248,
+            "footprint": 144753504,
+            "read": 2068480,
+            "peak": 204341248
+          },
+          "after": {
+            "rss": 204374016,
+            "resident": 204374016,
+            "footprint": 144786272,
+            "read": 2068480,
+            "peak": 204374016
+          },
+          "digest": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44"
+        }
+      },
+      "idle": [
+        [
+          89.5,
+          90.4,
+          91.5,
+          89.3,
+          90.1
+        ]
+      ]
+    },
+    {
+      "kind": "compact",
+      "base": {
+        "rss": 164102144,
+        "resident": 164134912,
+        "footprint": 119620400,
+        "read": 4096,
+        "peak": 164134912
+      },
+      "first_ns": 113557125,
+      "loaded": {
+        "rss": 178864128,
+        "resident": 178864128,
+        "footprint": 132023136,
+        "read": 4096,
+        "peak": 178864128
+      },
+      "first": {
+        "before": {
+          "rss": 178864128,
+          "resident": 178864128,
+          "footprint": 132023136,
+          "read": 4096,
+          "peak": 178864128
+        },
+        "after": {
+          "rss": 200687616,
+          "resident": 200687616,
+          "footprint": 144245600,
+          "read": 4096,
+          "peak": 200687616
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "repeat": {
+        "before": {
+          "rss": 200687616,
+          "resident": 200687616,
+          "footprint": 144245600,
+          "read": 4096,
+          "peak": 200687616
+        },
+        "after": {
+          "rss": 200704000,
+          "resident": 200704000,
+          "footprint": 144261984,
+          "read": 4096,
+          "peak": 200704000
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "tasks": {
+        "squad": {
+          "before": {
+            "rss": 200704000,
+            "resident": 200704000,
+            "footprint": 144261984,
+            "read": 4096,
+            "peak": 200704000
+          },
+          "after": {
+            "rss": 204505088,
+            "resident": 204505088,
+            "footprint": 145032032,
+            "read": 4096,
+            "peak": 204505088
+          },
+          "digest": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616"
+        },
+        "esci": {
+          "before": {
+            "rss": 204505088,
+            "resident": 204505088,
+            "footprint": 145032032,
+            "read": 4096,
+            "peak": 204505088
+          },
+          "after": {
+            "rss": 204652544,
+            "resident": 204652544,
+            "footprint": 145064800,
+            "read": 4096,
+            "peak": 204652544
+          },
+          "digest": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45"
+        },
+        "physics": {
+          "before": {
+            "rss": 204652544,
+            "resident": 204652544,
+            "footprint": 145064800,
+            "read": 4096,
+            "peak": 204652544
+          },
+          "after": {
+            "rss": 204701696,
+            "resident": 204701696,
+            "footprint": 145113952,
+            "read": 4096,
+            "peak": 204701696
+          },
+          "digest": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf"
+        },
+        "programmers": {
+          "before": {
+            "rss": 204701696,
+            "resident": 204701696,
+            "footprint": 145113952,
+            "read": 4096,
+            "peak": 204701696
+          },
+          "after": {
+            "rss": 204734464,
+            "resident": 204734464,
+            "footprint": 145146720,
+            "read": 4096,
+            "peak": 204734464
+          },
+          "digest": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44"
+        }
+      },
+      "idle": [
+        [
+          88.2,
+          89.3,
+          88.9,
+          88.7,
+          90.4
+        ]
+      ]
+    },
+    {
+      "kind": "v1",
+      "base": {
+        "rss": 163872768,
+        "resident": 163905536,
+        "footprint": 119374616,
+        "read": 0,
+        "peak": 163905536
+      },
+      "first_ns": 15686250,
+      "loaded": {
+        "rss": 211124224,
+        "resident": 211124224,
+        "footprint": 164643656,
+        "read": 0,
+        "peak": 211124224
+      },
+      "first": {
+        "before": {
+          "rss": 211124224,
+          "resident": 211124224,
+          "footprint": 164643656,
+          "read": 0,
+          "peak": 211124224
+        },
+        "after": {
+          "rss": 211386368,
+          "resident": 211386368,
+          "footprint": 164856648,
+          "read": 0,
+          "peak": 211386368
+        },
+        "digest": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359"
+      },
+      "repeat": {
+        "before": {
+          "rss": 211386368,
+          "resident": 211386368,
+          "footprint": 164856648,
+          "read": 0,
+          "peak": 211386368
+        },
+        "after": {
+          "rss": 211402752,
+          "resident": 211402752,
+          "footprint": 164873032,
+          "read": 0,
+          "peak": 211402752
+        },
+        "digest": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359"
+      },
+      "tasks": {
+        "squad": {
+          "before": {
+            "rss": 211402752,
+            "resident": 211402752,
+            "footprint": 164873032,
+            "read": 0,
+            "peak": 211402752
+          },
+          "after": {
+            "rss": 211468288,
+            "resident": 211468288,
+            "footprint": 164922184,
+            "read": 0,
+            "peak": 211468288
+          },
+          "digest": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e"
+        },
+        "esci": {
+          "before": {
+            "rss": 211468288,
+            "resident": 211468288,
+            "footprint": 164922184,
+            "read": 0,
+            "peak": 211468288
+          },
+          "after": {
+            "rss": 211468288,
+            "resident": 211468288,
+            "footprint": 164922184,
+            "read": 0,
+            "peak": 211468288
+          },
+          "digest": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76"
+        },
+        "physics": {
+          "before": {
+            "rss": 211468288,
+            "resident": 211468288,
+            "footprint": 164922184,
+            "read": 0,
+            "peak": 211468288
+          },
+          "after": {
+            "rss": 211468288,
+            "resident": 211468288,
+            "footprint": 164922184,
+            "read": 0,
+            "peak": 211468288
+          },
+          "digest": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46"
+        },
+        "programmers": {
+          "before": {
+            "rss": 211468288,
+            "resident": 211468288,
+            "footprint": 164922184,
+            "read": 0,
+            "peak": 211468288
+          },
+          "after": {
+            "rss": 211468288,
+            "resident": 211468288,
+            "footprint": 164922184,
+            "read": 0,
+            "peak": 211468288
+          },
+          "digest": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+        }
+      },
+      "idle": [
+        [
+          90.8,
+          87.0,
+          87.0,
+          89.8,
+          88.8
+        ]
+      ]
+    },
+    {
+      "kind": "v1",
+      "base": {
+        "rss": 163840000,
+        "resident": 163872768,
+        "footprint": 119358256,
+        "read": 1646592,
+        "peak": 163872768
+      },
+      "first_ns": 15746375,
+      "loaded": {
+        "rss": 211058688,
+        "resident": 211058688,
+        "footprint": 164594528,
+        "read": 1646592,
+        "peak": 211058688
+      },
+      "first": {
+        "before": {
+          "rss": 211058688,
+          "resident": 211058688,
+          "footprint": 164594528,
+          "read": 1646592,
+          "peak": 211058688
+        },
+        "after": {
+          "rss": 211353600,
+          "resident": 211353600,
+          "footprint": 164840288,
+          "read": 1646592,
+          "peak": 211353600
+        },
+        "digest": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359"
+      },
+      "repeat": {
+        "before": {
+          "rss": 211353600,
+          "resident": 211353600,
+          "footprint": 164840288,
+          "read": 1646592,
+          "peak": 211353600
+        },
+        "after": {
+          "rss": 211353600,
+          "resident": 211353600,
+          "footprint": 164840288,
+          "read": 1646592,
+          "peak": 211353600
+        },
+        "digest": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359"
+      },
+      "tasks": {
+        "squad": {
+          "before": {
+            "rss": 211353600,
+            "resident": 211353600,
+            "footprint": 164840288,
+            "read": 1646592,
+            "peak": 211353600
+          },
+          "after": {
+            "rss": 211419136,
+            "resident": 211419136,
+            "footprint": 164889440,
+            "read": 1646592,
+            "peak": 211419136
+          },
+          "digest": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e"
+        },
+        "esci": {
+          "before": {
+            "rss": 211419136,
+            "resident": 211419136,
+            "footprint": 164889440,
+            "read": 1646592,
+            "peak": 211419136
+          },
+          "after": {
+            "rss": 211419136,
+            "resident": 211419136,
+            "footprint": 164889440,
+            "read": 1646592,
+            "peak": 211419136
+          },
+          "digest": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76"
+        },
+        "physics": {
+          "before": {
+            "rss": 211419136,
+            "resident": 211419136,
+            "footprint": 164889440,
+            "read": 1646592,
+            "peak": 211419136
+          },
+          "after": {
+            "rss": 211419136,
+            "resident": 211419136,
+            "footprint": 164889440,
+            "read": 1646592,
+            "peak": 211419136
+          },
+          "digest": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46"
+        },
+        "programmers": {
+          "before": {
+            "rss": 211419136,
+            "resident": 211419136,
+            "footprint": 164889440,
+            "read": 1646592,
+            "peak": 211419136
+          },
+          "after": {
+            "rss": 211419136,
+            "resident": 211419136,
+            "footprint": 164889440,
+            "read": 1646592,
+            "peak": 211419136
+          },
+          "digest": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+        }
+      },
+      "idle": [
+        [
+          88.5,
+          89.5,
+          90.1,
+          88.7,
+          89.9
+        ]
+      ]
+    },
+    {
+      "kind": "compact",
+      "base": {
+        "rss": 163987456,
+        "resident": 164020224,
+        "footprint": 119489304,
+        "read": 0,
+        "peak": 164020224
+      },
+      "first_ns": 112488708,
+      "loaded": {
+        "rss": 178716672,
+        "resident": 178716672,
+        "footprint": 131875680,
+        "read": 0,
+        "peak": 178716672
+      },
+      "first": {
+        "before": {
+          "rss": 178716672,
+          "resident": 178716672,
+          "footprint": 131875680,
+          "read": 0,
+          "peak": 178716672
+        },
+        "after": {
+          "rss": 200572928,
+          "resident": 200572928,
+          "footprint": 144130912,
+          "read": 0,
+          "peak": 200572928
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "repeat": {
+        "before": {
+          "rss": 200572928,
+          "resident": 200572928,
+          "footprint": 144130912,
+          "read": 0,
+          "peak": 200572928
+        },
+        "after": {
+          "rss": 200589312,
+          "resident": 200589312,
+          "footprint": 144147296,
+          "read": 0,
+          "peak": 200589312
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "tasks": {
+        "squad": {
+          "before": {
+            "rss": 200589312,
+            "resident": 200589312,
+            "footprint": 144147296,
+            "read": 0,
+            "peak": 200589312
+          },
+          "after": {
+            "rss": 204357632,
+            "resident": 204357632,
+            "footprint": 144884576,
+            "read": 0,
+            "peak": 204357632
+          },
+          "digest": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616"
+        },
+        "esci": {
+          "before": {
+            "rss": 204357632,
+            "resident": 204357632,
+            "footprint": 144884576,
+            "read": 0,
+            "peak": 204357632
+          },
+          "after": {
+            "rss": 204505088,
+            "resident": 204505088,
+            "footprint": 144917344,
+            "read": 0,
+            "peak": 204505088
+          },
+          "digest": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45"
+        },
+        "physics": {
+          "before": {
+            "rss": 204505088,
+            "resident": 204505088,
+            "footprint": 144917344,
+            "read": 0,
+            "peak": 204505088
+          },
+          "after": {
+            "rss": 204537856,
+            "resident": 204537856,
+            "footprint": 144950112,
+            "read": 0,
+            "peak": 204537856
+          },
+          "digest": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf"
+        },
+        "programmers": {
+          "before": {
+            "rss": 204537856,
+            "resident": 204537856,
+            "footprint": 144950112,
+            "read": 0,
+            "peak": 204537856
+          },
+          "after": {
+            "rss": 204570624,
+            "resident": 204570624,
+            "footprint": 144982880,
+            "read": 0,
+            "peak": 204570624
+          },
+          "digest": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44"
+        }
+      },
+      "idle": [
+        [
+          91.6,
+          90.6,
+          90.5,
+          89.5,
+          88.0
+        ]
+      ]
+    },
+    {
+      "kind": "stress",
+      "base": {
+        "rss": 163577856,
+        "resident": 163610624,
+        "footprint": 119079704,
+        "read": 0,
+        "peak": 163610624
+      },
+      "first_ns": null,
+      "loaded": {
+        "rss": 175898624,
+        "resident": 175898624,
+        "footprint": 130089776,
+        "read": 0,
+        "peak": 177291264
+      },
+      "first": {
+        "before": {
+          "rss": 175898624,
+          "resident": 175898624,
+          "footprint": 130089776,
+          "read": 313462784,
+          "peak": 177291264
+        },
+        "after": {
+          "rss": 200228864,
+          "resident": 200228864,
+          "footprint": 143786848,
+          "read": 455643136,
+          "peak": 200228864
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "repeat": {
+        "before": {
+          "rss": 200228864,
+          "resident": 200228864,
+          "footprint": 143786848,
+          "read": 455643136,
+          "peak": 200228864
+        },
+        "after": {
+          "rss": 200261632,
+          "resident": 200261632,
+          "footprint": 143819616,
+          "read": 458346496,
+          "peak": 200261632
+        },
+        "digest": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745"
+      },
+      "tasks": {
+        "squad": {
+          "before": {
+            "rss": 200261632,
+            "resident": 200261632,
+            "footprint": 143819616,
+            "read": 458346496,
+            "peak": 200261632
+          },
+          "after": {
+            "rss": 204554240,
+            "resident": 204554240,
+            "footprint": 145081184,
+            "read": 1407258624,
+            "peak": 204554240
+          },
+          "digest": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616"
+        },
+        "esci": {
+          "before": {
+            "rss": 204554240,
+            "resident": 204554240,
+            "footprint": 145081184,
+            "read": 1407258624,
+            "peak": 204554240
+          },
+          "after": {
+            "rss": 204701696,
+            "resident": 204701696,
+            "footprint": 145113952,
+            "read": 1537200128,
+            "peak": 204701696
+          },
+          "digest": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45"
+        },
+        "physics": {
+          "before": {
+            "rss": 204701696,
+            "resident": 204701696,
+            "footprint": 145113952,
+            "read": 1537200128,
+            "peak": 204701696
+          },
+          "after": {
+            "rss": 204783616,
+            "resident": 204783616,
+            "footprint": 145195872,
+            "read": 1640779776,
+            "peak": 204783616
+          },
+          "digest": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf"
+        },
+        "programmers": {
+          "before": {
+            "rss": 204783616,
+            "resident": 204783616,
+            "footprint": 145195872,
+            "read": 1640779776,
+            "peak": 204783616
+          },
+          "after": {
+            "rss": 204816384,
+            "resident": 204816384,
+            "footprint": 145228640,
+            "read": 1722994688,
+            "peak": 204816384
+          },
+          "digest": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44"
+        }
+      },
+      "idle": [
+        [
+          88.6,
+          90.2,
+          87.7,
+          88.4,
+          89.0
+        ]
+      ]
+    }
+  ],
+  "files": {},
+  "idle": {},
+  "memory_hash": "12296bcfd30bde103fdf2c94e3c3fbb1e0419c246bddc3081fd80469b51d3fff"
+}

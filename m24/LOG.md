@@ -1073,3 +1073,5 @@ Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions
 [B2](BEIR_RECOVERY.md#full-block-results-and-decision) compared MLX and MPS on the Studio. Strict MLX reduced encoding time by 17% to 19% on two full blocks. Default MLX missed the numerical threshold. Keep all pilot outputs outside B1.
 
 [B3](B3_RESULTS.md) completed the exact local comparison on all 10 available BEIR tasks. All 21 physical corpora passed integrity checks. The independent metric check matched all scores. Retain the five unreachable sole positives in ArguAna as zero. Keep the five unavailable datasets explicit. Do not compute a partial average or use these tasks for selection.
+
+[B4](B4.md#results-on-the-local-m5-pro) repeated the warm deployment comparison three times. Compact G18 saved 7 MB of resident memory but increased first-query time. With four simultaneous long queries, p95 increased in all three runs. Keep the storage stress separate from service timing.
