@@ -1,5 +1,6 @@
 """Fixed C4 engineering diagnostic. Preserve raw strings where an edit cannot round-trip."""
 import random
+import sys
 import time
 import numpy as np
 from learn import edit,TOK,OUT,TASKS,data
@@ -29,10 +30,13 @@ def cases(texts):
 def main():
     start=time.monotonic()
     rng=np.random.default_rng(251212)
-    assert read(OUT/"export.json")["files"]=={f.name:sha(f) for f in (ROOT/"C4").iterdir()}
+    tag=sys.argv[1] if len(sys.argv)>1 else "C4"
+    prefix={"C4":"","K2":"idf_"}[tag]
+    proof=OUT/(prefix+"export.json")
+    assert read(proof)["files"]=={f.name:sha(f) for f in (ROOT/tag).iterdir()}
     assert read("m25/baseline.json")["files"]=={f.name:sha(f) for f in BASE.iterdir()}
-    encoders=[model(),model(ROOT/"C4")]
-    stats=dict(source=sha(__file__),export=sha(OUT/"export.json"),tasks={},macro={},seed=251212,draws=10000)
+    encoders=[model(),model(ROOT/tag)]
+    stats=dict(source=sha(__file__),export=sha(proof),tasks={},macro={},seed=251212,draws=10000)
     points,boots,scores=[],[],{}
     for task in TASKS:
         d,texts,gold,meta=data(task)
@@ -67,11 +71,11 @@ def main():
     for j,k in enumerate(results):
         stats["macro"][k]=estimate(np.mean(points,axis=0)[j],np.mean(boots,axis=0)[:,j])
     print(stats["macro"])
-    f=OUT/"edits.npz"
+    f=OUT/(prefix+"edits.npz")
     with f.open("xb") as h:
         np.savez_compressed(h,**scores)
     stats["paired"]=sha(f)
-    save(OUT/"edits.json",stats)
+    save(OUT/(prefix+"edits.json"),stats)
 
 
 if __name__=="__main__":

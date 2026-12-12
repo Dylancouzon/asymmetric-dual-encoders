@@ -6,9 +6,9 @@ import os
 import sys
 
 
-def dispatch(build,provider,b):
-    path=ROOT/"C4"
-    r=read("m25/export.json")
+def dispatch(build,provider,b,tag):
+    path=ROOT/tag
+    r=read("m25/idf_export.json" if tag=="K2" else "m25/export.json")
     assert {p.name:sha(p) for p in path.iterdir()}==r["files"]
     ref=session(path)
     texts=(["hello world","red bicycle with basket","how does a heat pump work?","A short passage."]*4)[:b]
@@ -28,7 +28,7 @@ def dispatch(build,provider,b):
     try:
         kw=dict(coreml_lengths=[64]) if build=="main" and provider==CORE else {}
         m=TextEmbedding(NAME,specific_model_path=str(path.resolve()),local_files_only=True,
-                        cache_dir=str((ROOT/f"cache-{build}-C4-{provider}").resolve()),providers=[provider],threads=4,**kw)
+                        cache_dir=str((ROOT/f"cache-{build}-{tag}-{provider}").resolve()),providers=[provider],threads=4,**kw)
         x=np.stack(list(m.query_embed(texts,batch_size=b)))
     except Fail as error:
         if provider!=CORE or "CoreML" not in str(error):
@@ -60,5 +60,7 @@ def dispatch(build,provider,b):
 
 if __name__=="__main__":
     build=sys.argv[1]
-    results=[dispatch(build,p,b) for p in (CPU,CORE) for b in ((1,16,9) if p==CPU else (1,16))]
-    save(ROOT/"r2"/f"dispatch-{build}.json",results)
+    tag=sys.argv[2] if len(sys.argv)>2 else "C4"
+    prefix={"C4":"","K2":"idf_"}[tag]
+    results=[dispatch(build,p,b,tag) for p in (CPU,CORE) for b in ((1,16,9) if p==CPU else (1,16))]
+    save(ROOT/"r2"/f"{prefix}dispatch-{build}.json",results)
