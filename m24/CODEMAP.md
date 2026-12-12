@@ -305,3 +305,7 @@ The build needs no prior M24 training run. The evaluator loads earlier controls.
 ## U43
 
 Run quad.py check and prepare after U42 training. Copy quad.py, wide.py, public_words.py, dict_worker.py, quad_inputs.npz and quad_job.json to the isolated teacher environment with the pinned m7src modules. Run quad.py worker there. Return quad_receipt.json and both quad_out arrays to work/m24/quad. Run quad_table.py in the project environment. Use quad_scores.py in the FastEmbed environment after U42 scoring. Verify with verify_changes.py u43. Checkpoint recovery requires the same job and recorded hashes.
+
+## U44
+
+Run synthetic_rules.py check. Run synthetic.py generate with the project Python and synthetic.py probe with the offline Mac teacher environment after U42. Run synthetic_rules.py train locally. Run synthetic_scores.py in the FastEmbed environment and verify_changes.py u44. The fresh dynamic library comes from rules.cpp. Its ABI specifies 1,024 coordinates, four trees per coordinate, and 512 nodes per tree.

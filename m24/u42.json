@@ -1,0 +1,282 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "plain": 0.8356723337714033,
+        "public": 0.8365086306855304
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "plain": 0.7522296727777692,
+        "public": 0.7539128402455244
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "plain": 0.6100324688700478,
+        "public": 0.609206035136274
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "plain": 0.5445899027136349,
+        "public": 0.5457597363838359
+      }
+    }
+  },
+  "script": "3ff7b872a8386092f4843f39189803e5fa3ae303f44fce04899f5219237cde13",
+  "encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+  "model": {
+    "script": "431acac076722ffa2d0270b0255b8267bc3cb031306b15bde2a53ad0ee120990",
+    "input": {
+      "script": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+      "base": "Qdrant/constella-zero",
+      "v1": "d06c1cc2b0cbf77be922459bfffe063873e69a3b",
+      "files": {
+        "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+        "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+      },
+      "dump": "c35cbf711e062693ca31aa3a7802b0dac4a8b68d9865ca78cb069307ae141faf",
+      "url": "https://dumps.wikimedia.org/enwiki/20261201/enwiki-20261201-all-titles-in-ns0.gz",
+      "attribution": "English Wikipedia contributors. Main namespace titles reduced to unigram frequencies.",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "titles": 19399828,
+      "total": 2644027,
+      "added": 262143,
+      "original": 21745,
+      "min_count": 8,
+      "tokens": "62f6d5375391e43c1f034fd53e04584cd5db548e33997aed73cfdb945d91f7a7",
+      "lexicon": "80283154f791fbbeb1bac9053af82b3dbcb158f5449384ce205e32669af7cf26",
+      "numpy": "2.5.2"
+    },
+    "probe": {
+      "job": {
+        "input": "fd0b33cdda5fc2a8ab5cedef42319e15159eb20fde4373bf2d05d965b224045b",
+        "script": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+        "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+        "teacher": {
+          "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+          "encoders": "e3c88e04cbcb62b12d9f0cad735d00b673f23cfa1628752d3804f0d3356be9d3",
+          "_paths": "02907db427add704a3aea996fed6fc42700092329f8d310f3eb56d0f5592abbe"
+        },
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "torch": "2.8.0",
+        "numpy": "2.3.5"
+      },
+      "job_id": "d09b70d3d9e45e0836d2e2f4c43c4907e371d27f8d5901e39f5ccb83c36daad2",
+      "parts": [
+        "edba66c7beb89311fe9a03e60a7badf017b0b6eb3abe2dbecba2a70114f6ead2",
+        "9d5f525e05f718d8abc68404b0dd5885373ed69387197312e73aabf61a28fb73",
+        "af8eb78bdd0a42710834ea7fb72db3c373eccd99ff62e0358c4e3003ead3f73a",
+        "fb88d8ee516a6f957db7920febf44a7fa946e3f18f1dce7e77ee2f715f17cc17",
+        "ff0720cb805dbb17ca18c536b97bd1c0580d1fa6e7a4b828ce103b014174f056",
+        "34464bf6471a38a0aff135e6d65ba383a226a31e5473e311136150adb0dcff5f",
+        "3291f3c2e7e8f99924e697f2c083ffa99270640906c4fcf676c9620ab2e66249",
+        "3bfd72a97537f34fc40eb2742d0c3230b65da36736ee0c4ee171fc7321714089",
+        "c145ae7916f20be566b888b253bb5afe18b303ad0b059bdee63c144791de1d14",
+        "6516ff94a4113ebf7fc7746f6598b53e2d9b75725b8e6895cac97b9fa5aefe14",
+        "007a37742c6d0ab61d65f5dd42b98b28e045883e389e83cfe4d9f9c5851f26ba",
+        "692a7611dc984360420f6b0a54d6b59383972cc78f7d7a690a27246e1df5dd52",
+        "c6b601c2dbef06dc9cae402c71f0e3df1424b66661326c19be87180a5d881ea3",
+        "b4456cfc6492ba349b2d26cab3dd1d249fc10170585b5f435427403637f60930",
+        "77602f4cc513c7741d2235e3e209e17105b331b15ba394cc6a79beaaaf415a5e",
+        "5cebb8fd66df637ca00c1f5a43800c2d899c9bf18fb6f9b949139629764a7ee7",
+        "5b0bfda7b079f4ee2d30088b25d87c2e1ada211cf834fcf470cd7f58c3e12a49",
+        "affe70eee54715827d2bf755b1c5f752390744d7d7c40a1726b05325a387b33d",
+        "96daec82971edb72a949234fc9b464d675e1802d15d7fa30e06b82d3b82b4acf",
+        "884e7c2d13dfc25a386fd0c04065832f007cd725122b8a99b6507f2ed5ddbd96",
+        "939a9f04be34d7c679def6f584faf881a4b398ec0ffa5e3f3a43619a6b09798d",
+        "4e6ed22333bf20ce7ad1e319cee49274697f6725e9427331d6c9be7905a514ef",
+        "5cf9cbfa20239f732124fd39b64a45dfd4fca09f543304c61ce51304148ad433",
+        "0dea767d6b91c1c9c111c4cad6d7b7b7dab4655d03e05faf36ce156f5fe243b9",
+        "fbe903cb4f9b5bcf9619f5793376b35257a46fc275dc4e20a1dbe5a08728e5d9",
+        "a73bd6a9f0720b8f93f08719b34979740a7ab9fc479a1180e26966eb4825b229",
+        "1917bc208baea715fea6aedf0617bf102831de2562675272b3ad668e4a8685c6",
+        "36715e13b591ca1562d3d25a187c16b990540b8c561c65b500d42103465f148f",
+        "b631e921be08ae6b1a7b690257bd83205ef20d6c9ea86e839be81f00761bb0b1",
+        "efbf7ef571302e44978a05a60ab15de08ac66f1db1bf1f35ded3df1621803a95",
+        "30782466edc306e22d9a4f02712eb441691d236ba1eee563b7831ff122d28f32",
+        "841f44cf416ae9628f0d58e4bc45d9a5164ca3298086b9d254a7ef96b992aa17",
+        "4bd34efa88ca74d874e0d96e2a1454b8b2c713d46600f48ca7b0555933cf3386",
+        "adab55850ef11c959fc28e48d54657357a9de81f11e94784e1ac77a8cac4159a",
+        "293fdb09dbf707d3bcbb4a57a34d4a97d67fc6a6502bdd648e7ef68f94b92d2c",
+        "c865c09804537be57d8078f6d2f185bdae46ff12b67955f652cba22807c0fded"
+      ],
+      "agreement": 0.9999998807907104,
+      "aligned": 0.9999993443489075,
+      "out": "e08c8b136eced4dbb944cd5118a61a8e4ed8725c987f209a697b6623fff5ff6e",
+      "seconds": 780.5010576669883
+    },
+    "numpy": "2.5.2",
+    "penalty": 4.0,
+    "support": 30129,
+    "solver": {
+      "steps": [
+        0.33074894547462463,
+        0.06366997212171555,
+        0.040331147611141205,
+        0.033010199666023254,
+        0.023493796586990356,
+        0.01886695809662342,
+        0.014960024505853653,
+        0.01420055516064167,
+        0.015800530090928078,
+        0.0095461281016469,
+        0.006864870898425579,
+        0.005708630196750164,
+        0.004469847772270441,
+        0.0037348060868680477,
+        0.0029327464289963245,
+        0.002762329764664173,
+        0.0029877801425755024,
+        0.001851786277256906,
+        0.0013423843774944544,
+        0.00112077035009861,
+        0.0008317703614011407,
+        0.00066352792782709,
+        0.000549468444660306,
+        0.0005892898770980537,
+        0.0004933077725581825,
+        0.00031695293728262186,
+        0.0002425841666990891,
+        0.00019169729785062373,
+        0.00015416467795148492,
+        0.00012665535905398428,
+        0.00012260294170118868,
+        0.0001268785126740113,
+        8.759830961935222e-05,
+        6.565442163264379e-05,
+        5.012078327126801e-05,
+        3.92001929867547e-05
+      ],
+      "error": 3.926154022337869e-05
+    },
+    "table": "3ee6582d3f09a4dc7c2753f38ab19f40644cd7163507cd8d5173211eb3abdca3",
+    "fallback": "db8eac6d7c4109ac3ec185a9a5b9a6102369c1bbdff2584ce0b8ac0260095ad3",
+    "seconds": 17.205119041987928
+  },
+  "build": "0ecbc53b8d2c1694e4fb1ac41eb1d322d2d244c3b24d97c315cedc9b85fdcbde",
+  "coverage": {
+    "squad": {
+      "added": 2937,
+      "fallback": 1367,
+      "n": 10570,
+      "checked": 96
+    },
+    "esci": {
+      "added": 383,
+      "fallback": 204,
+      "n": 1024,
+      "checked": 93
+    },
+    "physics": {
+      "added": 393,
+      "fallback": 109,
+      "n": 1039,
+      "checked": 94
+    },
+    "programmers": {
+      "added": 210,
+      "fallback": 109,
+      "n": 876,
+      "checked": 93
+    }
+  },
+  "changes": {
+    "plain minus v1": [
+      0.00841278213270226,
+      0.006341310075346884,
+      0.010639281097185344
+    ],
+    "public minus v1": [
+      0.0091284982122796,
+      0.0069176657967604995,
+      0.011491692591697297
+    ],
+    "public minus plain": [
+      0.0007157160795773416,
+      4.06437771050656e-05,
+      0.0014271053095074363
+    ]
+  },
+  "paired": "71ff161a88e190b13b164322d9bd562249c644f446af4ab503df1f17525cbdd0"
+}
