@@ -1,0 +1,42 @@
+{
+  "parameters": 34392832,
+  "conservative": 34540672,
+  "files": {
+    "tokenizer_config.json": "f200fb1884378ce61e48f716aeb66f7cb243a5d6f58927ae45a6e18e2526f817",
+    "special_tokens_map.json": "0c995ed077668e947c7a9eeb9547d422dd1c772fe62423438ad94cba6cb8e13f",
+    "config.json": "98fad585a266cd31954a97923401d745e971044cceb8edafde041057526980a4",
+    "tokenizer.json": "c8e5d69002efaed707fbbc7a56c7e9743e83ff6d04ff55b1c351eb430e3d095a",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "model.onnx": "414e7c2796d14f0f8b3de36309179eec3631d2a51eab7d8c94a016f31b400440"
+  },
+  "size": 138747311,
+  "arm": "C4",
+  "seed": 28,
+  "weights": "954e253ea764edc566816b0f7fbb64d63205647f1a07ad99b8b659e35207a114",
+  "training": {
+    "rows": "99d8d98b20e407a4a4b89dc18a497e2cf5b358b0ed183a1cbee896050073ea74",
+    "augmented": "fb9de4385876b9b323d3bc887fdf0efdb5e05649a720ceb75c911688dfbc6e13",
+    "changed": 3964
+  },
+  "source": "da888fee95aa8255080004a04aea8c977a6013b019a4972aa7157dad73c721c5",
+  "helpers": "a254bc0616b1df5f8867336259398fc14c089f2adb78ba04d57f74f00286ff61",
+  "checkpoint": "32cae3e3dce7a7081b7464b1df16068afe96055770587f66852d3aad3cdb6e94",
+  "exporter": "aa7e9c914c3f30005170f10d85bee9911dcb694d06065acfb856afee2cc9e989",
+  "parity": {
+    "1": {
+      "error": 1.6391277313232422e-07,
+      "cosine": 0.9999999999987056,
+      "norm_error": 0.0
+    },
+    "3": {
+      "error": 1.6391277313232422e-07,
+      "cosine": 0.9999999999987056,
+      "norm_error": 0.0
+    },
+    "11": {
+      "error": 1.6391277313232422e-07,
+      "cosine": 0.9999999999987056,
+      "norm_error": 5.960464477539063e-08
+    }
+  }
+}

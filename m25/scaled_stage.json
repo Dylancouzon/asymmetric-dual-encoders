@@ -1,0 +1,54 @@
+{
+  "input": "10b3e7e9892b0009e126e65557a12c951bee11f5008a965daf096419b839852b",
+  "source": "4cd8b72d39c0a96d287734df9ce1508e3e4221ef3920652e60435eae62918071",
+  "decisions": {
+    "J1": {
+      "refit": false,
+      "advance": false,
+      "seeds": [
+        25
+      ],
+      "first": -8.736302361500123e-05
+    },
+    "J2": {
+      "refit": false,
+      "advance": false,
+      "seeds": [
+        25
+      ],
+      "first": 0.0003267080694960591
+    },
+    "J3": {
+      "refit": false,
+      "advance": false,
+      "seeds": [
+        25
+      ],
+      "first": 0.0003616886698220571
+    },
+    "J4": {
+      "refit": false,
+      "advance": false,
+      "seeds": [
+        25
+      ],
+      "first": 0.0004552622053314579
+    },
+    "J5": {
+      "refit": false,
+      "advance": false,
+      "seeds": [
+        25
+      ],
+      "first": 8.338063847692062e-05
+    },
+    "J6": {
+      "refit": false,
+      "advance": false,
+      "seeds": [
+        25
+      ],
+      "first": -0.0007686679415328277
+    }
+  }
+}

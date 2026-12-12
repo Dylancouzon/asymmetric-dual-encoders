@@ -30,6 +30,7 @@ with confirmation sealed and released Zero v1 retained.
 | M21 | Research-preview polish: cards, one benchmark table, README, plain-English page, Nano float64, FastEmbed PR-readiness | **Closed 2026-09-15**; cards published, `constella-research-preview` branch pushed; `m21/STATUS.md` |
 | M22 | Official Nano release: card revision with M20 tables, verification, storage-retirement request | **Deferred by owner (2026-10-07)**; measurements are complete, object storage blocks storage retirement only. `instructions-m22.md` |
 | M23 | Upstream FastEmbed PRs (padding, dtype, registrations) | **Complete, verified 2026-10-07**: padding fixed upstream; registrations #751 and dtype fix #754 included in FastEmbed 0.9.0 on PyPI. `instructions-m23.md`, `m22/UPSTREAM_FASTEMBED.md` |
+| M25 | Nano V2, same Stella index | [Round two complete](m25/ROUND2_FINDINGS.md). Keep Nano. M6 gained +0.00433 on disjoint development. No external confirmation. [First decision](m25/FINDINGS.md), [instructions](instructions-m25.md), [status](m25/STATUS.md), [log](m25/ROUND2_LOG.md) |
 
 ## Migration map
 

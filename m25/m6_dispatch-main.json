@@ -1,0 +1,210 @@
+[
+  {
+    "version": "0873d9c029ba57d761dd18eaa768d20151a2260e",
+    "provider": "CPUExecutionProvider",
+    "script": "4632a1739b9683b7653c3614e2c0aa7b59302a1c29489c3a10378a5741188edf",
+    "graph": "55984e7d43083883a8681f73a3023e8d22be9b3d616dad4536589c3b617ea399",
+    "batch": 1,
+    "passed": true,
+    "traces": [
+      {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "runs": 1,
+        "ops": {
+          "CPUExecutionProvider/Gather": 44,
+          "CPUExecutionProvider/Shape": 26,
+          "CPUExecutionProvider/Unsqueeze": 30,
+          "CPUExecutionProvider/Slice": 14,
+          "CPUExecutionProvider/Concat": 27,
+          "CPUExecutionProvider/Reshape": 50,
+          "CPUExecutionProvider/Equal": 2,
+          "CPUExecutionProvider/Where": 3,
+          "CPUExecutionProvider/Expand": 2,
+          "CPUExecutionProvider/Add": 99,
+          "CPUExecutionProvider/LayerNormalization": 25,
+          "CPUExecutionProvider/MatMul": 97,
+          "CPUExecutionProvider/Cast": 14,
+          "CPUExecutionProvider/Sqrt": 24,
+          "CPUExecutionProvider/Div": 12,
+          "CPUExecutionProvider/Transpose": 48,
+          "CPUExecutionProvider/Mul": 25,
+          "CPUExecutionProvider/Sub": 1,
+          "CPUExecutionProvider/Softmax": 12,
+          "CPUExecutionProvider/BiasGelu": 12
+        }
+      }
+    ],
+    "max_error": 1.4901161193847656e-08,
+    "min_cos": 0.9999999999999986,
+    "norm_error": 0.0
+  },
+  {
+    "version": "0873d9c029ba57d761dd18eaa768d20151a2260e",
+    "provider": "CPUExecutionProvider",
+    "script": "4632a1739b9683b7653c3614e2c0aa7b59302a1c29489c3a10378a5741188edf",
+    "graph": "55984e7d43083883a8681f73a3023e8d22be9b3d616dad4536589c3b617ea399",
+    "batch": 16,
+    "passed": true,
+    "traces": [
+      {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "runs": 1,
+        "ops": {
+          "CPUExecutionProvider/Gather": 44,
+          "CPUExecutionProvider/Shape": 26,
+          "CPUExecutionProvider/Unsqueeze": 30,
+          "CPUExecutionProvider/Slice": 14,
+          "CPUExecutionProvider/Concat": 27,
+          "CPUExecutionProvider/Reshape": 50,
+          "CPUExecutionProvider/Equal": 2,
+          "CPUExecutionProvider/Where": 3,
+          "CPUExecutionProvider/Expand": 2,
+          "CPUExecutionProvider/Add": 99,
+          "CPUExecutionProvider/LayerNormalization": 25,
+          "CPUExecutionProvider/MatMul": 97,
+          "CPUExecutionProvider/Cast": 14,
+          "CPUExecutionProvider/Sqrt": 24,
+          "CPUExecutionProvider/Div": 12,
+          "CPUExecutionProvider/Transpose": 48,
+          "CPUExecutionProvider/Mul": 25,
+          "CPUExecutionProvider/Sub": 1,
+          "CPUExecutionProvider/Softmax": 12,
+          "CPUExecutionProvider/BiasGelu": 12
+        }
+      }
+    ],
+    "max_error": 1.4901161193847656e-08,
+    "min_cos": 0.9999999999999978,
+    "norm_error": 0.0
+  },
+  {
+    "version": "0873d9c029ba57d761dd18eaa768d20151a2260e",
+    "provider": "CPUExecutionProvider",
+    "script": "4632a1739b9683b7653c3614e2c0aa7b59302a1c29489c3a10378a5741188edf",
+    "graph": "55984e7d43083883a8681f73a3023e8d22be9b3d616dad4536589c3b617ea399",
+    "batch": 9,
+    "passed": true,
+    "traces": [
+      {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "runs": 2,
+        "ops": {
+          "CPUExecutionProvider/Gather": 88,
+          "CPUExecutionProvider/Shape": 52,
+          "CPUExecutionProvider/Unsqueeze": 60,
+          "CPUExecutionProvider/Slice": 28,
+          "CPUExecutionProvider/Concat": 54,
+          "CPUExecutionProvider/Reshape": 100,
+          "CPUExecutionProvider/Equal": 4,
+          "CPUExecutionProvider/Where": 6,
+          "CPUExecutionProvider/Expand": 4,
+          "CPUExecutionProvider/Add": 198,
+          "CPUExecutionProvider/LayerNormalization": 50,
+          "CPUExecutionProvider/MatMul": 194,
+          "CPUExecutionProvider/Cast": 28,
+          "CPUExecutionProvider/Sqrt": 48,
+          "CPUExecutionProvider/Div": 24,
+          "CPUExecutionProvider/Transpose": 96,
+          "CPUExecutionProvider/Mul": 50,
+          "CPUExecutionProvider/Sub": 2,
+          "CPUExecutionProvider/Softmax": 24,
+          "CPUExecutionProvider/BiasGelu": 24
+        }
+      }
+    ],
+    "max_error": 6.705522537231445e-08,
+    "min_cos": 0.9999999999999352,
+    "norm_error": 5.960464477539063e-08
+  },
+  {
+    "version": "0873d9c029ba57d761dd18eaa768d20151a2260e",
+    "provider": "CoreMLExecutionProvider",
+    "script": "4632a1739b9683b7653c3614e2c0aa7b59302a1c29489c3a10378a5741188edf",
+    "graph": "55984e7d43083883a8681f73a3023e8d22be9b3d616dad4536589c3b617ea399",
+    "batch": 1,
+    "passed": true,
+    "traces": [
+      {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "runs": 1,
+        "ops": {
+          "CPUExecutionProvider/Gather": 44,
+          "CPUExecutionProvider/Shape": 26,
+          "CPUExecutionProvider/Unsqueeze": 30,
+          "CPUExecutionProvider/Slice": 14,
+          "CPUExecutionProvider/Concat": 27,
+          "CPUExecutionProvider/Reshape": 50,
+          "CPUExecutionProvider/Equal": 2,
+          "CPUExecutionProvider/Where": 3,
+          "CPUExecutionProvider/Expand": 2,
+          "CPUExecutionProvider/Add": 99,
+          "CPUExecutionProvider/LayerNormalization": 25,
+          "CPUExecutionProvider/MatMul": 97,
+          "CPUExecutionProvider/Cast": 14,
+          "CPUExecutionProvider/Sqrt": 24,
+          "CPUExecutionProvider/Div": 12,
+          "CPUExecutionProvider/Transpose": 48,
+          "CPUExecutionProvider/Mul": 25,
+          "CPUExecutionProvider/Sub": 1,
+          "CPUExecutionProvider/Softmax": 12,
+          "CPUExecutionProvider/BiasGelu": 12
+        }
+      },
+      {
+        "providers": [
+          "CoreMLExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "runs": 1,
+        "ops": {
+          "CoreMLExecutionProvider/6728251249251351014_CoreML_6728251249251351014_0": 1,
+          "CPUExecutionProvider/Expand": 1,
+          "CoreMLExecutionProvider/6728251249251351014_CoreML_6728251249251351014_1": 1
+        }
+      }
+    ],
+    "max_error": 1.4901161193847656e-08,
+    "min_cos": 0.9999999999999986,
+    "norm_error": 0.0
+  },
+  {
+    "version": "0873d9c029ba57d761dd18eaa768d20151a2260e",
+    "provider": "CoreMLExecutionProvider",
+    "script": "4632a1739b9683b7653c3614e2c0aa7b59302a1c29489c3a10378a5741188edf",
+    "graph": "55984e7d43083883a8681f73a3023e8d22be9b3d616dad4536589c3b617ea399",
+    "batch": 16,
+    "passed": true,
+    "traces": [
+      {
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "runs": 0,
+        "ops": {}
+      },
+      {
+        "providers": [
+          "CoreMLExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "runs": 2,
+        "ops": {
+          "CoreMLExecutionProvider/6728251249251351014_CoreML_6728251249251351014_0": 2,
+          "CPUExecutionProvider/Expand": 2,
+          "CoreMLExecutionProvider/6728251249251351014_CoreML_6728251249251351014_1": 2
+        }
+      }
+    ],
+    "max_error": 3.0919909477233887e-07,
+    "min_cos": 0.9999999999962563,
+    "norm_error": 0.0
+  }
+]

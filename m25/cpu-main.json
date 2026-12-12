@@ -1,0 +1,33 @@
+{
+  "build": "12fa81769817ab89d6e17735c07ed7e0590a616c",
+  "source": "cd21960eb2661debd0c3f5f299671902bfced8d419fa5c0f6a56ca1d42ccac53",
+  "loader": "25b3a8461e1f3201a094a8d8b240d8861108bf33fc7cb9b198b53ec2e5cda0a8",
+  "provider": "0365bdf8f5b4d3d5429e9b6632d0588cb9d7757547023d55f530b81c7db9260d",
+  "cohort": "25bfacf6b72a11e7687a72cd76a3010d2bdd1f1ee160b41696e3466b7801dab1",
+  "vectors": {
+    "nano-squad": {
+      "reference": "890df702f628f75a144ee43f2fa7738de51b86b3820a7fb5979fb9435c7921ac",
+      "identical": false,
+      "error": 8.754432201385498e-08,
+      "cosine": 0.9999999999997564
+    },
+    "nano-esci": {
+      "reference": "93cb97e810ac8bbfb864beff5de5723bc6cd78f94d039146412d11a6b3304096",
+      "identical": false,
+      "error": 1.1175870895385742e-07,
+      "cosine": 0.9999999999996096
+    },
+    "M6-squad": {
+      "reference": "1477aee2daaca62a992a0cd01f8e40a10e19bdf1f7b6534cfe314cc779557e6b",
+      "identical": false,
+      "error": 1.0151416063308716e-07,
+      "cosine": 0.9999999999994776
+    },
+    "M6-esci": {
+      "reference": "cebf44076a6358cf955021d6634e89aa698ea5d17091cf0b1a82a7ab3dc024ee",
+      "identical": false,
+      "error": 1.2153759598731995e-07,
+      "cosine": 0.9999999999997213
+    }
+  }
+}

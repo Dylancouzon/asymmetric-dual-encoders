@@ -1,0 +1,21 @@
+{
+  "build": "0.9.1",
+  "source": "cd21960eb2661debd0c3f5f299671902bfced8d419fa5c0f6a56ca1d42ccac53",
+  "loader": "25b3a8461e1f3201a094a8d8b240d8861108bf33fc7cb9b198b53ec2e5cda0a8",
+  "provider": "0365bdf8f5b4d3d5429e9b6632d0588cb9d7757547023d55f530b81c7db9260d",
+  "cohort": "25bfacf6b72a11e7687a72cd76a3010d2bdd1f1ee160b41696e3466b7801dab1",
+  "vectors": {
+    "nano-squad": {
+      "reference": "890df702f628f75a144ee43f2fa7738de51b86b3820a7fb5979fb9435c7921ac"
+    },
+    "nano-esci": {
+      "reference": "93cb97e810ac8bbfb864beff5de5723bc6cd78f94d039146412d11a6b3304096"
+    },
+    "M6-squad": {
+      "reference": "1477aee2daaca62a992a0cd01f8e40a10e19bdf1f7b6534cfe314cc779557e6b"
+    },
+    "M6-esci": {
+      "reference": "cebf44076a6358cf955021d6634e89aa698ea5d17091cf0b1a82a7ab3dc024ee"
+    }
+  }
+}

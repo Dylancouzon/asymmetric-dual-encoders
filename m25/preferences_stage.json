@@ -1,0 +1,87 @@
+{
+  "input": "3c6af497c564b99e3dbb04dba9135d3f7d72ddfc00ace16ebc2e6e1bbc5084f9",
+  "source": "0c12953031f2ca896faf1113793921ade1097934d149321f00950688df6578d5",
+  "arms": {
+    "D1": {
+      "first": "45863fda7961a101e689a47a0608cd03446b602ae8a940b33d342afdea381dbc",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "D2": {
+      "first": "16dd41e26db8ada62e1f368c88b6a796978e76150bb000b45313941201e852b7",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "D3": {
+      "first": "9150f4dd13bc243ecec0998f43d7057b5c37ad1a2d08e3fa98ceccba312e0d70",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "D4": {
+      "first": "1dcfda898dc75ef837501c44cb10192df5ba10fdf8fecb99388b8428e22f4e76",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "D5": {
+      "first": "71de7871c823a3bfb4b7f956df82ef455c6a1b5a93ec3df3f1990f8752607c9c",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "D6": {
+      "first": "9cbbf7146ed69a73ef75561a6d0a0d1987aa60ca83997ec1a35acdd4465710d5",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "D7": {
+      "first": "05120fd548d1fe7e74ed6e8bbb52c0b32afddb0867332718df7b9b1038b7810e",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "D8": {
+      "first": "3fe44b42f592b383f504605dcca3d6fd527ef221b4da24ba614ea97d916fbc14",
+      "seeds": [
+        25
+      ],
+      "spelling": null,
+      "refit": false,
+      "conservative_parameters": 34540672,
+      "advance": false
+    }
+  },
+  "prior": null
+}

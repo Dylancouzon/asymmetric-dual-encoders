@@ -1,0 +1,77 @@
+{
+  "source": "9f65767f79d39447a103b2760c072252e26206249d9edce655ae237c62507965",
+  "scorer": "f1b29b28979bddc58a011ee9088534a67f362a740953241f6342e5f4900e21e1",
+  "sampler": "364fc01614529113dd37a6ffe6c7818af08a3fc13a5577ccdc769f137667aafd",
+  "docs": "d01eda7f2b30ba966db21f460f906ff30b0277b3d1c7d5f5332bfcc6a659741a",
+  "cohort": "25bfacf6b72a11e7687a72cd76a3010d2bdd1f1ee160b41696e3466b7801dab1",
+  "baseline": "aa3d4e803d8034afa9da9cd2315b99ddc41ad6db437e6e811b4a12d0974c39ef",
+  "candidate": "fcb32a1f006c0369ac79b9291920ce716cc4ff52b3c0106155e472fe0d0210d9",
+  "seed": 251212,
+  "draws": 10000,
+  "tasks": {
+    "squad": {
+      "base": {
+        "ndcg": 0.8594775038670789,
+        "tied_queries": 0,
+        "ranking": "e76e19b27543044d82eb7076408dbe033fe1b2cd89f4dfc93dd51f07a11f7f64"
+      },
+      "control": {
+        "ndcg": 0.8594775038670789,
+        "tied_queries": 0,
+        "ranking": "8294488ad9936bc48d82a5c6eb4b8b0851a12f6a4683f75a4e64f0261221459f"
+      },
+      "candidate": {
+        "ndcg": 0.8665742137834911,
+        "tied_queries": 0,
+        "ranking": "ee6cfad9b9d44729f9deccf2134d40fd5e6f999c2cf4f0cd58b211ff2e1129b8"
+      },
+      "groups": 714,
+      "delta": [
+        0.007096709916412121,
+        0.0028954108467559784,
+        0.011519567386420895
+      ],
+      "better": 65,
+      "worse": 29,
+      "equal": 930
+    },
+    "esci": {
+      "base": {
+        "ndcg": 0.7639415240888807,
+        "tied_queries": 51,
+        "ranking": "1b3b80a90e63c8c9e33f6b52f6e51fd1f1a0ac29cb645d101ccbea361fd7e3f3"
+      },
+      "control": {
+        "ndcg": 0.7639415240888807,
+        "tied_queries": 51,
+        "ranking": "1b3b80a90e63c8c9e33f6b52f6e51fd1f1a0ac29cb645d101ccbea361fd7e3f3"
+      },
+      "candidate": {
+        "ndcg": 0.7655062422330028,
+        "tied_queries": 53,
+        "ranking": "1a3a4de16ef84bf045ada6eb8067e20ea7cf1e1b372e8fd8415eb7c4f0bb5cca"
+      },
+      "groups": 1024,
+      "delta": [
+        0.0015647181441220438,
+        -0.00047003179734364227,
+        0.0036635895321862635
+      ],
+      "better": 167,
+      "worse": 131,
+      "equal": 726,
+      "punctuation_or_digits": {
+        "n": 187,
+        "delta": 0.0016434375261579748
+      }
+    }
+  },
+  "macro": [
+    0.0043307140302670825,
+    0.001930825226301943,
+    0.006760787989700782
+  ],
+  "repeat": true,
+  "target": false,
+  "paired": "5970c60142d23e1d8467085decb661a599852943b9fcabf068318c640a121440"
+}
