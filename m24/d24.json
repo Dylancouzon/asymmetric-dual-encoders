@@ -1,0 +1,191 @@
+{
+  "label": "D24 deployment fidelity only",
+  "spec": {
+    "script": "2bdfed5a8f69f890b7b8ebc94c0619157836e8415eeb739de7341cbafa2e577c",
+    "launcher": "2b1aa6163f5c997ec879481143a00764ada7bdde9b0097bcd4fd9a37772576f4",
+    "driver": "f5643590354c683cb70d265e624259eb781f439a81db808e6cfc74bd8e5f30b1",
+    "timing": "da0beaf80de03c48ad192022d5c191da383742b9eb6a87187130d9ecde590a98",
+    "prior": "d50f2ab34ff1716a6e26e8d02d3fc0fa2e9594b453f3a5754a6428f0dd1364d6",
+    "seed": 20261211,
+    "encoders": [
+      "v1",
+      "adapter"
+    ],
+    "cells": [
+      [
+        "exact",
+        101
+      ],
+      [
+        "binary2",
+        10
+      ],
+      [
+        "binary2",
+        100
+      ],
+      [
+        "binary4",
+        10
+      ],
+      [
+        "binary4",
+        100
+      ],
+      [
+        "original",
+        10
+      ],
+      [
+        "original",
+        100
+      ]
+    ],
+    "params": {
+      "exact": {
+        "hnsw_ef": null,
+        "exact": true,
+        "quantization": {
+          "ignore": true,
+          "rescore": null,
+          "oversampling": null
+        },
+        "indexed_only": false,
+        "acorn": null,
+        "idf": null
+      },
+      "binary2": {
+        "hnsw_ef": 64,
+        "exact": false,
+        "quantization": {
+          "ignore": false,
+          "rescore": true,
+          "oversampling": 2.0
+        },
+        "indexed_only": false,
+        "acorn": null,
+        "idf": null
+      },
+      "binary4": {
+        "hnsw_ef": 256,
+        "exact": false,
+        "quantization": {
+          "ignore": false,
+          "rescore": true,
+          "oversampling": 4.0
+        },
+        "indexed_only": false,
+        "acorn": null,
+        "idf": null
+      },
+      "original": {
+        "hnsw_ef": 256,
+        "exact": false,
+        "quantization": {
+          "ignore": true,
+          "rescore": null,
+          "oversampling": null
+        },
+        "indexed_only": false,
+        "acorn": null,
+        "idf": null
+      }
+    }
+  },
+  "raw": "0b37dd0ac767f5bcbd2e21b918879a7fe344a24e175c37b7df5e9091a4acc126",
+  "result": {
+    "exact_ties": {
+      "10": [
+        0,
+        0
+      ],
+      "100": [
+        0,
+        0
+      ]
+    },
+    "metrics": {
+      "binary210_of_10": {
+        "fraction": [
+          0.7830078125,
+          0.8150390625
+        ],
+        "delta": 0.03203125,
+        "more": 184,
+        "fewer": 134
+      },
+      "binary2100_of_10": {
+        "fraction": [
+          0.904296875,
+          0.9271484375
+        ],
+        "delta": 0.0228515625,
+        "more": 148,
+        "fewer": 88
+      },
+      "binary2100_of_100": {
+        "fraction": [
+          0.79541015625,
+          0.83078125
+        ],
+        "delta": 0.03537109375,
+        "more": 321,
+        "fewer": 147
+      },
+      "binary410_of_10": {
+        "fraction": [
+          0.9076171875,
+          0.9361328125
+        ],
+        "delta": 0.028515625,
+        "more": 137,
+        "fewer": 74
+      },
+      "binary4100_of_10": {
+        "fraction": [
+          0.976953125,
+          0.9853515625
+        ],
+        "delta": 0.0083984375,
+        "more": 63,
+        "fewer": 29
+      },
+      "binary4100_of_100": {
+        "fraction": [
+          0.933984375,
+          0.94927734375
+        ],
+        "delta": 0.01529296875,
+        "more": 254,
+        "fewer": 128
+      },
+      "original10_of_10": {
+        "fraction": [
+          0.978515625,
+          0.98046875
+        ],
+        "delta": 0.001953125,
+        "more": 41,
+        "fewer": 33
+      },
+      "original100_of_10": {
+        "fraction": [
+          0.978515625,
+          0.98046875
+        ],
+        "delta": 0.001953125,
+        "more": 41,
+        "fewer": 33
+      },
+      "original100_of_100": {
+        "fraction": [
+          0.96173828125,
+          0.9678125
+        ],
+        "delta": 0.00607421875,
+        "more": 205,
+        "fewer": 120
+      }
+    }
+  }
+}

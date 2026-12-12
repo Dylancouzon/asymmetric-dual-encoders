@@ -446,3 +446,7 @@ Use `deployment_limits.py verify` in the FastEmbed environment. Regeneration in 
 ### D23
 
 Use `tiled.py verify` to replay the separate scratch implementation timing. To reproduce on Apple Silicon, use a separate checkout with D22 receipts. Run `tiled.py` in the same FastEmbed environment. It inserts tiled_dots.h into a temporary translation unit. The scratch binary is discarded after parity and deployment checks. D23 does not modify the pinned U57 files or release loader.
+
+### D24
+
+Run `m24/fidelity.py verify` in the same FastEmbed environment as D19. To reproduce on a separate checkout, use D19's prerequisites and run without arguments. Each key in the paired arrays concatenates the setting and request limit. Arrays contain v1 then U57. Exact search requests 101 IDs to detect ties at ranks ten and 100. Keep neighbor overlap separate from label-based exact nDCG.
