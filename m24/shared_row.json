@@ -1,0 +1,83 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "full": 0.8445501430261532,
+        "sign": 0.8446943631164598,
+        "single": 0.8446591562419103
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "full": 0.7602599382429769,
+        "sign": 0.7600618144604163,
+        "single": 0.7588277796193541
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "full": 0.6268929918289577,
+        "sign": 0.6268555458918904,
+        "single": 0.6264638857983444
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "full": 0.5603462434592635,
+        "sign": 0.5600822814361761,
+        "single": 0.5589791864292987
+      }
+    }
+  },
+  "source": "85d05c5dd049e6c6d9ce0637b044f3019355dbc87acfe684a685aaac4afec6de",
+  "g16": "c22eb1c11b51dacd62f4a7a0c92480a508cdc519364461fdefd83733b1d9ca6b",
+  "changes": {
+    "single minus full": [
+      -0.0007798271171109701,
+      -0.0013337296760998199,
+      -0.00029016555229731107
+    ],
+    "single minus sign": [
+      -0.000690999204008759,
+      -0.001212757941617717,
+      -0.00023218632874801227
+    ],
+    "single minus v1": [
+      0.020014189621715348,
+      0.016499919477071783,
+      0.02350192979266204
+    ]
+  },
+  "paired": "417c05764668d7c51a02ad5c8d6a6cc5ee3f36c40b47c0d9e9b274f2307e89ac"
+}

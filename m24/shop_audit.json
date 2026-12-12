@@ -1,0 +1,21 @@
+{
+  "source": "743db1b8c796d478b9c14d2a247c5c25c619db42deb39797fc1cc65cbcac4c50",
+  "parent": "630e86ad9ec5da529c0cdc5968d79b88cef73a7db0b589c6b0986ddba0a25b95",
+  "groups": {
+    "split": {
+      "n": 488,
+      "wins": 119,
+      "losses": 116
+    },
+    "uppercase": {
+      "n": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "original_in_exact": {
+      "n": 335,
+      "wins": 79,
+      "losses": 68
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "script": "b5f5047a30f7c8972ed1cd1e634f2c9962a3729fb86471fbc5aad5084c1c4b31",
+  "distance": {
+    "v1": 0.0,
+    "mean": 0.0,
+    "bag": 0.0,
+    "ordered": 0.06432155519723892
+  },
+  "sets": {
+    "squad": {
+      "zero_optimum": 0,
+      "checked": 32,
+      "max_abs": 1.0959115559483479e-15
+    },
+    "esci": {
+      "zero_optimum": 0,
+      "checked": 32,
+      "max_abs": 6.453171330633722e-16
+    },
+    "physics": {
+      "zero_optimum": 0,
+      "checked": 32,
+      "max_abs": 2.858824288409778e-15
+    },
+    "programmers": {
+      "zero_optimum": 0,
+      "checked": 32,
+      "max_abs": 1.0200174038743626e-15
+    }
+  }
+}

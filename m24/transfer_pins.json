@@ -1,0 +1,19 @@
+{
+  "encoder": {
+    "model.safetensors": "17e549d16172a548a3115739b55575968eb6523653daad76c46b0758e9425032",
+    "config.json": "6ef7d87b6f011a3a2ae4612fca7767a0cab58c754648931acb8f61c4f52f24ae",
+    "configuration.py": "3411088045ffb8a9a0aa9936eae275896b39983a2ee5b08f091b44e6289e4fe4",
+    "modeling.py": "41ce2703d91c4bf5ba18bf6616d40f26ef350fa793d81b27a457f3526f01ef42",
+    "tokenizer.json": "cb374d6bc042c22455946f4e09a89d29882a199fdaf8fb25be00dc8b8857a448",
+    "tokenizer_config.json": "9f0bb2a01bb9555bee3a8e3711cfa85bd34370d00a7c67e9745cebc7901e1085",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "2_Dense_1024/model.safetensors": "caed226f6fc2317d1dde81540cbc2cc40055ab27dbf8e4377facfb281ac16fdd",
+    "2_Dense_1024/config.json": "cc74bf19ea6e14816f175a114d3101b9ec236b831ad8706c0f89c5b0517e33a0"
+  },
+  "code": {
+    "teacher.py": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "encoders.py": "e3c88e04cbcb62b12d9f0cad735d00b673f23cfa1628752d3804f0d3356be9d3",
+    "_paths.py": "02907db427add704a3aea996fed6fc42700092329f8d310f3eb56d0f5592abbe"
+  }
+}

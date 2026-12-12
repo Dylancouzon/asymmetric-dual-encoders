@@ -1,0 +1,231 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "ends": 0.8405957682892359,
+        "diagonal": 0.8434743739965211,
+        "early": 0.8432284721880025,
+        "late": 0.8432237100541046,
+        "natural": 0.8433753105827841
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "ends": 0.7559402806634308,
+        "diagonal": 0.7581562445703734,
+        "early": 0.7572517672395516,
+        "late": 0.7573855220447427,
+        "natural": 0.7577126906197291
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "ends": 0.6096207173333158,
+        "diagonal": 0.6117913701337354,
+        "early": 0.6119284343768414,
+        "late": 0.6123577206419589,
+        "natural": 0.6119569072220264
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "ends": 0.5474459895153118,
+        "diagonal": 0.5514714191940506,
+        "early": 0.5503757130704885,
+        "late": 0.5503063346323056,
+        "natural": 0.54980983828049
+      }
+    }
+  },
+  "script": "7cf448aed435601c96cb3b8870b79b3325c046848d934f329ca4f88ee0e60257",
+  "u33": "665472225ed7433f0acda47a953f1dfca4678ab902017f5b9aa5153f9d01e8e6",
+  "scale": 0.4188092350959778,
+  "job": {
+    "script": "37b5868750caf9da8b83bd4d9fe865fffe698717decac7ad5f7887f43f53f2df",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+    "source": "665472225ed7433f0acda47a953f1dfca4678ab902017f5b9aa5153f9d01e8e6",
+    "training": "5cb0626855612116398d9137032d24e731e787d74209dfb70273bfffa0824bbf",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "data": "d56f83032f2d14ae527d27cbd6ecf2b36af390bcace0ac8dad6bc4269ab3cc15",
+    "raw": "8d9e397d96d2dc63921da2b1f1b179e70fb6c3001fadd2009b534670e242c37c",
+    "owners": "daea620c57a1c57fba166d3c9d9aacf3751d32a34ab18ebf09a0fa34c9cc901e",
+    "seed": 20261217,
+    "n": 190116,
+    "m": 156389,
+    "collisions": 94,
+    "passes": 16,
+    "size": 12
+  },
+  "worker": {
+    "job": "cadaec2330fba8b86f59384b9c0785088ef2452851a3e963a4021ff0460169d4",
+    "torch": "2.8.0",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "shards": [
+      "79c045133ac07680b0f7f4439829a5f61b62c8e45786a6269daf3fac94e005e7",
+      "8b778bae7705e71d02f882e0da8ec6995830586bab518a42c9dcff375e054e88",
+      "bc9dc8f4dcd6dbc8285f12cdcdfd877395d541fb234e398ab68274a4db35b081",
+      "bb05cba4275791475203578a3947fedd60b087b3ab5441972715516cd264d49f",
+      "af8ba39db9deb9b5507fde9f70a50d90ed99418def3e18a7c5243d9cbca25988",
+      "d2afae7989096d413e78dc1b26d98dc6bca3b322603fabb33235581bc86734fc",
+      "fad8628ab92f29ffc8d49f14d05e5eb1088a82747decd61ff8190eb6aa767fac",
+      "5717dc201b5c7d8a7bc292ccac117db3053cf7a047b0d6270dbbbe53e7be1850",
+      "04ba9e5b8aa127e8622acf5b505fc073831b9ca3cf7fe711d642fa0f8dc09fd6",
+      "5345ed03cc04fde456205c0e6db21543dbb815a91bcec9b54a36b9fb7f0acd45",
+      "46ed872cbd9dfd32edd7c452af65b5a85026f9afe98080368d835c9ad9dded94",
+      "441592a0497a113a47613a7fc57686bb5d98c90ff4626e0677883e4f6478d491",
+      "f764492fa6aa751e986042a65fce147ce5e16358bff1a1561fb4b264ac735a29",
+      "1f39a250e65556eca828a0f92cc2a714dc5af30a5247347e6754481a37e7c640",
+      "6611dcef9dd44d821599fa446767ca20a57aed80d90169268c805965360a38ca",
+      "1b2fc5d94f3f58a260a36d78be27b8cc1c225aa19fcd322369f15d2cad3317ec"
+    ],
+    "agreement": 0.9999998807907104,
+    "out": "6b9ded3a4363fd9480b7afe5b87de1dc8383fbe5fa67a10e8fe75157b851bd94",
+    "seconds": 1815.4148242499796
+  },
+  "agreement": 0.9478552341461182,
+  "artifacts": {
+    "early": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "999c1446ad4f6baae70ecc3f4f604a426b56399a836edd6a5f3a40e1a41f69d6"
+    },
+    "late": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "3c9629e846f2804212700b9d6c7371bdeb1a1df6643d6eaa701b7415079a568e"
+    },
+    "natural": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "4ab8f5142d59408f9086744c744433a04deb0a8251a2d678a0ed42fc588db4a4"
+    }
+  },
+  "movement": {
+    "early": 0.21482892334461212,
+    "late": 0.2148219645023346,
+    "natural": 0.21216274797916412
+  },
+  "changes": {
+    "early minus v1": [
+      0.013477784318209469,
+      0.010441047889101827,
+      0.016586777825721894
+    ],
+    "early minus ends": [
+      0.0022954077683974604,
+      0.0011747707609824818,
+      0.0034538719681790854
+    ],
+    "early minus diagonal": [
+      -0.0005272552549490787,
+      -0.001691376518837826,
+      0.0006591323461018918
+    ],
+    "late minus v1": [
+      0.013600009442766355,
+      0.010576927420038688,
+      0.01672919345480008
+    ],
+    "late minus ends": [
+      0.0024176328929543436,
+      0.0012199106081848834,
+      0.0036686518171490314
+    ],
+    "late minus diagonal": [
+      -0.0004050301303921953,
+      -0.001524976371707054,
+      0.0007186899791239182
+    ],
+    "natural minus v1": [
+      0.013495374275745913,
+      0.010481368394894271,
+      0.016566606558499675
+    ],
+    "natural minus ends": [
+      0.002312997725933904,
+      0.0011654960606372947,
+      0.0034694748100281506
+    ],
+    "natural minus diagonal": [
+      -0.0005096652974126347,
+      -0.0016293895147919768,
+      0.0006131290916675642
+    ]
+  },
+  "paired": "7a11896f9d55c87b1ba328310e7e1ca16d1d5bb88850fcbb797481b7083ef404"
+}

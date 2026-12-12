@@ -1,8 +1,7 @@
 # Project roadmap
 
 Reset 2026-09-10 on Dylan's request and extended by later owner-directed work. This changes scope
-and navigation, not results, registered constants or access rules. **M20 is the active execution
-milestone** (opened 2026-09-16 under R22, evaluation-only), but its measurement work is finished:
+and navigation, not results, registered constants or access rules. **M24 and [M27](m27/STATUS.md) closed with Zero V1 retained.** **M20 is the archive milestone** (opened 2026-09-16 under R22, evaluation-only), but its measurement work is finished:
 stages A, B and C are complete and only the archive (stage D) remains, blocked on object storage.
 **M22 (official release) is ready but deferred by Dylan (2026-10-07).** Object storage blocks M22's
 storage-retirement recommendation, not card preparation, staging, verification or release
@@ -30,7 +29,10 @@ with confirmation sealed and released Zero v1 retained.
 | M21 | Research-preview polish: cards, one benchmark table, README, plain-English page, Nano float64, FastEmbed PR-readiness | **Closed 2026-09-15**; cards published, `constella-research-preview` branch pushed; `m21/STATUS.md` |
 | M22 | Official Nano release: card revision with M20 tables, verification, storage-retirement request | **Deferred by owner (2026-10-07)**; measurements are complete, object storage blocks storage retirement only. `instructions-m22.md` |
 | M23 | Upstream FastEmbed PRs (padding, dtype, registrations) | **Complete, verified 2026-10-07**: padding fixed upstream; registrations #751 and dtype fix #754 included in FastEmbed 0.9.0 on PyPI. `instructions-m23.md`, `m22/UPSTREAM_FASTEMBED.md` |
+| M24 | Constella Zero V2 on the frozen Stella index | **Closed 2026-12-12. Keep V1.** [Handoff](m24/HANDOFF.md), [status](m24/STATUS.md), [log](m24/LOG.md) |
 | M25 | Nano V2, same Stella index | [Round two complete](m25/ROUND2_FINDINGS.md). Keep Nano. M6 gained +0.00433 on disjoint development. No external confirmation. [First decision](m25/FINDINGS.md), [instructions](instructions-m25.md), [status](m25/STATUS.md), [log](m25/ROUND2_LOG.md) |
+| M26 | Standalone Nano and compatible document updates | Separate worktree on `m26-constella`. See m26/STATUS.md there. |
+| M27 | New general-purpose Zero query architectures | **Closed 2026-12-12. Keep V1.** [Status](m27/STATUS.md), [findings](m27/FINDINGS.md), [log](m27/LOG.md), [original mandate](instructions-m27.md) |
 
 ## Migration map
 

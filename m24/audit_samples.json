@@ -1,0 +1,37 @@
+{
+  "script": "821616aaf382988f60b84e75a4eb5274bad4bd228d04b30de01198887a3e689c",
+  "samples": {
+    "u5": {
+      "articles": 426,
+      "paragraphs": 2048,
+      "bags": 8192
+    },
+    "u5b": {
+      "articles": 221,
+      "paragraphs": 2048,
+      "bags": 8192
+    },
+    "u5c": {
+      "articles": 220,
+      "paragraphs": 2048,
+      "bags": 8192
+    }
+  },
+  "overlap": {
+    "u5_u5b": {
+      "articles": 213,
+      "paragraphs": 0,
+      "bags": 0
+    },
+    "u5_u5c": {
+      "articles": 212,
+      "paragraphs": 0,
+      "bags": 0
+    },
+    "u5b_u5c": {
+      "articles": 0,
+      "paragraphs": 0,
+      "bags": 0
+    }
+  }
+}

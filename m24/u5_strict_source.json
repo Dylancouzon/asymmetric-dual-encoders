@@ -1,0 +1,163 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "data": {
+        "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+        "source": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+        "n_docs": 2048,
+        "n_queries": 8192,
+        "ids": "101ab04975072c92a290a9b193afba5dd769d00e5c410d31d3c7389524471efe",
+        "script": "4d36456ac62934ce6d321684587425c35b16fdb54d6c94718fd1b5dcb41508a0",
+        "filters": "6252185607d4d02d6769f8f5cd12530c8646f6ac5135fc143174c77a126b20cb",
+        "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+        "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "teacher_code": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0",
+        "precision": "MPS fp16, float32 output",
+        "queries": {
+          "sha": "16ff9475b8e7004b367ea2357545203212d0f9edf2f014138ef04868383f6710",
+          "order": "842c91c0d6f0878627aa5f1256cb89b0952a8aeb22916980e1c74ff40bc4e53a"
+        },
+        "docs": {
+          "sha": "b4cefa3dce9019bb6f512b3af3800dba65c9e7bad08829884bab314d01206879",
+          "order": "e050740dcd41695a226e0f0efa4f876f68c6c0e530b77ef988069e7403694710"
+        },
+        "pairs": "d35513355db7353e33f00e9cef51b9af3625c4fc9d2f6ef593df94a2711f86f8",
+        "kept_queries": 6401,
+        "overlap": "2471694068d0386e12275187515f1208e15cf00c8f23382d691d725924e1f3cd",
+        "strict": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b"
+      },
+      "training": "b6626e26989fd1b0698397da47cd87b74d74aefc88da99b87d3dedfdad882d70",
+      "shared": "7ec1a6fd2dbfe8faac7dbbf00966935d59c38c86d135d136c9b77e253743e7d9",
+      "diagnostic": {
+        "v1_wrong": 655,
+        "teacher_wrong": 766,
+        "teacher_fixes": 189,
+        "teacher_breaks": 300
+      },
+      "lr": 2253.889404296875,
+      "steps": 4,
+      "seed": 20261211,
+      "temperature": 0.05,
+      "active_rows": 9516,
+      "runs": {
+        "labels": {
+          "teacher_queries": 0,
+          "hard_weight_sum": 6401,
+          "drift": 0.042690474539995193,
+          "train_wrong_before_export": 277
+        },
+        "every": {
+          "teacher_queries": 6401,
+          "hard_weight_sum": 6401,
+          "drift": 0.04758835211396217,
+          "train_wrong_before_export": 280
+        }
+      }
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "labels": "8946a32196cac3a758dfeed8037d17ceb5a7e77524f1817bd6b79814a4e38f36",
+      "every": "2e7571fb9652fa29225599fc632f713298ac956e6ba968ceac9bed622350f001"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "squad": {
+      "inputs": {
+        "sources": {
+          "datasets--rajpurkar--squad/snapshots/7b6d24c440a36b6815f21b70d25016731768db1f/plain_text/validation-00000-of-00001.parquet": "8c6646d36bd5a95061e076788cf3161d11f6f3e7d625dac7a83bbed0a49f69f7"
+        },
+        "n_docs": 2067,
+        "n_queries": 10570,
+        "missing_title_rows": 0,
+        "no_positive": 0,
+        "doc_order": "8008161d699aaab687b54ada78ed82ce93526a4e9426ccc2a49cab94935aa75d",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "d9f9954968fd7feaac6e7dcfca9844bbc7665141dedfa5ebd56f81a6d94b9535",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "08819de1c1b4e9786e3ff377f084438bbc89c9fd8dfe644c88a02ecd5805e332",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.8293651630468214,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.8319320598914263,
+          "delta": 0.0025668968446049462,
+          "wins": 489,
+          "losses": 333
+        },
+        "every": {
+          "ndcg10": 0.8325409850074216,
+          "delta": 0.0031758219606002423,
+          "wins": 528,
+          "losses": 357
+        }
+      }
+    },
+    "esci": {
+      "inputs": {
+        "sources": {
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00000-of-00004-d48474212b95f33b.parquet": "01b0da5ffc4d8e414ae1d04e98c89bd06ebb35196796de1fd99032a775b04a8e",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00001-of-00004-b7602f1b5c136953.parquet": "05464fbc5b8f52cd3ffdf25ef44934b4f1be3ffd7f9776812641946d6db7dab6",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00002-of-00004-a81cff173329b486.parquet": "ccdf71514d154d66e1bd6cae9c9260748e738976858a0d604dbdacaf5ca058c4",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00003-of-00004-22af4ca7fa1313b2.parquet": "0327278114a59c6c7815b30477412d44ac36186b426634a4a8828b8cf34d451f"
+        },
+        "n_docs": 19166,
+        "n_queries": 1024,
+        "missing_title_rows": 0,
+        "no_positive": 0,
+        "doc_order": "23f75d0cec3289910f2be9c9b5a662a3d3ea3f1a7398ba11ed4181d4021781c2",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "e9f770b0618290822eb29c5d3b52e3a5c0068e201881e5784785f5e3ef5f0404",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.7471113753476457,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.747079199617947,
+          "delta": -3.217572969874848e-05,
+          "wins": 56,
+          "losses": 84
+        },
+        "every": {
+          "ndcg10": 0.7475341599642926,
+          "delta": 0.0004227846166469603,
+          "wins": 70,
+          "losses": 91
+        }
+      }
+    }
+  },
+  "paired_sha256": "b079fcf338931a605d07786c88b0884c33ebc675b7188c5936f188ad753bbc6c"
+}

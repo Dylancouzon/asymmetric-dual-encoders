@@ -1,0 +1,62 @@
+{
+  "code": "523b86d6532c02ef60631d4936533ba02c455d6f",
+  "package_file": "be291f4f89cf794ea4521f676a92ee4d1b0d5a68ec5b6fff9b7ad4cb82973d62",
+  "python": "3.12.13",
+  "cpu": "Apple M5 Pro",
+  "numpy": "2.5.2",
+  "ort": "1.29.0",
+  "script": "d3c43b3c1bf7b98b44b3e5c23333583f13ca1e4a4569340294c0a316faea2c87",
+  "fast_path": "81a76f973f867215b5ffffe0a52da748a81876ac4dbed382abefe3f3ec4fe5c5",
+  "n": 648,
+  "checks": 4110,
+  "rounds": 7,
+  "batch_size": 1,
+  "implementation": "SqrtTfStaticEmbedding",
+  "safetensors_bytes": 31376776,
+  "fold": {
+    "n_calibration_matches": 4096,
+    "k": 0.4052909016609192,
+    "int8_and_scale_bytes": 31376616
+  },
+  "optimized_fiqa": 0.40571652672939784,
+  "parity": {
+    "released": {
+      "single_max_abs": 4.470348358154297e-08,
+      "batch_max_abs": 4.470348358154297e-08
+    },
+    "folded": {
+      "single_max_abs": 4.470348358154297e-08,
+      "batch_max_abs": 4.470348358154297e-08
+    },
+    "optimized": {
+      "single_max_abs": 4.470348358154297e-08,
+      "batch_max_abs": 4.470348358154297e-08
+    },
+    "released_optimized": {
+      "single_max_abs": 4.470348358154297e-08,
+      "batch_max_abs": 4.470348358154297e-08
+    }
+  },
+  "microseconds": {
+    "released": {
+      "p50": 36.208,
+      "p95": 46.71925,
+      "p99": 54.18979999999989
+    },
+    "folded": {
+      "p50": 36.292,
+      "p95": 46.875,
+      "p99": 54.04165
+    },
+    "optimized": {
+      "p50": 31.792,
+      "p95": 44.875,
+      "p99": 52.706249999999955
+    },
+    "released_optimized": {
+      "p50": 31.667,
+      "p95": 44.875,
+      "p99": 52.068649999999984
+    }
+  }
+}

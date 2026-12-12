@@ -1,0 +1,200 @@
+{
+  "label": "Exploratory only. Privileged Stella evaluation probes. No deployable model.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "trim": 0.8423781834647399,
+        "complete": 0.8481364214120499,
+        "single": 0.8447570913705689,
+        "restricted": 0.8445491761184183,
+        "restricted_exact": 0.847022536374682,
+        "exact": 0.8509701470836897
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "trim": 0.7562542683926734,
+        "complete": 0.7578660808617147,
+        "single": 0.7562270750123161,
+        "restricted": 0.7556650403364811,
+        "restricted_exact": 0.7610249766971104,
+        "exact": 0.7628672485308965
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "trim": 0.6200268774005913,
+        "complete": 0.6199090747511277,
+        "single": 0.6174858343246742,
+        "restricted": 0.6170170127393737,
+        "restricted_exact": 0.6250275917545768,
+        "exact": 0.6288482442202141
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "trim": 0.5567272622169612,
+        "complete": 0.557391363273796,
+        "single": 0.5540088443786125,
+        "restricted": 0.5542123074753501,
+        "restricted_exact": 0.5649527383287842,
+        "exact": 0.573168936092524
+      }
+    }
+  },
+  "probes": {
+    "script": "d32dcf3baacbddbdb7de2f539720839a4a6c9d3d9880b9a69b57cc2b074f451b",
+    "job": "bb653c293a539489dd55ea1e5adad3f7509436ac31b1386d97d9a986b3b9700b",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "torch": "2.8.0",
+    "reps": 96,
+    "seed": 20261229,
+    "added": 16384,
+    "worker": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+    "d8": "ca37f3a12b82339d8e572f54d23744cb9e53e2ace12ccff4cbd76740988c3ce1",
+    "tasks": {
+      "squad": {
+        "total": 113039,
+        "single": 102858,
+        "restricted": 105027,
+        "sha": "b7f2c9b59f47b51b5e14a3e4e9c710998f691fa0c0184bba54f2afb6b733c50a",
+        "order": "80adaa9ca9bffca27d16c63943112de4d2291cc4de030669260f6a32ad43b127",
+        "d8_max_abs": 4.507601261138916e-05,
+        "job": "696fabb51ea4e6fb8870c13df422b5f09011116db530c0f42ef49a2f1c828177",
+        "n": 115341
+      },
+      "esci": {
+        "total": 2711,
+        "single": 1853,
+        "restricted": 2422,
+        "sha": "2bd4ee1fa1062c65ed55e53ae4f47421a1a5bc53e93f86623f691776a432165c",
+        "order": "b5ea3f344d5fcfdb2799a6d1e9d18361dcc340460008721b5241d490817f18b1",
+        "d8_max_abs": 1.1175870895385742e-08,
+        "job": "696fabb51ea4e6fb8870c13df422b5f09011116db530c0f42ef49a2f1c828177",
+        "n": 10475
+      },
+      "physics": {
+        "total": 9619,
+        "single": 8440,
+        "restricted": 8765,
+        "sha": "844a5c01e3ba4f8ba84e078d9e81b624950f31ef004ab576f64e941dcd8d8d8e",
+        "order": "97b91b017a01f45c94a99d79f9b79710c72359b05d0f96c1a99316aa1ae3013f",
+        "d8_max_abs": 1.4901161193847656e-08,
+        "job": "696fabb51ea4e6fb8870c13df422b5f09011116db530c0f42ef49a2f1c828177",
+        "n": 19281
+      },
+      "programmers": {
+        "total": 8696,
+        "single": 7880,
+        "restricted": 8037,
+        "sha": "fe234a5da26183b39762576d3dbb4762a00a8d5524d798f59ff277007ac10666",
+        "order": "a4cab441cdca71b2d8fdf3e818ddf3755741f54059b8a051a389600b4aed0839",
+        "d8_max_abs": 1.1175870895385742e-08,
+        "job": "696fabb51ea4e6fb8870c13df422b5f09011116db530c0f42ef49a2f1c828177",
+        "n": 17707
+      }
+    }
+  },
+  "script": "d32dcf3baacbddbdb7de2f539720839a4a6c9d3d9880b9a69b57cc2b074f451b",
+  "baseline": "bcf2bf15974c297bd0287902053e699bf31fd151007ee9865bc71cbc36405190",
+  "changes": {
+    "complete minus trim": [
+      0.0019790872059305413,
+      -0.0003667099272509283,
+      0.004309861375702798
+    ],
+    "complete minus v1": [
+      0.01860742267416051,
+      0.014636919989568384,
+      0.022483076204561633
+    ],
+    "single minus trim": [
+      -0.0007269365971985687,
+      -0.003202798963525674,
+      0.0016688933986389487
+    ],
+    "single minus v1": [
+      0.015901398871031393,
+      0.0121586203661672,
+      0.01963129426633873
+    ],
+    "restricted minus trim": [
+      -0.000985763701335709,
+      -0.0034167098284137165,
+      0.001379249509968489
+    ],
+    "restricted minus v1": [
+      0.015642571766894254,
+      0.011904163335109377,
+      0.01936146202387285
+    ],
+    "restricted_exact minus trim": [
+      0.005660312920046858,
+      0.0032322212919172278,
+      0.008025230813254614
+    ],
+    "restricted_exact minus v1": [
+      0.022288648388276832,
+      0.018467668785344015,
+      0.02608738205094207
+    ],
+    "exact minus trim": [
+      0.010116996113089567,
+      0.00779960255937338,
+      0.012474440542959965
+    ],
+    "exact minus v1": [
+      0.026745331581319545,
+      0.022828057960412793,
+      0.03071950497141993
+    ],
+    "restricted minus single": [
+      -0.00025882710413713955,
+      -0.0009369523202148667,
+      0.00043772105661203604
+    ],
+    "complete minus restricted": [
+      0.0029648509072662485,
+      0.0016759799763888725,
+      0.004312696685565697
+    ],
+    "restricted_exact minus restricted": [
+      0.006646076621382567,
+      0.005206133922508671,
+      0.008167746391254768
+    ]
+  },
+  "paired": "0b2d804f826f526f8b5651a4e897777894eec9a40ffbb5c892fe973f02b652c4"
+}

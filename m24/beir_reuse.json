@@ -1,0 +1,54 @@
+{
+  "pins": {
+    "hub": "67dd4ff4e36b408110e205643cd956e4d724535eabe47352393580ac0f926854",
+    "teacher": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+    "corpus": "4731ad79beb0e590fa62535276650b5a184a6a0c1b92dd5b8d18bb73f5db32fb",
+    "order": "f3128299168d106ef1141fb376d8066a35fdcf03d88073990484ffd47586d4da",
+    "script": "ea76b0c2e272a98ae96e336e2686504b4b862c7b099542a01ff543ce2945d68d",
+    "worker": "e992a25b50ac23c23f14b251711313f3ff91615f09dd195653f60085509ae194",
+    "helper": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171"
+  },
+  "device": "M5 Pro MPS",
+  "macos": "26.6.2",
+  "numpy": "2.3.5",
+  "pyarrow": "25.0.1",
+  "torch": "2.8.0",
+  "transformers": "4.57.6",
+  "batch_tokens": 8192,
+  "data": {
+    "fiqa": {
+      "cache": {
+        "n_docs": 57638,
+        "encoded_on": "local cache; passed the M15 reproduction gate (E2)",
+        "doc_vecs.npy": "9e9cbaa0c7f8df7bf01cddea3d519289305e81ba4373de8c548d7d5dba4c7830",
+        "doc_ids.json": "9edadfd39a8a05da1789d2e1172878d2714177c2a86eb8d091f54d98eb334857"
+      },
+      "ordered": [
+        "9edadfd39a8a05da1789d2e1172878d2714177c2a86eb8d091f54d98eb334857",
+        "ad73601b3132ea1338276b0313d95401878592e2aecb49f1c84a0f5bdd8c5759"
+      ],
+      "sample": "4cb1939be63d1b862e7eb09ffe627f214b7bebfa6f716c8aed3e0ecd3261afa2",
+      "rows": 256,
+      "minimum": 0.9999998807907104,
+      "stored": "3ced3889ecf07cc29b5e318f749dc94e748d4b065b7d5202adc5c700ad451a2c",
+      "fresh": "e5ec657a24ed8b6471345787fd8857416e6171cb676d672f58b3cd5f28e7c88b"
+    },
+    "nq": {
+      "cache": {
+        "n_docs": 2681468,
+        "encoded_on": "NVIDIA RTX 3080 (CUDA), fp32 compute; parity vs Mac MPS: min cosine 0.99994 on 256 passages",
+        "doc_vecs.npy": "7206d481cacdd0a201b2d1372f5e54e2d8038e7c87a90c5faa7ffe91eb456048",
+        "doc_ids.json": "420ed0387257af26557af809e2a2d058734ec0b8bdc4734d5764123bdcf1b3bd"
+      },
+      "ordered": [
+        "420ed0387257af26557af809e2a2d058734ec0b8bdc4734d5764123bdcf1b3bd",
+        "3e35a5a0678166fa3c2c06b121ad79b35a2e81a90e1df2331ad9f42e1dbc8bc8"
+      ],
+      "sample": "8eaf1a7c6cd6328a40a05b507907a79a6e45e3161c9f44bd07ecd76ae09087ae",
+      "rows": 256,
+      "minimum": 0.9999998807907104,
+      "stored": "a6e4bd238c58c1fb95a254eab4d0964d1da6faf226ff97c6c9bc699fc7dbcb8a",
+      "fresh": "c00b9e77f6639afdf871c0b07658c3e2fbe3bf2ad39c070f8b70e61ca28d8a47"
+    }
+  }
+}

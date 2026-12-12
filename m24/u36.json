@@ -1,0 +1,299 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "ends": 0.8405957682892359,
+        "one": 0.8386603760354236,
+        "closest": 0.8411927159334003,
+        "average": 0.8407193900522275,
+        "pieces": 0.8419932507008373
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "ends": 0.7559402806634308,
+        "one": 0.753549007245402,
+        "closest": 0.7539805029499251,
+        "average": 0.7530052168970103,
+        "pieces": 0.7532721017222677
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "ends": 0.6096207173333158,
+        "one": 0.6038619577275114,
+        "closest": 0.6081166712662652,
+        "average": 0.607868593834956,
+        "pieces": 0.6088795872752164
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "ends": 0.5474459895153118,
+        "one": 0.5357126346974801,
+        "closest": 0.5428433593663163,
+        "average": 0.5427836282711795,
+        "pieces": 0.5450964090860368
+      }
+    }
+  },
+  "script": "51c197aa0e55d8d677ad383fce22ab03b0094610a2d93226f0ec6fcf014a22a3",
+  "u30": "61957205f5cad479a9807bb40c42af4ecfa51fb70bd81b649c78c68c3f7fda6f",
+  "composition": "8d1a220a7017dbc4a714932502c30fdd86ee414bdb798a381fc18dbf205f00c5",
+  "grouping": "3dc65255ba118fa7644269cad7b9b2aa54c37ff0135e083b14b87f7ea5c4d1d1",
+  "job": {
+    "script": "b7eb6f9d5d8f1434759df4afdaa0d861678c38b07fff78aae09c16e78658345b",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "anchors": [
+      1996,
+      1997,
+      2000,
+      1999,
+      2003,
+      1998,
+      2054,
+      2129
+    ],
+    "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "worker": {
+    "job": "e71d36f1df9de040289f8ba795d200e99360d320356aeed55525c231a19a19ea",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "torch": "2.8.0",
+    "files": {
+      "probe0_0": [
+        "ed918e4d68d4bda50096c4b5f903b328607a3ad28b04d10b59194cb1791d2005",
+        0.10803324729204178
+      ],
+      "probe0_1": [
+        "66926f27490fc5be59ccdb6e4031dc90c778873866ad63532d42c1b26e56186a",
+        0.10763475298881531
+      ],
+      "probe1_0": [
+        "9f1363882e7508882761c500cde3e7e8303328494d71b84e50c6f768b6637268",
+        0.10775883495807648
+      ],
+      "probe1_1": [
+        "20d05adfa9a77156a07d6a13fb5c3c793b52c8aaeb4b7f8ce2e951727471aa15",
+        0.10802947729825974
+      ],
+      "probe2_0": [
+        "49812017d7325a2df63962636b1eb00ff52b38812bd702a2a9b86e01a0ffe106",
+        0.10834627598524094
+      ],
+      "probe2_1": [
+        "7f4fc98f3a1edb6c2cdd7f1f036c9a06152ce2ea6d108f0a6217eb291a40a810",
+        0.10795985162258148
+      ],
+      "probe3_0": [
+        "3d38980c5a10ab3db5cf778724f130f6ff4252d42876aecfb256d4dee1495848",
+        0.1077871024608612
+      ],
+      "probe3_1": [
+        "156552a729c90b71f9572355e01150d019fe2a6b9a4f7642b375130d2c187d84",
+        0.10764100402593613
+      ],
+      "probe4_0": [
+        "0e734354bfcd419ffaa021b74b50213fac3fd99aa56f87478ba5356f4003841b",
+        0.10769522935152054
+      ],
+      "probe4_1": [
+        "c794ce87185e7f82b89aadfc8e32774bcbb0ce36b2eca9c8d053d7d3a8623d2d",
+        0.10770279914140701
+      ],
+      "probe5_0": [
+        "bc171a00b4a30036af7e019726dda2f999a88e730a4463462bbeb620f7a662c7",
+        0.10861070454120636
+      ],
+      "probe5_1": [
+        "16a03304513a0fcc100193846e1fdbfc37e915e2cdf601f0c2ce62618ee3788b",
+        0.10757647454738617
+      ],
+      "probe6_0": [
+        "1dc55366f1f9d984db0e8c467381132c77cce4321e1b4f19b7fa792c9247d385",
+        0.10764546692371368
+      ],
+      "probe6_1": [
+        "e39257a8dd38a1ce59b7f5a259fd0f0cb01daf27b0662da087bc3d662c8e0573",
+        0.10776941478252411
+      ],
+      "probe7_0": [
+        "f0e776140f9c61c456dadc3d3efb467ff6a2c1071b0a51edbeecdaf1b62aca4d",
+        0.10674025863409042
+      ],
+      "probe7_1": [
+        "8587eba909dd3b2223aba3cea92ab821045d82f3f076f86c8df09c4ce6b2b379",
+        0.1079452857375145
+      ]
+    },
+    "agreement": 0.9999998807907104,
+    "out": "d739dd57a589418c87eb747a8246e019fcd2428b05a4f5ad8886582e2c72bf3c",
+    "seconds": 204.67170195898507
+  },
+  "coverage": {
+    "squad": {
+      "edges": 113039,
+      "eligible": 113039,
+      "single": 102858,
+      "checked": 32
+    },
+    "esci": {
+      "edges": 2711,
+      "eligible": 2711,
+      "single": 1853,
+      "checked": 32
+    },
+    "physics": {
+      "edges": 9619,
+      "eligible": 9619,
+      "single": 8440,
+      "checked": 32
+    },
+    "programmers": {
+      "edges": 8696,
+      "eligible": 8696,
+      "single": 7880,
+      "checked": 32
+    }
+  },
+  "bytes": 256976278,
+  "max_cross_error": 0.0,
+  "changes": {
+    "one minus ends": [
+      -0.00545469502386935,
+      -0.008260621379446973,
+      -0.002706463342078817
+    ],
+    "one minus v1": [
+      0.005727681525942658,
+      0.0022816164543677134,
+      0.009103576221827774
+    ],
+    "closest minus ends": [
+      -0.0018673765713468524,
+      -0.00462187955439855,
+      0.0008201473446319622
+    ],
+    "closest minus v1": [
+      0.009314999978465164,
+      0.0060388920531089536,
+      0.012554052560127201
+    ],
+    "average minus ends": [
+      -0.002306481686480251,
+      -0.004854235201996727,
+      0.00025388462228165124
+    ],
+    "average minus v1": [
+      0.008875894863331766,
+      0.00563944862538509,
+      0.012134830304287976
+    ],
+    "pieces minus ends": [
+      -0.0010903517542340025,
+      -0.003778611184204381,
+      0.0016393979824105044
+    ],
+    "pieces minus v1": [
+      0.010092024795578018,
+      0.006794788159815105,
+      0.013392741548624945
+    ],
+    "closest minus one": [
+      0.0035873184525225003,
+      0.0015443410510344107,
+      0.00553884448712694
+    ],
+    "average minus closest": [
+      -0.00043910511513339876,
+      -0.0018749147529198938,
+      0.001042704317123912
+    ],
+    "pieces minus closest": [
+      0.0007770248171128501,
+      -0.00045025480899656513,
+      0.00202646269819243
+    ]
+  },
+  "paired": "4792e42b586b015dbf0e8558ca9d64d5939a8b8396e977bc73e84617ffc375b0"
+}

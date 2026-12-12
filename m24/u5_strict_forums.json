@@ -1,0 +1,160 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "data": {
+        "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+        "source": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+        "n_docs": 2048,
+        "n_queries": 8192,
+        "ids": "101ab04975072c92a290a9b193afba5dd769d00e5c410d31d3c7389524471efe",
+        "script": "4d36456ac62934ce6d321684587425c35b16fdb54d6c94718fd1b5dcb41508a0",
+        "filters": "6252185607d4d02d6769f8f5cd12530c8646f6ac5135fc143174c77a126b20cb",
+        "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+        "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "teacher_code": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0",
+        "precision": "MPS fp16, float32 output",
+        "queries": {
+          "sha": "16ff9475b8e7004b367ea2357545203212d0f9edf2f014138ef04868383f6710",
+          "order": "842c91c0d6f0878627aa5f1256cb89b0952a8aeb22916980e1c74ff40bc4e53a"
+        },
+        "docs": {
+          "sha": "b4cefa3dce9019bb6f512b3af3800dba65c9e7bad08829884bab314d01206879",
+          "order": "e050740dcd41695a226e0f0efa4f876f68c6c0e530b77ef988069e7403694710"
+        },
+        "pairs": "d35513355db7353e33f00e9cef51b9af3625c4fc9d2f6ef593df94a2711f86f8",
+        "kept_queries": 6401,
+        "overlap": "2471694068d0386e12275187515f1208e15cf00c8f23382d691d725924e1f3cd",
+        "strict": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b"
+      },
+      "training": "b6626e26989fd1b0698397da47cd87b74d74aefc88da99b87d3dedfdad882d70",
+      "shared": "7ec1a6fd2dbfe8faac7dbbf00966935d59c38c86d135d136c9b77e253743e7d9",
+      "diagnostic": {
+        "v1_wrong": 655,
+        "teacher_wrong": 766,
+        "teacher_fixes": 189,
+        "teacher_breaks": 300
+      },
+      "lr": 2253.889404296875,
+      "steps": 4,
+      "seed": 20261211,
+      "temperature": 0.05,
+      "active_rows": 9516,
+      "runs": {
+        "labels": {
+          "teacher_queries": 0,
+          "hard_weight_sum": 6401,
+          "drift": 0.042690474539995193,
+          "train_wrong_before_export": 277
+        },
+        "every": {
+          "teacher_queries": 6401,
+          "hard_weight_sum": 6401,
+          "drift": 0.04758835211396217,
+          "train_wrong_before_export": 280
+        }
+      }
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "labels": "8946a32196cac3a758dfeed8037d17ceb5a7e77524f1817bd6b79814a4e38f36",
+      "every": "2e7571fb9652fa29225599fc632f713298ac956e6ba968ceac9bed622350f001"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "physics": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 1039,
+        "positives": 1933,
+        "sources": {
+          "work/dev/cqadup-physics.json": "0c4cca861b59641f5ecd95c6f893d5297de362ea8d24dee6b3a09868e9441ec8"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "f6f541cf5462a12c382573850623bf955e6e35eecb5688e7eefb7ad7e4e6b8bf",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5996596680947146,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.6002292635435171,
+          "delta": 0.0005695954488026749,
+          "wins": 55,
+          "losses": 59
+        },
+        "every": {
+          "ndcg10": 0.6001697908583344,
+          "delta": 0.000510122763619982,
+          "wins": 58,
+          "losses": 64
+        }
+      }
+    },
+    "programmers": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 876,
+        "positives": 1675,
+        "sources": {
+          "work/dev/cqadup-programmers.json": "f7a07fdbc38e48a255f861edce266584e03baaa3660446c0e8d02602bd51cb5f"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "ffe710a34514820388dcd8a200f8a94f998b0dab6fb60ea9f7f93dfce576fc83",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5327370431128645,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.5336842004776824,
+          "delta": 0.0009471573648178254,
+          "wins": 70,
+          "losses": 53
+        },
+        "every": {
+          "ndcg10": 0.5330161041923824,
+          "delta": 0.00027906107951781864,
+          "wins": 68,
+          "losses": 54
+        }
+      }
+    }
+  },
+  "paired_sha256": "d97028f0388485de09434694e53d1c988a2ea27d4640194e153d8dacddd3f420"
+}

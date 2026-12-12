@@ -1,0 +1,1160 @@
+{
+  "suite": "external",
+  "script": "5a95ff3b45ce3cd6eb9e74ac8904f169fbb7bf35193851927ad8ffbbb5e3f66f",
+  "seed": 20261212,
+  "draws": 5000,
+  "inputs": {
+    "files": {
+      "b3_run.py": "c33658886a901ee98b3c92a47d17daf8c2c42f1e5de7697a872c06bac96f6d2c",
+      "b3_verify.py": "67ca713024466b7c09fc216e63fc8aa08d77357675ae23a874b24f3a1dffbe19",
+      "b3_index.py": "41193e1fabcda5feeb39b9141d9289114d8df26e24cbdc296d51c9a8d03064a5",
+      "beir_exact.py": "aa7e85ac510717eadc382dcf8bed1925fa34ec3881665ad91e27a2149658ed9d",
+      "beir_docs.py": "e992a25b50ac23c23f14b251711313f3ff91615f09dd195653f60085509ae194",
+      "transfer_docs.py": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+      "transfer.py": "2ae2e383324db6759c4fb40f37422342674d460033c109c97a855150b74c94ea",
+      "transfer_data.py": "70c402f221391e135ce59174250b180b73454e7492d7860f9e5ebc2b17de84d9",
+      "fastzero.py": "d7a99fb2d617294a9c8147850f2efdf957692a82abe2c391c11c67b52dcc8ec0",
+      "fastzero_test.py": "a158c7da7c1ab2b05d6d948dfb0583acc643b9bca6e6014382aa12cfc9d2d87c",
+      "generalize.py": "d7cb0198b14e42dbfb852fad223707bb9d5a4ee3fe17060d2a0dc462f77bd578",
+      "term_native.py": "a5e33bfddf79da4fad8a7d7c593851d846fa428a8f71fc0dd6deabd4cdd2aa2f",
+      "compact_zero.py": "2b05fd7c9c0868daaa3f08137fc17c990dd14bd6269b6f55f8a1bb949c46ff76",
+      "public_words.py": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+      "d19.json": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+      "compact_build.json": "e2ee647520810baf9ab34634952233529756cd08ed6a85e6dd30102e1919a1ee",
+      "u57.json": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+      "transfer_pins.json": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+      "beir_documents.json": "4731ad79beb0e590fa62535276650b5a184a6a0c1b92dd5b8d18bb73f5db32fb",
+      "b3_external.py": "98b80c82c775c6714b638316b40b4c7670f0fed32c91e2c1b83bce5c11563dce",
+      "b3_external_pins.json": "b1894e10631ca28ff523f67cf7c37373bb6132eca910be9e7cd40cab77bc72df",
+      "b3_embed.py": "1fe104a1169a6ddce66e64b1e174dca8871ae1f4e5d35ede155c14076251ba57"
+    },
+    "arms": [
+      "v1",
+      "full",
+      "compact"
+    ],
+    "v1": {
+      "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+    },
+    "train": "32cbdc27d9932b8de5bf016f8a4002916339feebee5a4a42d57edac444255d9b",
+    "dev": "af25539d0bcda277704f6827bd5a5fc80ad19a711d8940cd3c720b22db19d063",
+    "runtime": [
+      "3.12.13",
+      "2.5.2",
+      "26.6.2"
+    ]
+  },
+  "results": {
+    "wands": {
+      "queries": 480,
+      "documents": 42994,
+      "groups": 480,
+      "no_positive": 1,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 149,
+          "losses": 123,
+          "ties": 208,
+          "changed_top_tens": 464
+        },
+        "full_minus_v1": {
+          "wins": 149,
+          "losses": 123,
+          "ties": 208,
+          "changed_top_tens": 464
+        },
+        "compact_minus_full": {
+          "wins": 15,
+          "losses": 13,
+          "ties": 452,
+          "changed_top_tens": 83
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 173,
+          "means": {
+            "v1": 0.7558059888393497,
+            "full": 0.7661188884540641,
+            "compact": 0.765271607306548
+          },
+          "compact_minus_v1": [
+            0.009465618467198289
+          ],
+          "full_minus_v1": [
+            0.010312899614714377
+          ],
+          "compact_minus_full": [
+            -0.000847281147516088
+          ]
+        },
+        "miss": {
+          "n": 307,
+          "means": {
+            "v1": 0.7302566875544007,
+            "full": 0.7287227654473037,
+            "compact": 0.7287227654473037
+          },
+          "compact_minus_v1": [
+            -0.0015339221070969078
+          ],
+          "full_minus_v1": [
+            -0.0015339221070969078
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "long": {
+          "n": 0
+        },
+        "train": {
+          "n": 16
+        },
+        "dev": {
+          "n": 1
+        },
+        "outside_train_and_dev": {
+          "n": 463,
+          "means": {
+            "v1": 0.7357738334288412,
+            "full": 0.7385274612971032,
+            "compact": 0.7382108746048349
+          },
+          "compact_minus_v1": [
+            0.0024370411759937483
+          ],
+          "full_minus_v1": [
+            0.002753627868262054
+          ],
+          "compact_minus_full": [
+            -0.0003165866922683058
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "wands",
+        "index": {
+          "manifest": "46e6564c3c23f5bc96d0719c1c963509677872bb4ddb6912910c64170230ad82",
+          "count": 42994,
+          "ids": "a4aa276b1b0462c734b16524a56f6eb88a8d351198c23699d95e4d343366f203",
+          "vectors": "4b336f197105af1755d01838d18e5b1a69a2057bee9d2ef3c6936b48a3f3591b"
+        },
+        "files": {
+          "product": "d993926254572e6eba96c8fd87cc549a17fb91ad3748308036eee4cf92b10ac6",
+          "query": "63b61660560fecc33ec490804c7e2b81402ee3e7c31a9cbb5e03736639f68e95",
+          "label": "c11fe81ad62f17f56f316b0ec9630ebe8fbe1393578cb0ca4f05c17253a180ef"
+        },
+        "questions": "35880528fa89d41de43f141ceffd34a93245dbb7166f2338ad3e1f1c1d45cbce",
+        "q": [
+          "ff39770674d12756c9d66689689596a61c82cd7d5d991e5bc522aee6c73feaf2",
+          "e12ec392515cc6a0660b3cb9109a567255e8920e278a200abfdd39f0186a7a51",
+          "b9686198a4d2223804c82d8ba99882b800d6d86797c8d52f857da3d8c52a773d"
+        ],
+        "n": 480,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "d7db038b82655719a30a9c77692a5ba6d610cef8f9fd3a983a7fe530cb2fc522",
+      "paired": "f2ffaa64258f76eb41b00919e0b247607e15c51daed8004bc7c7a0c50d05c8a1",
+      "means": {
+        "v1": 0.7394650815591846,
+        "full": 0.7422009514476569,
+        "compact": 0.7418955772007397
+      },
+      "compact_minus_v1": [
+        0.002430495641555175,
+        -0.004204728570499213,
+        0.008646159178720216
+      ],
+      "full_minus_v1": [
+        0.0027358698884722976,
+        -0.0037453413443003453,
+        0.008855957978310494
+      ],
+      "compact_minus_full": [
+        -0.0003053742469171228,
+        -0.0009835892208459312,
+        0.00030794842890471724
+      ]
+    },
+    "finqa": {
+      "queries": 1138,
+      "documents": 380,
+      "groups": 1138,
+      "no_positive": 0,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 148,
+          "losses": 103,
+          "ties": 887,
+          "changed_top_tens": 1132
+        },
+        "full_minus_v1": {
+          "wins": 149,
+          "losses": 101,
+          "ties": 888,
+          "changed_top_tens": 1131
+        },
+        "compact_minus_full": {
+          "wins": 4,
+          "losses": 9,
+          "ties": 1125,
+          "changed_top_tens": 192
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 381,
+          "means": {
+            "v1": 0.5250434408032991,
+            "full": 0.551394536785966,
+            "compact": 0.5492970679183546
+          },
+          "compact_minus_v1": [
+            0.02425362711505552
+          ],
+          "full_minus_v1": [
+            0.026351095982666828
+          ],
+          "compact_minus_full": [
+            -0.0020974688676113074
+          ]
+        },
+        "miss": {
+          "n": 757,
+          "means": {
+            "v1": 0.4806725778515185,
+            "full": 0.4873554596272215,
+            "compact": 0.4873554596272215
+          },
+          "compact_minus_v1": [
+            0.006682881775702976
+          ],
+          "full_minus_v1": [
+            0.006682881775702976
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "long": {
+          "n": 5
+        },
+        "train": {
+          "n": 0
+        },
+        "dev": {
+          "n": 0
+        },
+        "outside_train_and_dev": {
+          "n": 1138,
+          "means": {
+            "v1": 0.49552784919126214,
+            "full": 0.5087956076039191,
+            "compact": 0.5080933794505273
+          },
+          "compact_minus_v1": [
+            0.012565530259265212
+          ],
+          "full_minus_v1": [
+            0.013267758412656927
+          ],
+          "compact_minus_full": [
+            -0.0007022281533917152
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "finqa",
+        "index": {
+          "manifest": "02b9d8c54d55abd47a1b2e37d80aed8ece239e4831842c8207acfb4567b20d7b",
+          "count": 380,
+          "ids": "155b04c4523d8de19d289cf8a271d5c72c94af23af436df082a376aef56fe078",
+          "vectors": "dc442dfaabe4d823947ace49bf23caee260da9ececb4e363e1441d06f42292b9"
+        },
+        "files": {
+          "corpus/test-00000-of-00001.parquet": "2a6990a82516d6da1498f9349701a3ac23ddaec4a30af06ecd36781a64d35156",
+          "queries/test-00000-of-00001.parquet": "7189bda40f2a41a329bc512b72420a8c877767fea27546f1273836eeee6566ad",
+          "qrels/test-00000-of-00001.parquet": "67e146fefd6ada3f21f48cd1331251a33ad390347575825a081a48ac9d2ec001"
+        },
+        "questions": "b36806706bf86981086c8df4b9eb80aa09191b55c593ccb33e9f1780db9a7d5e",
+        "q": [
+          "e2f8816bd7c5284aa740ba8c1fe4b69623f878b9470ca41edff2edee6f2843d7",
+          "c017898a014633f3efdce8540ec34f7bc3f69e05d03855da6f7774391db52598",
+          "5d3d5de2df990ed48bab9a89f5e652878cf2dde6d346449ae284cb2e05937715"
+        ],
+        "n": 1138,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "3753582721e93502d4c514308669a5e1839888d85ae3a613f6762a9a59ed8722",
+      "paired": "01b6b27914b46575832b3456c1e7d32147517d9e0cbeea4275adc43ef4de57c0",
+      "means": {
+        "v1": 0.49552784919126225,
+        "full": 0.5087956076039191,
+        "compact": 0.5080933794505272
+      },
+      "compact_minus_v1": [
+        0.01256553025926499,
+        0.005871004946047178,
+        0.019451018866196195
+      ],
+      "full_minus_v1": [
+        0.013267758412656816,
+        0.00667913515990074,
+        0.02025256175139601
+      ],
+      "compact_minus_full": [
+        -0.0007022281533918262,
+        -0.00200991192499001,
+        0.0003417174399497685
+      ]
+    },
+    "humaneval": {
+      "queries": 158,
+      "documents": 158,
+      "groups": 158,
+      "no_positive": 0,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 22,
+          "losses": 20,
+          "ties": 116,
+          "changed_top_tens": 158
+        },
+        "full_minus_v1": {
+          "wins": 22,
+          "losses": 20,
+          "ties": 116,
+          "changed_top_tens": 158
+        },
+        "compact_minus_full": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 157,
+          "changed_top_tens": 14
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 91,
+          "means": {
+            "v1": 0.601619631523508,
+            "full": 0.6112508619336914,
+            "compact": 0.6126896504344767
+          },
+          "compact_minus_v1": [
+            0.011070018910968704
+          ],
+          "full_minus_v1": [
+            0.009631230410183433
+          ],
+          "compact_minus_full": [
+            0.0014387885007852708
+          ]
+        },
+        "miss": {
+          "n": 67,
+          "means": {
+            "v1": 0.5418511600856267,
+            "full": 0.5411977258107835,
+            "compact": 0.5411977258107835
+          },
+          "compact_minus_v1": [
+            -0.000653434274843212
+          ],
+          "full_minus_v1": [
+            -0.000653434274843212
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "long": {
+          "n": 90,
+          "means": {
+            "v1": 0.5725685423503937,
+            "full": 0.589736130913215,
+            "compact": 0.589736130913215
+          },
+          "compact_minus_v1": [
+            0.0171675885628213
+          ],
+          "full_minus_v1": [
+            0.0171675885628213
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "train": {
+          "n": 0
+        },
+        "dev": {
+          "n": 0
+        },
+        "outside_train_and_dev": {
+          "n": 158,
+          "means": {
+            "v1": 0.5762747733821277,
+            "full": 0.581544785223344,
+            "compact": 0.5823734545497457
+          },
+          "compact_minus_v1": [
+            0.006098681167617914
+          ],
+          "full_minus_v1": [
+            0.005270011841216227
+          ],
+          "compact_minus_full": [
+            0.0008286693264016876
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "humaneval",
+        "index": {
+          "manifest": "f4d4c1b9cc6665abc2a3f751f79580a5f975bcac7aec7bd5a69c5ab8dc1a8a1d",
+          "count": 158,
+          "ids": "d380ef1f81435cf0d526c897d2b754721746eb031cf7264135469bf4288ebf36",
+          "vectors": "f27babfe8fc6dae52b773ec252d74a89201d8b0c4d1f5a31ddc468949452b7ae"
+        },
+        "files": {
+          "corpus/test-00000-of-00001.parquet": "087395ce86a9f5d3059f0047014e19442b53dc303f2a446532ea943bd9837e4e",
+          "queries/test-00000-of-00001.parquet": "0cf9d9868c58c6f15ebed325efc941416c262f69744f810ea104bc1a44988d23",
+          "qrels/test-00000-of-00001.parquet": "db47c00599acb147ced9251f6b3dbde5190c14f7e90746911d2ea77e7304d160"
+        },
+        "questions": "543905bbedd61f8636713f22e008650ca6152ef4c06afb9cf5f43cc557a4986d",
+        "q": [
+          "2464e9b2540b9273126396a36daf73c4275a2270d9c1919a2286c1863b9f5ada",
+          "16d4e35080ecc44e43df6d557983fec5cdc15cc8b5496e216f9cd4cef7e773ab",
+          "c1b49c31e04cb1f1079d6bc47692a1219ed44827218b560291ef166e0ffbda0d"
+        ],
+        "n": 158,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "a6862b992ee19e4d97297c10e6368235bb9e2fc4dedd5b208dbc9fd3084b84fc",
+      "paired": "6347ee377775769b8306f3b258af0c6536f4410fb342d0a60031b5bee2472820",
+      "means": {
+        "v1": 0.5762747733821278,
+        "full": 0.5815447852233444,
+        "compact": 0.582373454549746
+      },
+      "compact_minus_v1": [
+        0.006098681167618136,
+        -0.015396299763212787,
+        0.028645292972018108
+      ],
+      "full_minus_v1": [
+        0.00527001184121656,
+        -0.01606630836759567,
+        0.027637842557914488
+      ],
+      "compact_minus_full": [
+        0.0008286693264015765,
+        0.0,
+        0.0024860079792048896
+      ]
+    },
+    "nevir": {
+      "queries": 2766,
+      "documents": 2766,
+      "groups": 2763,
+      "no_positive": 0,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 348,
+          "losses": 322,
+          "ties": 2096,
+          "changed_top_tens": 2550
+        },
+        "full_minus_v1": {
+          "wins": 346,
+          "losses": 320,
+          "ties": 2100,
+          "changed_top_tens": 2551
+        },
+        "compact_minus_full": {
+          "wins": 8,
+          "losses": 7,
+          "ties": 2751,
+          "changed_top_tens": 240
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 916,
+          "means": {
+            "v1": 0.5748528539223879,
+            "full": 0.601838912118614,
+            "compact": 0.6018677331344084
+          },
+          "compact_minus_v1": [
+            0.027014879212020504
+          ],
+          "full_minus_v1": [
+            0.026986058196226015
+          ],
+          "compact_minus_full": [
+            2.8821015794489035e-05
+          ]
+        },
+        "miss": {
+          "n": 1850,
+          "means": {
+            "v1": 0.5451265968995364,
+            "full": 0.5451459154797956,
+            "compact": 0.5451459154797956
+          },
+          "compact_minus_v1": [
+            1.9318580259275464e-05
+          ],
+          "full_minus_v1": [
+            1.9318580259275464e-05
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "long": {
+          "n": 0
+        },
+        "train": {
+          "n": 0
+        },
+        "dev": {
+          "n": 0
+        },
+        "outside_train_and_dev": {
+          "n": 2766,
+          "means": {
+            "v1": 0.5549708671211372,
+            "full": 0.5639206027253397,
+            "compact": 0.5639301472121322
+          },
+          "compact_minus_v1": [
+            0.008959280090995003
+          ],
+          "full_minus_v1": [
+            0.008949735604202536
+          ],
+          "compact_minus_full": [
+            9.544486792467666e-06
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "nevir",
+        "index": {
+          "manifest": "75f34b436103553095b0731adc9be3ad8bc829178816ad8c777a5e4b71e094c0",
+          "count": 2766,
+          "ids": "06a84164bc46290fc7926258560ab082c5a42396230ace2411cb55c6b2d0c326",
+          "vectors": "effe4a794214b7c476e09964e4be0558171a0ae77684270bb4afe40b7cfa1394"
+        },
+        "files": {
+          "test.jsonl": "5eb79ec32e82ff17ef6c2f47b75baca182013053ed74672d426bbc338af05d67"
+        },
+        "questions": "7ca94060187761aabf9a720e2f12c3b637f9dd9efaef8e20afdee834300fdc84",
+        "q": [
+          "8e4669089df7b2c476d3ee485a791a719e4444712616a52b48f557a89222dbf5",
+          "c336a729a15f8dddf4477853adfe3424fd4a6d2ceec5affabbc7536fcc605910",
+          "58405163f894de960cf150cf597ac551cf0d0a33530d46f7ddc6a45a17f35078"
+        ],
+        "n": 2766,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "1d0e52de1d1584c8802320f7feda22ce3b2451e73c4198d9a4e69e4357034c08",
+      "paired": "7a90628106a4504ab2035b2295dae98687a61f1620d1bcdb8e78f526e459b652",
+      "means": {
+        "v1": 0.5549708671211323,
+        "full": 0.5639206027253344,
+        "compact": 0.5639301472121269
+      },
+      "compact_minus_v1": [
+        0.008959280090994559
+      ],
+      "full_minus_v1": [
+        0.008949735604202091
+      ],
+      "compact_minus_full": [
+        9.544486792467666e-06
+      ]
+    },
+    "aila_statutes": {
+      "queries": 50,
+      "documents": 82,
+      "groups": 50,
+      "no_positive": 0,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 13,
+          "losses": 28,
+          "ties": 9,
+          "changed_top_tens": 50
+        },
+        "full_minus_v1": {
+          "wins": 13,
+          "losses": 28,
+          "ties": 9,
+          "changed_top_tens": 50
+        },
+        "compact_minus_full": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 50,
+          "changed_top_tens": 0
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 50,
+          "means": {
+            "v1": 0.28382718369676774,
+            "full": 0.2342384508751229,
+            "compact": 0.2342384508751229
+          },
+          "compact_minus_v1": [
+            -0.04958873282164483
+          ],
+          "full_minus_v1": [
+            -0.04958873282164483
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "miss": {
+          "n": 0
+        },
+        "long": {
+          "n": 50,
+          "means": {
+            "v1": 0.28382718369676774,
+            "full": 0.2342384508751229,
+            "compact": 0.2342384508751229
+          },
+          "compact_minus_v1": [
+            -0.04958873282164483
+          ],
+          "full_minus_v1": [
+            -0.04958873282164483
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "train": {
+          "n": 0
+        },
+        "dev": {
+          "n": 0
+        },
+        "outside_train_and_dev": {
+          "n": 50,
+          "means": {
+            "v1": 0.28382718369676774,
+            "full": 0.2342384508751229,
+            "compact": 0.2342384508751229
+          },
+          "compact_minus_v1": [
+            -0.04958873282164483
+          ],
+          "full_minus_v1": [
+            -0.04958873282164483
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "aila_statutes",
+        "index": {
+          "manifest": "8e9c77d946a2ba122e0229e076cb956955741cd410af6386f96f0b17095b610b",
+          "count": 82,
+          "ids": "8c4fcbcd3e17e993306d28f2eef550c0ceeb4a27a73491932dff4a64c0b57e43",
+          "vectors": "0627c307e31d763a0f4f67c14ba95fd89ae0df0b44c331d0aff1db70e5fd7184"
+        },
+        "files": {
+          "corpus.jsonl": "76789b724c7e0c1e600256fa9426c9cc096d55409b9ac30f33b2ac6cc1ea3c49",
+          "queries.jsonl": "fb14f0569f9a207eb0ef1285ecc5db71ccaebd99ff9d93ffa8c13a735848c179",
+          "qrels/test.jsonl": "f48ee94b2af0738e386f86dc9c944d311930bb39ed5032cead88d5232679b494"
+        },
+        "questions": "109920d3c55ecee0ac12cd83bff674429aa4dcf1aa592a734b79033fcad31fd5",
+        "q": [
+          "8e40afe3592496e50da96c094c329cede4f3717ced6b38a1f9d9336168cffdec",
+          "b33a42aebab89f30e6e9631626040664462563dbd7ade4741bde2d5fc6b35335",
+          "b33a42aebab89f30e6e9631626040664462563dbd7ade4741bde2d5fc6b35335"
+        ],
+        "n": 50,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "987a8164e201917fc6db8abaa4c55f2fff4ecaa88b24a208b5a79c059214e017",
+      "paired": "971433793d2fadb07be7961c7e08f5a3d30cc816fc88f4773770438d568a9211",
+      "means": {
+        "v1": 0.2838271836967678,
+        "full": 0.23423845087512285,
+        "compact": 0.23423845087512285
+      },
+      "compact_minus_v1": [
+        -0.04958873282164494,
+        -0.08111918445003392,
+        -0.018461136687289933
+      ],
+      "full_minus_v1": [
+        -0.04958873282164494,
+        -0.08111918445003392,
+        -0.018461136687289933
+      ],
+      "compact_minus_full": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "aila_casedocs": {
+      "queries": 50,
+      "documents": 186,
+      "groups": 50,
+      "no_positive": 0,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 12,
+          "losses": 15,
+          "ties": 23,
+          "changed_top_tens": 50
+        },
+        "full_minus_v1": {
+          "wins": 12,
+          "losses": 15,
+          "ties": 23,
+          "changed_top_tens": 50
+        },
+        "compact_minus_full": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 50,
+          "changed_top_tens": 0
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 50,
+          "means": {
+            "v1": 0.24316118216178764,
+            "full": 0.210612705659234,
+            "compact": 0.210612705659234
+          },
+          "compact_minus_v1": [
+            -0.03254847650255363
+          ],
+          "full_minus_v1": [
+            -0.03254847650255363
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "miss": {
+          "n": 0
+        },
+        "long": {
+          "n": 50,
+          "means": {
+            "v1": 0.24316118216178764,
+            "full": 0.210612705659234,
+            "compact": 0.210612705659234
+          },
+          "compact_minus_v1": [
+            -0.03254847650255363
+          ],
+          "full_minus_v1": [
+            -0.03254847650255363
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "train": {
+          "n": 0
+        },
+        "dev": {
+          "n": 0
+        },
+        "outside_train_and_dev": {
+          "n": 50,
+          "means": {
+            "v1": 0.24316118216178764,
+            "full": 0.210612705659234,
+            "compact": 0.210612705659234
+          },
+          "compact_minus_v1": [
+            -0.03254847650255363
+          ],
+          "full_minus_v1": [
+            -0.03254847650255363
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "aila_casedocs",
+        "index": {
+          "manifest": "1657d2382b99e990436a5b23c91cae88b1c06d45782701e68391c181fe590b02",
+          "count": 186,
+          "ids": "ea8a4d67e386d81b7d545daa77d58f7287fd7c48c39223d0e73bd3143e3e8d84",
+          "vectors": "c24505e0e23d303f351c2cb76da3905c16e9c008bdf26150d0d14aaae69a70f2"
+        },
+        "files": {
+          "corpus.jsonl": "1df8d719a1afa050abf0d92050c6240e8bf5c885f73c895e76b3c34af7964dcd",
+          "queries.jsonl": "fb14f0569f9a207eb0ef1285ecc5db71ccaebd99ff9d93ffa8c13a735848c179",
+          "qrels/test.jsonl": "b92509f60a297271fae89a62a8a43ea58a3a49b4e45e276caacdba2a46c5d47e"
+        },
+        "questions": "d9ff40c96d4690ce8d45744fc4cd27bbde7d94230f2f0262b278ac0fc88c9585",
+        "q": [
+          "8e40afe3592496e50da96c094c329cede4f3717ced6b38a1f9d9336168cffdec",
+          "b33a42aebab89f30e6e9631626040664462563dbd7ade4741bde2d5fc6b35335",
+          "b33a42aebab89f30e6e9631626040664462563dbd7ade4741bde2d5fc6b35335"
+        ],
+        "n": 50,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "bdff11f97162fc4bdfe402053dd6d27e79794aa5c9fdee5708ef85fae0cf6dd9",
+      "paired": "fff5775b643fe6a5d646c834995150b5929c80ba84b6c32a5073c1289d7cf0f5",
+      "means": {
+        "v1": 0.2431611821617877,
+        "full": 0.21061270565923407,
+        "compact": 0.21061270565923407
+      },
+      "compact_minus_v1": [
+        -0.03254847650255363,
+        -0.0754240200757012,
+        0.005584570537054926
+      ],
+      "full_minus_v1": [
+        -0.03254847650255363,
+        -0.0754240200757012,
+        0.005584570537054926
+      ],
+      "compact_minus_full": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "recare_rat2rev_en": {
+      "queries": 113,
+      "documents": 91361,
+      "groups": 113,
+      "no_positive": 0,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 21,
+          "losses": 12,
+          "ties": 80,
+          "changed_top_tens": 113
+        },
+        "full_minus_v1": {
+          "wins": 21,
+          "losses": 12,
+          "ties": 80,
+          "changed_top_tens": 113
+        },
+        "compact_minus_full": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 113,
+          "changed_top_tens": 0
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 113,
+          "means": {
+            "v1": 0.10059139779803146,
+            "full": 0.10320399462171483,
+            "compact": 0.10320399462171483
+          },
+          "compact_minus_v1": [
+            0.0026125968236833663
+          ],
+          "full_minus_v1": [
+            0.0026125968236833663
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "miss": {
+          "n": 0
+        },
+        "long": {
+          "n": 113,
+          "means": {
+            "v1": 0.10059139779803146,
+            "full": 0.10320399462171483,
+            "compact": 0.10320399462171483
+          },
+          "compact_minus_v1": [
+            0.0026125968236833663
+          ],
+          "full_minus_v1": [
+            0.0026125968236833663
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "train": {
+          "n": 0
+        },
+        "dev": {
+          "n": 0
+        },
+        "outside_train_and_dev": {
+          "n": 113,
+          "means": {
+            "v1": 0.10059139779803146,
+            "full": 0.10320399462171483,
+            "compact": 0.10320399462171483
+          },
+          "compact_minus_v1": [
+            0.0026125968236833663
+          ],
+          "full_minus_v1": [
+            0.0026125968236833663
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "recare_rat2rev_en",
+        "index": {
+          "manifest": "1634dc104dc1780abf35f8836d0ffa9349bea86a92f864266f2fbab50e1a006e",
+          "count": 91361,
+          "ids": "7762b7c59e79305365ae0ee86d07d98e9653d61b8389efd348781214266c979a",
+          "vectors": "836aa94262595d4acb5fb94c7169d6b15d51bea0da7a24249dd92218ead6dd81"
+        },
+        "files": {
+          "corpus-en/corpus.jsonl": "dea3c9a5b5986e4aacb3add4c91263a1c8639e337818ed49cc6d19c7b11a9827",
+          "queries-rat2rev-en/queries.jsonl": "727c50e779b096f829faf14f3abc7e71895ef696d1db0661f8ed653a81ccfaaa",
+          "qrels-rat2rev-en/test.jsonl": "c5215c8506c684bcbed81b5d04429db6fe7a83ba77ddfb1888cb57a607fdf485"
+        },
+        "questions": "4a4eb94fc43c3603459cd9c03897cf82eb4096c70448583e55587f0e9b8dfea6",
+        "q": [
+          "eeb4047840c78ccc8dc97b3f0393e45e87685b000d0f787b4196379e78367c46",
+          "4a0499cb1b3b9530851ae5257c87b9bb4ded5f893954fb900fbc26b9f72ec407",
+          "4a0499cb1b3b9530851ae5257c87b9bb4ded5f893954fb900fbc26b9f72ec407"
+        ],
+        "n": 113,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "f699bbb9e0f4a1cb38a1ac825b5420149d7fbcbcd7a2c07b9626700699cf4da4",
+      "paired": "961dfd38508c9b640f1c7e618b7c72bd075d6d5436d9a97e1a3e0d47bad88f38",
+      "means": {
+        "v1": 0.10059139779803143,
+        "full": 0.10320399462171483,
+        "compact": 0.10320399462171483
+      },
+      "compact_minus_v1": [
+        0.002612596823683394,
+        -0.0074255070143415145,
+        0.012159941248218106
+      ],
+      "full_minus_v1": [
+        0.002612596823683394,
+        -0.0074255070143415145,
+        0.012159941248218106
+      ],
+      "compact_minus_full": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "recare_rev2rev_en": {
+      "queries": 503,
+      "documents": 91361,
+      "groups": 503,
+      "no_positive": 0,
+      "diagnostic": {
+        "compact_minus_v1": {
+          "wins": 85,
+          "losses": 105,
+          "ties": 313,
+          "changed_top_tens": 497
+        },
+        "full_minus_v1": {
+          "wins": 85,
+          "losses": 104,
+          "ties": 314,
+          "changed_top_tens": 497
+        },
+        "compact_minus_full": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 502,
+          "changed_top_tens": 5
+        }
+      },
+      "cohorts": {
+        "hit": {
+          "n": 453,
+          "means": {
+            "v1": 0.12509760336977863,
+            "full": 0.12247456559706837,
+            "compact": 0.12244088454016
+          },
+          "compact_minus_v1": [
+            -0.002656718829618626
+          ],
+          "full_minus_v1": [
+            -0.0026230377727102516
+          ],
+          "compact_minus_full": [
+            -3.368105690837453e-05
+          ]
+        },
+        "miss": {
+          "n": 50,
+          "means": {
+            "v1": 0.04267692261668044,
+            "full": 0.03261894194204742,
+            "compact": 0.03261894194204742
+          },
+          "compact_minus_v1": [
+            -0.010057980674633024
+          ],
+          "full_minus_v1": [
+            -0.010057980674633024
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "long": {
+          "n": 480,
+          "means": {
+            "v1": 0.11942944383868943,
+            "full": 0.11634679095493597,
+            "compact": 0.11634679095493597
+          },
+          "compact_minus_v1": [
+            -0.0030826528837534645
+          ],
+          "full_minus_v1": [
+            -0.0030826528837534645
+          ],
+          "compact_minus_full": [
+            0.0
+          ]
+        },
+        "train": {
+          "n": 0
+        },
+        "dev": {
+          "n": 0
+        },
+        "outside_train_and_dev": {
+          "n": 503,
+          "means": {
+            "v1": 0.11690469275813865,
+            "full": 0.11354259505481976,
+            "compact": 0.1135122620154967
+          },
+          "compact_minus_v1": [
+            -0.0033924307426419498
+          ],
+          "full_minus_v1": [
+            -0.0033620977033188976
+          ],
+          "compact_minus_full": [
+            -3.0333039323052202e-05
+          ]
+        }
+      },
+      "checks": {
+        "sampled": 3,
+        "error": 0.0
+      },
+      "identity": {
+        "task": "recare_rev2rev_en",
+        "index": {
+          "manifest": "1634dc104dc1780abf35f8836d0ffa9349bea86a92f864266f2fbab50e1a006e",
+          "count": 91361,
+          "ids": "7762b7c59e79305365ae0ee86d07d98e9653d61b8389efd348781214266c979a",
+          "vectors": "836aa94262595d4acb5fb94c7169d6b15d51bea0da7a24249dd92218ead6dd81"
+        },
+        "files": {
+          "corpus-en/corpus.jsonl": "dea3c9a5b5986e4aacb3add4c91263a1c8639e337818ed49cc6d19c7b11a9827",
+          "queries-rev2rev-en/queries.jsonl": "5baf688c055612020150ee550d2cf2c05c850c1918190834da297931a7b122c8",
+          "qrels-rev2rev-en/test.jsonl": "21a4908238fdd57ce19d9e1ac5d7474cca18d2a52677d8727df2260ee0ec216b"
+        },
+        "questions": "1e91d34c3d1ea614f3107c834b27b39e0b18e9e57047f2223e484f3fa2d914ef",
+        "q": [
+          "89e959959b04b60662eb82e5272bfb69cd079167bff99b760fed0e865ff13b3e",
+          "b49c0e1cd233cc443282e1bed1c060535de64d90890c4626353307510976230e",
+          "5b2ec62efe6432b2dae88d147820606fc557224312ccf5178b646c6de8529e4f"
+        ],
+        "n": 503,
+        "sources": "a62228626956600701cf02c143d2ef69c9a242171aabe58ddd16ee6996238584"
+      },
+      "receipt": "91c75833753c26d094c445f3b9f9f47ac708af2e0496791843335bb2df35df78",
+      "paired": "66356c07a851ededb3df208b753894e0780f99587e7647b4bda256a54b0c5dbb",
+      "means": {
+        "v1": 0.11690469275813865,
+        "full": 0.11354259505481971,
+        "compact": 0.11351226201549666
+      },
+      "compact_minus_v1": [
+        -0.0033924307426419914,
+        -0.007507773220337292,
+        0.000685566525607314
+      ],
+      "full_minus_v1": [
+        -0.003362097703318939,
+        -0.007468329108812529,
+        0.000728563049186269
+      ],
+      "compact_minus_full": [
+        -3.0333039323052202e-05,
+        -9.09991179691211e-05,
+        0.0
+      ]
+    }
+  },
+  "private_digest": "ec2cdcd88fe36d8b40755d3ddf9ca8d014bb52912a99a73f5c9b52181558eed3",
+  "redaction": "fd06316e880e5ad366a1033fd260829ad65408a0492b39b4298208e3a565adb9"
+}

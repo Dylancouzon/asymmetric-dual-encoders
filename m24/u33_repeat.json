@@ -1,0 +1,239 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "ends": 0.8405957682892359,
+        "diagonal": 0.8434743739965211,
+        "second": 0.8431768330896728
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "ends": 0.7559402806634308,
+        "diagonal": 0.7581562445703734,
+        "second": 0.7578113550307912
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "ends": 0.6096207173333158,
+        "diagonal": 0.6117913701337354,
+        "second": 0.6127724655105293
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "ends": 0.5474459895153118,
+        "diagonal": 0.5514714191940506,
+        "second": 0.5515836273233914
+      }
+    }
+  },
+  "job": {
+    "script": "269ea2cfc5805dcc2d0ebaf31044adbc4b1e178803fc292379eb5cb5d30ecff6",
+    "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "u16": "2a3d151a8b56611209fc0c2c0438b36a56992c41a5d147a29b2fcde27e8082d6",
+    "data": "68bbd088e9bf1f8a667d2da0468bbfed40c7ac3e0beb1982cdf0a72a8eecffc0",
+    "raw": "de570fe3a50061cbadd8e517a205755af420cca872db8f4b9d383f6f8eb9c24e",
+    "seed": 20261216,
+    "passes": 32,
+    "n": 190116,
+    "groups": 47529,
+    "orders": [
+      "112efcc8017751062b9cc49b03aedbb00354dae68027270ecb73ba44b7066d4d",
+      "12bb4756c9b8caad1b5981b4162c728ab4b25265147abd340972bd48d4df7a6e",
+      "bc4840eb7d04535ce708b14d8db40fe8026c7556889b58181452ccb223200767",
+      "211784b461e77d0ee6fb30aa56beb413f51f8342dbc5a13dd6b0db1dfcd2c321",
+      "b3f1c643867f98f243c83b90700980a8fc3b1b9f8f95e490488834df72334e81",
+      "c821001a7be9eadd16d94fd844b6a043adf9e930f312ca381b815a6d6f62767d",
+      "f090d07af81ac8da4525eac3744095490c222838d316d4609efc00700c8394aa",
+      "f95da96813912a8178415dd8b0f7277cb5bb82068b07d893e44d4c070a55f19a",
+      "e36381f0e6a6e2533930111532009d7f2ed6f8f04c70c0a36dbccbe851eaab40",
+      "103ceafbc51ce7d03d9de462dd278e1e9feaf3db3c11a0228e7099001ddbbdb1",
+      "1db9e0e0af797bdf4a867fac3acdc43b2a24b9a5e9225524f064a5bd8e6062ad",
+      "9df0754660d631c85e8492ccd6a8cf87b15c50144c9445b77d0182217dd7c1e2",
+      "c9f502df965749c4da037498d4bddbda757f81672ea009f57f16b72b067453d4",
+      "3cd9dea94c30c070a08cef70ccc7077b26d72b0aa29d2646b4bbb2e2f9e5bdd0",
+      "72489089b667153940bfc25f709973a5175c0c8a924637efff62061613d5a1c1",
+      "18fafc58ad3c635869c16a64214ef8281db54cddf55e3bef9d0d47b75ba2fb9a",
+      "32ca50bc347bcf0b493a5f5d46f4dc008e6b25508679308eb213006890aa6610",
+      "3d79ed3a430183b4410461c592d6c0e3648dd7bb80fb1e9963b184bc3d7262fd",
+      "c45873c1c25cacbc012a8b80677f7d827a4096fe8eb41f9456f22f4e3257ee1e",
+      "a7c863003dc504f9dd4452bcdba17e8d0b6cfe6078100fe092dfb8add8ae634c",
+      "8007054837119dee6eb9151b9dc5b1220d4b11096a6dd46cedf8d3d4c03d4963",
+      "52639342d8a2c30841bbb95f2cd5ccd534dbc61a0473db048d95a913e5d343b6",
+      "ece99c6e64b57c5a6b5b39cdfdf15178137df73566303c0879b08e52ebb25033",
+      "708dff8adc3797d163df7fd92e7feb38066dbfcc0547a0c34cb32335cfc867a9",
+      "45a01675080808bbf507f951a9e1470c7b4357ddb9213d169fbb873d45019713",
+      "0cf7bb6f71e9a7a94405d4c015527f7c1ac3897376e3d5d9d7963bcb1873b442",
+      "a92eb54b88efcb7a3448fcafabb9825ba34b777364b814f76b121cf9567db89f",
+      "529338099c1b3ac9cd6e48ddf17793e93c39892c43814afb0bda9a09e89b695e",
+      "6c6231db05756f3620d88b7466ace5f3edbf51e8a3b91a4ef0c7e3a4157fb98b",
+      "b27518278f5d6c290f32a6c2e47f406a86ee31fc0adf7f2b3efa0940d8ae3e6a",
+      "14d5938fa00d34c2b0db8d856a4cadfa8012583092590af59fcbcf2279728903",
+      "8b8e61f2de562e38b7edab99e300638c867577886a1609f2d5c7e40963238c2a"
+    ],
+    "repeat": "39817751a38d90f4399ae4e62357aa0955dcbc625dd220577d68f6a20bf06cd0"
+  },
+  "worker": {
+    "job": "2b03e92c8ed049774fe55ee3c6f6cbeff3812615c281caad1a001c8d8305e5e9",
+    "torch": "2.8.0",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "shards": [
+      "ce7c6e4c4fdefe9c9eceeccd62680e1c6ac5a7213dc9a5d62129074ae2fbba2a",
+      "137d36b8bb032d635f0d8c3eb9d742628e6673d1fa741ff93844f1cc3110f373",
+      "0a605a0db30ded5a8a7b0cb2cd84013fcbfff864cf3ca2f4e9e47291fcbbe3b9",
+      "323d6c8c9bba1023aa2479d68941856867fc4c525e934787ef979c6b0f17a055",
+      "ef00011337344b5d61b073981fb6826fbb24c0633a2df224cb232a65789b9566",
+      "1f4500619d08504a287169539b73e172bae434de6f5e225f372668b246870523",
+      "98057905f5b618b6a869b0c2ee7913753b29b4f3428f78b11275ad3e7a7845ab",
+      "0975349992c67905e22e1271267f62867d3f3e62df48d10a95241ecaacc3324c",
+      "4f9c0fc230a8c8fcbd49719935932c424c8cbe114a31d27892af4db49d1caccf",
+      "82d297b7a462846e3b492c2a53a1255ae4e98b72869fc66f718b3b637a0f6842",
+      "da0d50d94462e80f7d255e11ac854f199910023ae5960c23259b00be620b6a35",
+      "8b1cc200971b0b987bdbc4bfe7e4654877d3f205742fb14195ddfabae43aca9c",
+      "cf1805f4100821d8412ca0b10183d1b6aaae718fd0faa0d260dd42e69f58c694",
+      "124fb2e25b12172b4706e06540e7014f4dcac6beebfc62afb972354325501c32",
+      "99fccf3d5c13a17310868d3dc411d24af916c8ef098858671e6d8069f5f41e3d",
+      "ec620c7f9c5be9190bb0aef42d0edc7a093d1642b567ecf726d27f84147ad8bd",
+      "6a2cdc6c8218b4d8f38247b8c1486e0329378c68c232e7217cd6ad5823144f8b",
+      "a2a4eaea1b80e8f011c6fa6a33e45821fb74c5488a56519d78f99500d882ee51",
+      "a91f531655a5eb62517c35f297a73d4d89130192096f9726061d7fece31ab785",
+      "1d2b44150f0be1096859d614c43957b4c2a34216fb189058aa6dfa7cbee7877b",
+      "6527080d150c94399af993819fbdb5235fcd3dcce2a4303f8a1af2fe151e40f8",
+      "d8f294cfd5fc3e464ab8243e3cd2dd87b935d9dcecf87e44cf365cac195d5b52",
+      "a641ae538041b4069728c72a4f8ebe052e650d8f82732c73ddbd4dbfccf3ab91",
+      "c8ec5ed1b9131a054a46a473aa582b7087962061f1d3e26f70dab1a06f65bbf3",
+      "32db253b6a7f157f876b614bef13fd05d22cd750ed862f7c76bf29426411fd5f",
+      "aa1b676f853b7acf249ef4627d1abd0c99dfdc1a61ba0a514ab151b89318e98d",
+      "b699b6f88a096c1b9a16cb48203d5a2c8aa34980dc87810b22b7a96a47b7de77",
+      "5e3a0e7b347eaa3980e509a50d1859ad435e4173366f570274b7debc73c69bf4",
+      "efbd3a4bf4eb7471c6021c9de6cc6357d60080635dc1bebfac9c1ed21a2e8f83",
+      "b81430ef4933308ad46126797001aaf4d71a0b00bae056303b337a7a60ce4515",
+      "4964b2af316a9ee8c0c766998b9f9efeff4f2fd677216bcbc3ff8fcfbe7bd46f",
+      "1e641dfa4bd22ee243736ca8ff3e7547d6d5d5314626ef68751c0987481c91d7"
+    ],
+    "agreement": 0.9999998807907104,
+    "out": "5e559e6667f80365ecd4a8f6885da7d3dd70141e4fbec19ab614002bb0c11a91",
+    "seconds": 873.3873908749956
+  },
+  "script": "39817751a38d90f4399ae4e62357aa0955dcbc625dd220577d68f6a20bf06cd0",
+  "u33": "665472225ed7433f0acda47a953f1dfca4678ab902017f5b9aa5153f9d01e8e6",
+  "artifacts": {
+    "second": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "af6a0650ac87f16a96c18f56948456f2d82d42996c434f3657b915dceed3e3e5"
+    }
+  },
+  "movement": {
+    "second": 0.23085668683052063
+  },
+  "frequency_max_relative": 0.00021821747596773022,
+  "changes": {
+    "diagonal minus ends": [
+      0.00282266302334654,
+      0.0015834685566256917,
+      0.0040873878829145276
+    ],
+    "diagonal minus v1": [
+      0.014005039573158552,
+      0.010814033613291881,
+      0.017321749031938803
+    ],
+    "second minus ends": [
+      0.0029353812882726106,
+      0.0017081514367861944,
+      0.00418383782506222
+    ],
+    "second minus v1": [
+      0.014117757838084628,
+      0.011021454308968946,
+      0.017368677492818133
+    ],
+    "second minus diagonal": [
+      0.00011271826492607076,
+      -0.0005832909129210727,
+      0.0008469054916615524
+    ]
+  },
+  "paired": "b6619c9d6f4329f531a9298e279527cd1232cb9786545ffdb96de9e67a0371fb"
+}

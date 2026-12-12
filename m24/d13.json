@@ -1,0 +1,158 @@
+{
+  "label": "Diagnostic only. Development. No deployable pair oracle.",
+  "script": "9a3e2e7bed3487e416dd563a029c92099fb0288ba9998c84ab3de21d2a076121",
+  "sources": {
+    "u42_replay": "31ea2c527d2fbc6cbe89c1acfc4515acf588b2f982e73151170af0b239f13f6f",
+    "u43": "4c014e7ee31c6d349da6b053c7cfb62cacc064e40a778487aa2ad223f5cef79e",
+    "u45": "02423ba950e9781582aaf0dc81365634ee7df05d366045cff246666b9538ef0e",
+    "d12": "4556224f5e8370afc93825fb6a0844897356e62e5a5c017a224cc152fd6aaf3d"
+  },
+  "tasks": {
+    "squad": {
+      "n": 10570,
+      "split": 4167,
+      "changes": {
+        "u42_replay public minus v1": {
+          "plain": 0.0,
+          "split": 0.007143467638708865
+        },
+        "u43 weighted minus public": {
+          "plain": 0.002223883556225974,
+          "split": 0.0020726010742190535
+        },
+        "u45 complete minus public": {
+          "plain": 0.005381618660457663,
+          "split": -0.00048289988818440245
+        },
+        "d12 public_exact minus public": {
+          "plain": 0.006449357488331646,
+          "split": 0.006119299001104808
+        },
+        "d12 public_approx minus public": {
+          "plain": 0.005217489801283014,
+          "split": 0.005227369994729133
+        },
+        "d12 joint_approx minus joint": {
+          "plain": 0.0024890209411990356,
+          "split": 0.002679124242087778
+        }
+      }
+    },
+    "esci": {
+      "n": 1024,
+      "split": 586,
+      "changes": {
+        "u42_replay public minus v1": {
+          "plain": 0.0,
+          "split": 0.0068014648978786925
+        },
+        "u43 weighted minus public": {
+          "plain": -0.002600295553710959,
+          "split": 0.0023862847464603213
+        },
+        "u45 complete minus public": {
+          "plain": -0.0021196300734197104,
+          "split": -0.00019996012624169418
+        },
+        "d12 public_exact minus public": {
+          "plain": 0.0006967187899187474,
+          "split": 0.005297521803952321
+        },
+        "d12 public_approx minus public": {
+          "plain": -0.0005939927684222432,
+          "split": 0.004418099446619335
+        },
+        "d12 joint_approx minus joint": {
+          "plain": -0.0012314280040378756,
+          "split": 0.002232003469444489
+        }
+      }
+    },
+    "physics": {
+      "n": 1039,
+      "split": 476,
+      "changes": {
+        "u42_replay public minus v1": {
+          "plain": 0.0,
+          "split": 0.009546367041559584
+        },
+        "u43 weighted minus public": {
+          "plain": 0.0037669074312327066,
+          "split": 0.005253865327188738
+        },
+        "u45 complete minus public": {
+          "plain": 0.004304337950290653,
+          "split": -0.004147448652546404
+        },
+        "d12 public_exact minus public": {
+          "plain": 0.008260356694854733,
+          "split": 0.010781690820241921
+        },
+        "d12 public_approx minus public": {
+          "plain": 0.0054758643098316495,
+          "split": 0.007733500768863322
+        },
+        "d12 joint_approx minus joint": {
+          "plain": 0.002688038981846412,
+          "split": 0.0023780214283622473
+        }
+      }
+    },
+    "programmers": {
+      "n": 876,
+      "split": 352,
+      "changes": {
+        "u42_replay public minus v1": {
+          "plain": 0.0,
+          "split": 0.013022693270971268
+        },
+        "u43 weighted minus public": {
+          "plain": 0.004525140091386231,
+          "split": -0.0007225282195782739
+        },
+        "u45 complete minus public": {
+          "plain": 7.909718611693643e-05,
+          "split": -0.006184580281247435
+        },
+        "d12 public_exact minus public": {
+          "plain": 0.010276667074841945,
+          "split": 0.009152566210692388
+        },
+        "d12 public_approx minus public": {
+          "plain": 0.0031655249763701755,
+          "split": 0.00493781511610043
+        },
+        "d12 joint_approx minus joint": {
+          "plain": 0.003034327924884354,
+          "split": 0.0021696581788644446
+        }
+      }
+    }
+  },
+  "changes": {
+    "u42_replay public minus v1": {
+      "plain": 0.0,
+      "split": 0.009128498212279602
+    },
+    "u43 weighted minus public": {
+      "plain": 0.001978908881283488,
+      "split": 0.0022475557320724595
+    },
+    "u45 complete minus public": {
+      "plain": 0.0019113559308613854,
+      "split": -0.002753722237054984
+    },
+    "d12 public_exact minus public": {
+      "plain": 0.006420775011986768,
+      "split": 0.00783776945899786
+    },
+    "d12 public_approx minus public": {
+      "plain": 0.003316221579765649,
+      "split": 0.005579196331578055
+    },
+    "d12 joint_approx minus joint": {
+      "plain": 0.0017449899609729815,
+      "split": 0.00236470182968974
+    }
+  }
+}

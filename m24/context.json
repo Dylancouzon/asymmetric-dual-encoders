@@ -1,0 +1,186 @@
+{
+  "status": "exploratory, four known-test sets, exact nDCG@10",
+  "helper_sha": "bc89c607b91c7e8aeef39b2cbe450400702f12475b7a2507033dae0bbc2ce4bb",
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "baseline_sha": "75a38ec3b49bea005f92fd5dd25b0e5078038d95394a9545a978d20f2577c824",
+  "cache": {
+    "work/enc/e8-six-scifact-q-fp16-e2db70d9814a": [
+      "417cef8d5c67fb24623e9dd90f3b6d85f5edb81e569208e35fda3d3e7c0b660c",
+      "1ffc1eb5c01c2c31ec2865147fc20df4a1b38aaac9d80408254562e6c9317321"
+    ],
+    "work/enc/e8-six-scifact-docs-fp16-4c2362829d4c": [
+      "b1b4849501fb85c526c4b3b0bea59aefbb956ba710d5bc287e777893cc0da095",
+      "e6b144d9f7909669bda3a81014026d60a050147cfa176b2d808a1dd1dc3929b1"
+    ],
+    "work/enc/e8-six-nfcorpus-q-fp16-ffe900f9891e": [
+      "e2eccf191fdd19a5d14bd7d3f702780fd7a83a1b949d2341282414e310ac5c42",
+      "b8b16c896199eb6d3b2dcd24116062745defb0e796bc1f26e5361935b2f297e0"
+    ],
+    "work/enc/e8-six-nfcorpus-docs-fp16-6d2862ddd521": [
+      "4ebff48a71a6bc034de22049bac65dbcdf4e7b42f853ff732157052807581d37",
+      "25f1ee1a8e30f8708719797bcbc9500d425b28ad97f7d605c956b5fe3b3b1494"
+    ],
+    "work/enc/e8-six-scidocs-q-fp16-bd21a5090644": [
+      "e3a72309de0c1a7ecadf9d63be56614eb015649064b0b256ebf37c6e35c48581",
+      "d44cdb090ab5129f561b461e5839808553243662ef78d13c3d4e121d8303c2c7"
+    ],
+    "work/enc/e8-six-scidocs-docs-fp16-bfd278adbb21": [
+      "ad7dd24ee5569b32af066266e45d3b65b6e4563fc76bc4b4dc401348cf1383f4",
+      "a1d96a065fafa1f635128bfbd0d1539dac576166031d1fb10213a63c30adcd83"
+    ],
+    "work/enc/e8-six-arguana-q-fp16-9c80ca090028": [
+      "3aff216fbe22ba901d255b84161b462186bcb99a67f683c6cfc748293034c00d",
+      "d4b6d86976f6e848f761d75d5ddf126b22c319177641cbbc76ab54ed284f257d"
+    ],
+    "work/enc/e8-six-arguana-docs-fp16-a0d5998685e7": [
+      "91f18457f2a0de1e043884f7adf73f9b5050073c5fc80e5525520337491f455c",
+      "325c4b2639cc1bdaabd9ae41d437add2ea01f29b48223fb59b3ab3a4c05dfe84"
+    ]
+  },
+  "sets": {
+    "scifact": {
+      "n": 300,
+      "ndcg": {
+        "zero": 0.6096943021470217,
+        "cosine_unigram": 0.5990420239140813,
+        "cosine_left_token": 0.5987628295039201,
+        "cosine_query_context": 0.5987439778638138,
+        "v1_centered_left_token": 0.6101491881560774,
+        "v1_centered_query_context": 0.609501239365638
+      },
+      "cosine": {
+        "cosine_unigram": 0.7777425050735474,
+        "cosine_left_token": 0.7778873443603516,
+        "cosine_query_context": 0.7778965830802917,
+        "v1_centered_left_token": 0.7602710723876953,
+        "v1_centered_query_context": 0.7615149617195129
+      }
+    },
+    "nfcorpus": {
+      "n": 323,
+      "ndcg": {
+        "zero": 0.31262710079488687,
+        "cosine_unigram": 0.30446273281948516,
+        "cosine_left_token": 0.3058637176531384,
+        "cosine_query_context": 0.3044710606545318,
+        "v1_centered_left_token": 0.3128650281096814,
+        "v1_centered_query_context": 0.3122089384039385
+      },
+      "cosine": {
+        "cosine_unigram": 0.7673407196998596,
+        "cosine_left_token": 0.7676435112953186,
+        "cosine_query_context": 0.7670050263404846,
+        "v1_centered_left_token": 0.7476129531860352,
+        "v1_centered_query_context": 0.7392734289169312
+      }
+    },
+    "scidocs": {
+      "n": 1000,
+      "ndcg": {
+        "zero": 0.16775362105903857,
+        "cosine_unigram": 0.16557831594664832,
+        "cosine_left_token": 0.16616150314660624,
+        "cosine_query_context": 0.16587053561511217,
+        "v1_centered_left_token": 0.1679647371189989,
+        "v1_centered_query_context": 0.16793376467243654
+      },
+      "cosine": {
+        "cosine_unigram": 0.7721501588821411,
+        "cosine_left_token": 0.772445797920227,
+        "cosine_query_context": 0.7725500464439392,
+        "v1_centered_left_token": 0.7606226205825806,
+        "v1_centered_query_context": 0.7607778310775757
+      }
+    },
+    "arguana": {
+      "n": 1406,
+      "ndcg": {
+        "zero": 0.5918052057569367,
+        "cosine_unigram": 0.6024432371771952,
+        "cosine_left_token": 0.6020876308417492,
+        "cosine_query_context": 0.6016832001304658,
+        "v1_centered_left_token": 0.5924350078788873,
+        "v1_centered_query_context": 0.5956598890366991
+      },
+      "cosine": {
+        "cosine_unigram": 0.8128865361213684,
+        "cosine_left_token": 0.8132909536361694,
+        "cosine_query_context": 0.8134590983390808,
+        "v1_centered_left_token": 0.7987360954284668,
+        "v1_centered_query_context": 0.8018642663955688
+      }
+    }
+  },
+  "training": {
+    "n": 50000,
+    "seed": 20261211,
+    "texts": "79bb2fd06ab6c1cf74488733f7c41e5a17928c9ad848d16b23bf256fdf53c157",
+    "cache": "work/enc/trainq-349777-fp16-3f56966d805c"
+  },
+  "metadata": {
+    "fit_rows": 47952,
+    "heldout_rows": 2048,
+    "mean_heldout_teacher_cosine": {
+      "zero_v1": 0.8255358338356018,
+      "cosine_unigram": 0.8665722012519836,
+      "cosine_left_token": 0.8674674034118652,
+      "cosine_query_context": 0.8674564361572266,
+      "v1_centered_left_token": 0.8270018100738525,
+      "v1_centered_query_context": 0.8273808360099792
+    },
+    "context_entries": {
+      "cosine_left_token": 23331,
+      "cosine_query_context": 12933,
+      "v1_centered_left_token": 23331,
+      "v1_centered_query_context": 12933
+    },
+    "context_sidecar_packed_bytes_uint32_key_fp16_value": {
+      "cosine_left_token": 139986,
+      "cosine_query_context": 77598,
+      "v1_centered_left_token": 139986,
+      "v1_centered_query_context": 77598
+    },
+    "unigram_sidecar_packed_bytes_fp32": 122088,
+    "followup_after_first_exploratory_run": [
+      "v1_centered_left_token",
+      "v1_centered_query_context"
+    ],
+    "fit_and_holdout_seconds": 9.9855479169928,
+    "pre_eval_peak_rss_mac_bytes": 1535475712
+  },
+  "script_sha": "a0acdc89d2b9d37b267e2b19f2bbfe32c8ed68da766469ef28f134252043299c",
+  "mean": {
+    "zero": 0.42047005743947097,
+    "cosine_unigram": 0.4178815774643525,
+    "cosine_left_token": 0.41821892028635343,
+    "cosine_query_context": 0.41769219356598086,
+    "v1_centered_left_token": 0.42085349031591124,
+    "v1_centered_query_context": 0.421325957869678
+  },
+  "delta_CI95_vs_zero": {
+    "zero": [
+      0.0,
+      0.0
+    ],
+    "cosine_unigram": [
+      -0.006112943491909561,
+      0.0007686409496837482
+    ],
+    "cosine_left_token": [
+      -0.005747287230749308,
+      0.0010376074102672378
+    ],
+    "cosine_query_context": [
+      -0.006331867963600303,
+      0.0006228644631460747
+    ],
+    "v1_centered_left_token": [
+      -0.0004926127684138574,
+      0.001345694742813643
+    ],
+    "v1_centered_query_context": [
+      -0.00034183295498647746,
+      0.0020234486499238072
+    ]
+  }
+}

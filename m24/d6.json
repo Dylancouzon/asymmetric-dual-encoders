@@ -1,0 +1,163 @@
+{
+  "label": "Diagnostic only. Deliberately uses evaluation vocabulary. Cannot ship or train.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "union": 0.8338361856813137,
+        "ideal": 0.8390906503068194,
+        "union_rules": 0.8396280825398507,
+        "ideal_rules": 0.844515845038619
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "union": 0.7547580446668367,
+        "ideal": 0.7583345565420381,
+        "union_rules": 0.7548238198948588,
+        "ideal_rules": 0.7589841589002355
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "union": 0.6054560735433068,
+        "ideal": 0.6103278846620135,
+        "union_rules": 0.6088968221057562,
+        "ideal_rules": 0.6128272669587621
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "union": 0.5426396330885467,
+        "ideal": 0.5502518960261861,
+        "union_rules": 0.5455751042655738,
+        "ideal_rules": 0.5514391595627602
+      }
+    }
+  },
+  "parent": "2a3d151a8b56611209fc0c2c0438b36a56992c41a5d147a29b2fcde27e8082d6",
+  "probe": {
+    "script": "078d3de1ee0c953c74147a9601bfda8b6239f7d9e9d3d3b07dd7722476b7857e",
+    "n": 1439,
+    "texts": {
+      "squad": "80adaa9ca9bffca27d16c63943112de4d2291cc4de030669260f6a32ad43b127",
+      "esci": "b5ea3f344d5fcfdb2799a6d1e9d18361dcc340460008721b5241d490817f18b1",
+      "physics": "97b91b017a01f45c94a99d79f9b79710c72359b05d0f96c1a99316aa1ae3013f",
+      "programmers": "a4cab441cdca71b2d8fdf3e818ddf3755741f54059b8a051a389600b4aed0839"
+    },
+    "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "code": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "keys": "ee6936576ad89d0492530120a64cf044bdd51d306374a614e71020528cb80242",
+    "v": "c62654712665c15615892bd6120f9ede507ba30f706c2af415f8f978b80ae799",
+    "torch": "2.8.0",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: "
+  },
+  "coverage": {
+    "squad": 1681,
+    "esci": 88,
+    "physics": 155,
+    "programmers": 112
+  },
+  "diagnostic_files": {
+    "tokenizer.json": "5bc55b177ec197b29884e9416e477b83ac2fd92b65c5a5bdba9adf182505ffb1",
+    "model.safetensors": "a1836fef0c4228f42aa65af624fd2aec17fa14d27d1b1f19f2ba163f32244eab"
+  },
+  "changes": {
+    "ideal minus v1": [
+      0.012282934483752762,
+      0.009735583963953838,
+      0.014974878173170168
+    ],
+    "ideal_rules minus v1": [
+      0.014723295214582665,
+      0.011506432555809758,
+      0.018036903307474376
+    ],
+    "ideal minus union": [
+      0.005328762639263301,
+      0.0038661250831363587,
+      0.006898936284582614
+    ],
+    "ideal_rules minus union_rules": [
+      0.004710650413584332,
+      0.003377010836753271,
+      0.006151816934543159
+    ]
+  },
+  "paired": "10deb61c237ed2d4b6c7f2e9c2f2659fcfcbe44d12307a365a2c02183498e532"
+}

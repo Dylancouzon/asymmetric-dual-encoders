@@ -1,0 +1,383 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "transpose": 0.7696946404512283,
+        "transpose_fix": 0.807215322854729,
+        "delete": 0.7801592624057019,
+        "delete_fix": 0.7800886904714259,
+        "join": 0.7910533566337672,
+        "join_fix": 0.8032417869390431,
+        "front_v1": 0.30416560518867103,
+        "front": 0.3171557720055743,
+        "front_wide": 0.5500516337993191,
+        "front_span": 0.3248804782995776,
+        "front_blend": 0.34773756939339506,
+        "back_v1": 0.30416560518867103,
+        "back": 0.3171557720055743,
+        "back_wide": 0.48664259034037965,
+        "back_span": 0.020264219192522005,
+        "back_blend": 0.09985097888233363,
+        "signature_v1": 0.03954563876271753,
+        "signature": 0.0475543723742185,
+        "signature_wide": 0.12963306330134394,
+        "signature_span": 0.0018733020316221605,
+        "signature_blend": 0.009017530059559646
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "transpose": 0.5984121897410948,
+        "transpose_fix": 0.6947671768427511,
+        "delete": 0.6316017691480561,
+        "delete_fix": 0.6329187501424325,
+        "join": 0.6848854992215636,
+        "join_fix": 0.719707952990523,
+        "front_v1": 0.11554386245474983,
+        "front": 0.20651380365073307,
+        "front_wide": 0.5103003123631196,
+        "front_span": 0.3196058086562177,
+        "front_blend": 0.29932864651584407,
+        "back_v1": 0.11554386245474983,
+        "back": 0.20651380365073307,
+        "back_wide": 0.3872697570635483,
+        "back_span": 0.0025902056723098353,
+        "back_blend": 0.023190056455319782,
+        "signature_v1": 0.0934792765005446,
+        "signature": 0.1023348116120721,
+        "signature_wide": 0.27080782725359875,
+        "signature_span": 0.000799792587026916,
+        "signature_blend": 0.015751237693893583
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "transpose": 0.5396119911808039,
+        "transpose_fix": 0.5873006226125237,
+        "delete": 0.5557509106114237,
+        "delete_fix": 0.5554784512150168,
+        "join": 0.5701935168380189,
+        "join_fix": 0.58476790795318,
+        "front_v1": 0.2978298453387407,
+        "front": 0.3360271893649148,
+        "front_wide": 0.4578122607000371,
+        "front_span": 0.29659717438768324,
+        "front_blend": 0.3199829363943811,
+        "back_v1": 0.2978298453387407,
+        "back": 0.3360271893649148,
+        "back_wide": 0.4025664886755941,
+        "back_span": 0.03393193932577189,
+        "back_blend": 0.09449628312750043,
+        "signature_v1": 0.1414367135547423,
+        "signature": 0.13105264002266176,
+        "signature_wide": 0.18511352468826067,
+        "signature_span": 0.0008502767787588453,
+        "signature_blend": 0.024357329300474757
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "transpose": 0.46745218531315746,
+        "transpose_fix": 0.517737520476659,
+        "delete": 0.47830364785366336,
+        "delete_fix": 0.477661820690053,
+        "join": 0.48725382745889906,
+        "join_fix": 0.5007569134295927,
+        "front_v1": 0.16172903316205478,
+        "front": 0.16395095982377694,
+        "front_wide": 0.27831075078299966,
+        "front_span": 0.29732164611501183,
+        "front_blend": 0.27465141731246817,
+        "back_v1": 0.16172903316205478,
+        "back": 0.16395095982377694,
+        "back_wide": 0.20634779044618176,
+        "back_span": 0.029411802895912557,
+        "back_blend": 0.040295351822459004,
+        "signature_v1": 0.011754961570543222,
+        "signature": 0.009260943847176007,
+        "signature_wide": 0.020260168458614395,
+        "signature_span": 0.000826490367026456,
+        "signature_blend": 0.0033577497876563765
+      }
+    }
+  },
+  "source": "63ec5ac40e998b3182f61c5ee31b9698e81f7683178dce0c932884bad9f7b395",
+  "g7": "afc45d643db1a0764c044ccb15f4c70ec1227f7b2dd41e4b89b361cdb8be17c1",
+  "g8": "ab04652a6ee3b835eef5a18812816221f791025f7b2d1bc629d7da85aa37fe98",
+  "cpp": "8c63eb4451d22f3b4c8d73dd9fae29d53ead26a41c97044cf06d85bcd4da62c6",
+  "library": "8f1743882ace0846b90bb53d5ae4bf805287a87dffeeed5b9dee0ae7c1779956",
+  "flags": [
+    "clang++",
+    "-O3",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-ffp-contract=off",
+    "-dynamiclib"
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+  "cases": {
+    "squad": {
+      "transpose": {
+        "n": 10570,
+        "changed": 10569,
+        "active": 5724,
+        "digest": "62375e286f6aff7b5c9df8a11b30967d93baf51298d265a30bb485c7447413eb"
+      },
+      "delete": {
+        "n": 10570,
+        "changed": 10569,
+        "active": 263,
+        "digest": "4a997e82ae1b446c8412b983fa0950ee1c85ef2c04d1cac2eed79cee20a8f194"
+      },
+      "join": {
+        "n": 10570,
+        "changed": 10570,
+        "active": 3511,
+        "digest": "de12d3a1ed90b624002bbebfd8e14b9bfdafe2944668690fc275d400cc8eea04"
+      },
+      "front": {
+        "n": 10570,
+        "changed": 10570,
+        "active": 10570,
+        "digest": "f57a4816a0203dea28562ee30f8345b1ce76344ff95266456f371a345e62f91c"
+      },
+      "back": {
+        "n": 10570,
+        "changed": 10570,
+        "active": 10570,
+        "digest": "f1274ff4398f245d9ab13dcfe0f93a9dd0e985a54b569836ded6f065bf845fb4"
+      },
+      "signature": {
+        "n": 10570,
+        "changed": 10570,
+        "active": 10570,
+        "digest": "9962c6ec6c28ab0b0d179825f3fe5407bf0e29284107f9543eb43147a79d5af2"
+      }
+    },
+    "esci": {
+      "transpose": {
+        "n": 1024,
+        "changed": 1009,
+        "active": 674,
+        "digest": "145693049949120991eafcdd8dc1c8acfb29f38c9a786b8873284e2aa8febf3e"
+      },
+      "delete": {
+        "n": 1024,
+        "changed": 1009,
+        "active": 73,
+        "digest": "1e60337f1936176beb0437419bb43b8ff971a6259787d04c175c36f9a872d5ac"
+      },
+      "join": {
+        "n": 1024,
+        "changed": 966,
+        "active": 531,
+        "digest": "94e68f85c39b45233a985b9a366ea83eab35e43a6efb3cb357634c9471fbc6b0"
+      },
+      "front": {
+        "n": 1024,
+        "changed": 1024,
+        "active": 1024,
+        "digest": "795a6d03a386d485a458140b32807e383b345a1a44773050cc60f4ded7fd839d"
+      },
+      "back": {
+        "n": 1024,
+        "changed": 1024,
+        "active": 1024,
+        "digest": "8210a5f0a9bd44506bb26bf802b4323d9b4ce872a45139f3b08f6a50af13c758"
+      },
+      "signature": {
+        "n": 1024,
+        "changed": 1024,
+        "active": 1024,
+        "digest": "aede75ee46424b31859ce2ff4361cbc904f8fc664fcec37fb91f42aca4223fa0"
+      }
+    },
+    "physics": {
+      "transpose": {
+        "n": 1039,
+        "changed": 1039,
+        "active": 662,
+        "digest": "bb59eda348c1ebe99d0c32fd2df4b98c9f06b7250a0ae5ab22ac81c30336bfce"
+      },
+      "delete": {
+        "n": 1039,
+        "changed": 1039,
+        "active": 33,
+        "digest": "dbdb73fb6bdd6e9129173516303b7c0ca0f8541aae7f95586b62fc6968683bd5"
+      },
+      "join": {
+        "n": 1039,
+        "changed": 1038,
+        "active": 440,
+        "digest": "ada1dc7675bee5490cd76f75e5f35f8a8fbf532640a8f24ff3dad9bdd7eb9eca"
+      },
+      "front": {
+        "n": 1039,
+        "changed": 1039,
+        "active": 1039,
+        "digest": "7d693226e536c24f0d629560a5b81998538e5a0776914e98d308ab9fb98ae549"
+      },
+      "back": {
+        "n": 1039,
+        "changed": 1039,
+        "active": 1039,
+        "digest": "1b039fad9f507337f13e521a5eb0e0b3e4fda0ebc34685550098b897a0426330"
+      },
+      "signature": {
+        "n": 1039,
+        "changed": 1039,
+        "active": 1039,
+        "digest": "f0fdac769c42771869973e56a68cfe3dafb0c9e04a7fddb3b38826d35d85192f"
+      }
+    },
+    "programmers": {
+      "transpose": {
+        "n": 876,
+        "changed": 876,
+        "active": 550,
+        "digest": "b7bd2fe2af33002ee88fb9307b86ba3dd0e934343502e63a2078e5759a5a45aa"
+      },
+      "delete": {
+        "n": 876,
+        "changed": 876,
+        "active": 33,
+        "digest": "3df08b13fa49ebafcd8f48706edc6db6a9b1e0abb6a2ed2f67fc6e094cd8bb26"
+      },
+      "join": {
+        "n": 876,
+        "changed": 875,
+        "active": 353,
+        "digest": "131593790b894943ce6b09cf5391628ac953e1ec8d41dc38415fab6a4ed258f1"
+      },
+      "front": {
+        "n": 876,
+        "changed": 876,
+        "active": 876,
+        "digest": "c05108dc2aabf0db1e1096aa9d31c224e05134d2522c4c6db270882fd3dd3183"
+      },
+      "back": {
+        "n": 876,
+        "changed": 876,
+        "active": 876,
+        "digest": "ba57cb799c9ea078e9b19948a2cf3efe93468b944c3353879796eba1d4f93f11"
+      },
+      "signature": {
+        "n": 876,
+        "changed": 876,
+        "active": 876,
+        "digest": "b198d2bf5efd21e44eec4e6733181c14e41bb66cb97623d2f6490cb7e8353510"
+      }
+    }
+  },
+  "changes": {
+    "transpose_fix minus transpose": [
+      0.05796240902509456,
+      0.052669292961214316,
+      0.06340228456415488
+    ],
+    "delete_fix minus delete": [
+      8.303062502077835e-05,
+      -0.0008192931035200969,
+      0.0010402744448438342
+    ],
+    "join_fix minus join": [
+      0.018772090290022497,
+      0.015820133623251947,
+      0.021985345570801187
+    ],
+    "front_wide minus front": [
+      0.1932068082001188,
+      0.1837224934923626,
+      0.20325985845208377
+    ],
+    "front_span minus front": [
+      0.05368934565337283,
+      0.04058237343219972,
+      0.06711572996365657
+    ],
+    "front_blend minus front": [
+      0.05451321119277229,
+      0.04459532727162902,
+      0.06482784234487811
+    ],
+    "back_wide minus back": [
+      0.11479472542017609,
+      0.10608097778775709,
+      0.12372206498923713
+    ],
+    "back_span minus back": [
+      -0.23436238943961973,
+      -0.24758561815138086,
+      -0.22104102541994158
+    ],
+    "back_blend minus back": [
+      -0.19145376363934677,
+      -0.2013647299167075,
+      -0.18175289130091013
+    ],
+    "signature_wide minus signature": [
+      0.0789029539614224,
+      0.07275591179922855,
+      0.08502647641152779
+    ],
+    "signature_span minus signature": [
+      -0.07146322652292339,
+      -0.07834864174872652,
+      -0.06468396943171252
+    ],
+    "signature_blend minus signature": [
+      -0.05942973025363591,
+      -0.06497803611689477,
+      -0.05393580566716731
+    ],
+    "front minus front_v1": [
+      0.03609484467519569,
+      0.02933268376358802,
+      0.04281821007306051
+    ],
+    "back minus back_v1": [
+      0.03609484467519569,
+      0.02933268376358802,
+      0.04281821007306051
+    ],
+    "signature minus signature_v1": [
+      0.0009965443668951681,
+      -0.0021198821107085487,
+      0.004136514654642607
+    ]
+  },
+  "paired": "5b7d6cc758ed0de0b48d8770d501552dfa234a2d223ee755293b465f909304e1"
+}

@@ -1,0 +1,28 @@
+{
+  "code": "60bf6e9372c51733cad378d4c08d53c3ff7f5411",
+  "package_file": "7d5baddda3e49a0812685f4c476c696477a26f5aa6de98280c088ab39b7b4065",
+  "python": "3.12.13",
+  "cpu": "Apple M5 Pro",
+  "numpy": "2.5.2",
+  "ort": "1.29.0",
+  "script": "d3c43b3c1bf7b98b44b3e5c23333583f13ca1e4a4569340294c0a316faea2c87",
+  "fast_path": "81a76f973f867215b5ffffe0a52da748a81876ac4dbed382abefe3f3ec4fe5c5",
+  "n": 648,
+  "checks": 4110,
+  "rounds": 7,
+  "batch_size": 1,
+  "implementation": "OnnxTextEmbedding",
+  "parity": {
+    "released": {
+      "single_max_abs": 6.034970283508301e-07,
+      "batch_max_abs": 6.034970283508301e-07
+    }
+  },
+  "microseconds": {
+    "released": {
+      "p50": 43.084,
+      "p95": 58.51025,
+      "p99": 68.69394999999999
+    }
+  }
+}

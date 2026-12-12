@@ -1,0 +1,143 @@
+{
+  "status": "exploratory teacher-assisted diagnostic, unavailable in serving",
+  "script_sha": "f22bef8d261d59b6be00ed4fdc2114cf1a6583ddbcf32e6dbbb9ec25a8939a07",
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "baseline_sha": "75a38ec3b49bea005f92fd5dd25b0e5078038d95394a9545a978d20f2577c824",
+  "cache": {
+    "work/enc/e8-six-scifact-q-fp16-e2db70d9814a": [
+      "417cef8d5c67fb24623e9dd90f3b6d85f5edb81e569208e35fda3d3e7c0b660c",
+      "1ffc1eb5c01c2c31ec2865147fc20df4a1b38aaac9d80408254562e6c9317321"
+    ],
+    "work/enc/e8-six-scifact-docs-fp16-4c2362829d4c": [
+      "b1b4849501fb85c526c4b3b0bea59aefbb956ba710d5bc287e777893cc0da095",
+      "e6b144d9f7909669bda3a81014026d60a050147cfa176b2d808a1dd1dc3929b1"
+    ],
+    "work/enc/e8-six-nfcorpus-q-fp16-ffe900f9891e": [
+      "e2eccf191fdd19a5d14bd7d3f702780fd7a83a1b949d2341282414e310ac5c42",
+      "b8b16c896199eb6d3b2dcd24116062745defb0e796bc1f26e5361935b2f297e0"
+    ],
+    "work/enc/e8-six-nfcorpus-docs-fp16-6d2862ddd521": [
+      "4ebff48a71a6bc034de22049bac65dbcdf4e7b42f853ff732157052807581d37",
+      "25f1ee1a8e30f8708719797bcbc9500d425b28ad97f7d605c956b5fe3b3b1494"
+    ],
+    "work/enc/e8-six-scidocs-q-fp16-bd21a5090644": [
+      "e3a72309de0c1a7ecadf9d63be56614eb015649064b0b256ebf37c6e35c48581",
+      "d44cdb090ab5129f561b461e5839808553243662ef78d13c3d4e121d8303c2c7"
+    ],
+    "work/enc/e8-six-scidocs-docs-fp16-bfd278adbb21": [
+      "ad7dd24ee5569b32af066266e45d3b65b6e4563fc76bc4b4dc401348cf1383f4",
+      "a1d96a065fafa1f635128bfbd0d1539dac576166031d1fb10213a63c30adcd83"
+    ],
+    "work/enc/e8-six-arguana-q-fp16-9c80ca090028": [
+      "3aff216fbe22ba901d255b84161b462186bcb99a67f683c6cfc748293034c00d",
+      "d4b6d86976f6e848f761d75d5ddf126b22c319177641cbbc76ab54ed284f257d"
+    ],
+    "work/enc/e8-six-arguana-docs-fp16-a0d5998685e7": [
+      "91f18457f2a0de1e043884f7adf73f9b5050073c5fc80e5525520337491f455c",
+      "325c4b2639cc1bdaabd9ae41d437add2ea01f29b48223fb59b3ab3a4c05dfe84"
+    ]
+  },
+  "sets": {
+    "scifact": {
+      "n": 300,
+      "mean_cosine": {
+        "zero": 0.7602492570877075,
+        "specials_only": 0.762893795967102,
+        "one_change": 0.7732919454574585,
+        "one_pass": 0.797012209892273,
+        "continuous": 0.8114114999771118
+      },
+      "ndcg": {
+        "zero": 0.6096943021470217,
+        "specials_only": 0.606235352935563,
+        "one_change": 0.6159766231699444,
+        "one_pass": 0.6177891242579142,
+        "continuous": 0.6294854936846354
+      },
+      "teacher": 0.7799983151923005
+    },
+    "nfcorpus": {
+      "n": 323,
+      "mean_cosine": {
+        "zero": 0.7475026249885559,
+        "specials_only": 0.7591224312782288,
+        "one_change": 0.7627953290939331,
+        "one_pass": 0.7693336606025696,
+        "continuous": 0.7851253151893616
+      },
+      "ndcg": {
+        "zero": 0.31262710079488687,
+        "specials_only": 0.31099288642613127,
+        "one_change": 0.309547458093304,
+        "one_pass": 0.30722036622869525,
+        "continuous": 0.3090670720781902
+      },
+      "teacher": 0.41335045631839173
+    },
+    "scidocs": {
+      "n": 1000,
+      "mean_cosine": {
+        "zero": 0.7604365348815918,
+        "specials_only": 0.7655546069145203,
+        "one_change": 0.772982120513916,
+        "one_pass": 0.7847616076469421,
+        "continuous": 0.799182116985321
+      },
+      "ndcg": {
+        "zero": 0.16775362105903857,
+        "specials_only": 0.16807995226182065,
+        "one_change": 0.17165497325506016,
+        "one_pass": 0.16915104442961262,
+        "continuous": 0.17480459042976082
+      },
+      "teacher": 0.23956756711748947
+    },
+    "arguana": {
+      "n": 1406,
+      "mean_cosine": {
+        "zero": 0.7980420589447021,
+        "specials_only": 0.7985160946846008,
+        "one_change": 0.8116466403007507,
+        "one_pass": 0.8820022940635681,
+        "continuous": 0.9107179641723633
+      },
+      "ndcg": {
+        "zero": 0.5918052057569367,
+        "specials_only": 0.5917365728035008,
+        "one_change": 0.6004770808544369,
+        "one_pass": 0.643557006566067,
+        "continuous": 0.6523830130275631
+      },
+      "teacher": 0.6372488383832412
+    }
+  },
+  "mean": {
+    "zero": 0.42047005743947097,
+    "specials_only": 0.41926119110675386,
+    "one_change": 0.4244140338431863,
+    "one_pass": 0.4344293853705723,
+    "continuous": 0.4414350423050374
+  },
+  "delta_CI95_vs_zero": {
+    "zero": [
+      0.0,
+      0.0
+    ],
+    "specials_only": [
+      -0.0028126633893678977,
+      0.0003048197875535351
+    ],
+    "one_change": [
+      -0.001493601755864098,
+      0.009327376292103914
+    ],
+    "one_pass": [
+      0.00815716563263228,
+      0.019864630381446792
+    ],
+    "continuous": [
+      0.014331438941727332,
+      0.027581037515070322
+    ]
+  }
+}

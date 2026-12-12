@@ -1,0 +1,134 @@
+{
+  "build": {
+    "parent": "e7f6b502b6b31d651c4d70408931a27d6ef1e54bc0d7c3e77bec15bd2c213b14",
+    "cpp": "32a8201c11170af93b3839ee14286bedf541b0633831c0229545e053929b3dc4",
+    "lib": "3f3827a5942f06ca9b5f321dd5d3785052d09605d567011692c9c9d37a7589b0",
+    "flags": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-dynamiclib"
+    ]
+  },
+  "sources": {
+    "wide_cost.py": "90289f4e3957bb7c323f18b48c2d746517905a351b3b00afeece5044fc37ea92",
+    "row_slots.json": "988fca1be1a3c50770f469fb79ad1cc849dd6f2a0edd654261d88924a157d1cb",
+    "row_io.py": "4dc0462357a42e7012a16da3e958bfe218660fd881066b8fa417725a83b79b01",
+    "row_test.py": "d3c4e8b78c508ae72513e8c4a1e25824059ae6c09e484b450b92adf7fa932a88",
+    "long_input.py": "ba7a7ec2f10d02f699d86026f385299fb3a05d648365db113647c1f8a81dc33e",
+    "long_docs.py": "b439de1e862ba47363f0580b5c8f83f9a68daaaf099b43cfa31d59a2ff51c183",
+    "fastzero_timing.py": "f5643590354c683cb70d265e624259eb781f439a81db808e6cfc74bd8e5f30b1",
+    "native_timing.py": "2b1aa6163f5c997ec879481143a00764ada7bdde9b0097bcd4fd9a37772576f4",
+    "u57_speed.json": "d50f2ab34ff1716a6e26e8d02d3fc0fa2e9594b453f3a5754a6428f0dd1364d6",
+    "d19.json": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80"
+  },
+  "digests": {
+    "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+    "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+    "physics": "0c6772731d77e48d285c6417fa3bf04905016f4264f2e94877d5e4c35a9de258",
+    "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e",
+    "long": "4e89f784164f2cb096a97021b219a092fe08b894fd90a6ce51e1cba9dd57df13"
+  },
+  "memory": [
+    {
+      "name": "wide",
+      "before": {
+        "rss": 164691968,
+        "uss": 119521280,
+        "process_peak": 164691968
+      },
+      "first_ns": 271501791,
+      "loaded": {
+        "rss": 178601984,
+        "uss": 131055616,
+        "process_peak": 178601984
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 202326016,
+        "uss": 143966208,
+        "process_peak": 202326016
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "0c6772731d77e48d285c6417fa3bf04905016f4264f2e94877d5e4c35a9de258",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e",
+        "long": "4e89f784164f2cb096a97021b219a092fe08b894fd90a6ce51e1cba9dd57df13"
+      },
+      "end": {
+        "rss": 207126528,
+        "uss": 144932864,
+        "process_peak": 207126528
+      }
+    },
+    {
+      "name": "wide",
+      "before": {
+        "rss": 164397056,
+        "uss": 119226368,
+        "process_peak": 164397056
+      },
+      "first_ns": 254712750,
+      "loaded": {
+        "rss": 178356224,
+        "uss": 130809856,
+        "process_peak": 178356224
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 202080256,
+        "uss": 143720448,
+        "process_peak": 202080256
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "0c6772731d77e48d285c6417fa3bf04905016f4264f2e94877d5e4c35a9de258",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e",
+        "long": "4e89f784164f2cb096a97021b219a092fe08b894fd90a6ce51e1cba9dd57df13"
+      },
+      "end": {
+        "rss": 207110144,
+        "uss": 144916480,
+        "process_peak": 207110144
+      }
+    },
+    {
+      "name": "wide",
+      "before": {
+        "rss": 164364288,
+        "uss": 119193600,
+        "process_peak": 164364288
+      },
+      "first_ns": 188842542,
+      "loaded": {
+        "rss": 178372608,
+        "uss": 130826240,
+        "process_peak": 178372608
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 202080256,
+        "uss": 143720448,
+        "process_peak": 202080256
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "0c6772731d77e48d285c6417fa3bf04905016f4264f2e94877d5e4c35a9de258",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e",
+        "long": "4e89f784164f2cb096a97021b219a092fe08b894fd90a6ce51e1cba9dd57df13"
+      },
+      "end": {
+        "rss": 207536128,
+        "uss": 145342464,
+        "process_peak": 207536128
+      }
+    }
+  ]
+}

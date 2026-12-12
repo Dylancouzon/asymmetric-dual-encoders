@@ -1,0 +1,79 @@
+{
+  "conversion": {
+    "u57": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+    "source": "be95a8fcde118b601988be4806fd4a68f6a183220f39d8566aa0bf4b2adea814",
+    "model": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb",
+    "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "library": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2",
+    "sizes": {
+      "table": 31254528,
+      "weight": 122088,
+      "original": 31254528,
+      "ow": 122088,
+      "ptr": 2057844,
+      "piece": 5741548,
+      "bucket": 262148,
+      "entry": 2057840,
+      "flags": 61044,
+      "extra": 131701760,
+      "scale": 32925440,
+      "projection": 2057840,
+      "codes": 30852096,
+      "step": 120516,
+      "mapping": 244176,
+      "centers": 15627264,
+      "rest": 131701760,
+      "center_scale": 1953408,
+      "residual": 32925440,
+      "alpha": 2057840,
+      "features": 50138344,
+      "tree": 93696,
+      "threshold": 62464,
+      "bias": 16,
+      "tags": 544982
+    },
+    "bytes": 506596330
+  },
+  "scripts": {
+    "fastzero": "d7a99fb2d617294a9c8147850f2efdf957692a82abe2c391c11c67b52dcc8ec0",
+    "fastzero_pack": "be95a8fcde118b601988be4806fd4a68f6a183220f39d8566aa0bf4b2adea814",
+    "fastzero_test": "a158c7da7c1ab2b05d6d948dfb0583acc643b9bca6e6014382aa12cfc9d2d87c",
+    "term_native": "a5e33bfddf79da4fad8a7d7c593851d846fa428a8f71fc0dd6deabd4cdd2aa2f",
+    "native_public": "dbfde075972e8194c470924ad076cce3326afc133216e14d2abcb28ce55b9f10",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "fastembed.common.safetensors_utils": "d0d29b26c805783049ca69345586d2094990ce8fa179e43e8bacef23213f8eee",
+    "fastembed.text.static_embedding": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+    "fastembed.text.text_embedding": "80151a28dc86fd3642f9fcd3f4b01c617bc456035c7c4b389d62c1b2796fbe67"
+  },
+  "tasks": {
+    "squad": {
+      "n": 10570,
+      "reference": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "native": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+      "control": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e"
+    },
+    "esci": {
+      "n": 1024,
+      "reference": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "native": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+      "control": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76"
+    },
+    "physics": {
+      "n": 1039,
+      "reference": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "native": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+      "control": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46"
+    },
+    "programmers": {
+      "n": 876,
+      "reference": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "native": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e",
+      "control": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+    }
+  },
+  "fixtures": 18,
+  "seconds": 4.334683083026903
+}

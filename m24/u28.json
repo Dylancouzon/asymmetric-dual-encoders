@@ -1,0 +1,297 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "wp64_rules": 0.8392285709281249,
+        "full_rules": 0.8384667479439841,
+        "perp_rules": 0.8365105983030235,
+        "early_rules": 0.8359596067040792,
+        "late_rules": 0.8365804854525103
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "wp64_rules": 0.7549804293926192,
+        "full_rules": 0.7544899592667562,
+        "perp_rules": 0.7533060971302564,
+        "early_rules": 0.75413877227735,
+        "late_rules": 0.7521835862704871
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "wp64_rules": 0.6074368051678587,
+        "full_rules": 0.6142369273441336,
+        "perp_rules": 0.6103526161195405,
+        "early_rules": 0.6108491808326266,
+        "late_rules": 0.6075456979917441
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "wp64_rules": 0.5445371359255929,
+        "full_rules": 0.5493821634170089,
+        "perp_rules": 0.5507095367436035,
+        "early_rules": 0.5511904838361124,
+        "late_rules": 0.5491506228450783
+      }
+    }
+  },
+  "script": "782cf7efc963e1d8e29bd352293a706407146bb6cb747ea590beb6cfab698c62",
+  "export": "e0c465b4f8920199e21e5512c3944f4bafd5cfe85c38165e0e9cf53d75fdd705",
+  "job": {
+    "rows": "1a5aaabeb4d98c5f587e01e3775574d2e98f28ca02ac1ddd6a8e53ac498af410",
+    "n": 87281,
+    "source": "edb601807ef69cde522ee014af2e1538e67d45bfb7eedaf0745464bf80b83bcc",
+    "u19": "5058eefbda977022be76289cbcaf76e999ca9fab760b21162a64cb2f58b8cc45",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "script": "57dfcce5f97958885443ee97656f81292e1230b14c99ebc59c152f5e70ccbb6b",
+    "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483"
+  },
+  "worker": {
+    "job": [
+      "aec5e713ecea3f176576b8ca9f8d07fa54cf31038928a088f60162029ed5c24e",
+      "25566f0e2db42dbeb666f5dfb08902a8848771d748068a86b2ca1716b8525114",
+      20261212,
+      64
+    ],
+    "torch": "2.8.0",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "shards": [
+      "2878e208ff2fc5f131fa3cbc8de5d522fce1e04fbfeed2cd315e03feef5c3938",
+      "5a35c591f3237c9c9cc375071fae56e6e53323b796abafea850870ad131379d8",
+      "5033f20e3452a02e31538f4b01d8f4a2be249456fd676fc6a14a47856978841d",
+      "51e29e367c613733bf2c4112b96310297614dcc1faf9699ccaf238ff3b9824cc",
+      "dbdd1d4f8135ddbac6ec4defdc5a37315eddeb68858581ef9e2d7df145286525",
+      "0c7f558610d573a200041dd9d63247d06850b7a7cae0a0bf7d019392227f90d8",
+      "84c1e3a41f61527820032814163a66a709226f5c5d3a0b199b6fe62ce5275a50",
+      "4b6efb29986ba9253eb74db07ea8a747e7ebdd5f80435c3a37bb5cb362c0bb27",
+      "105dc5cd7b496a66344df7cfea53bd4a7d829024c818f7872b9bb970c51eb26e",
+      "d803ebd69e3f0206fa0c13926679079f3930365971a7719eb668eddf573a0a31",
+      "06fbc788f7b973cade766ba0eeea04ddba8902ebc9e4273692bb7faa07cd033f",
+      "cc90c4e5ccffb8068dbd1f4dd65d99e9fc9dfb51d61f65798c45e46d33f0a3b0",
+      "a4eee56222a4f6d3a4553bd39edeca241dee82ed83f2f29f3af77b6f45f4a40d",
+      "a678ff7cf6f87ff79c4739b2e97aeaffd4b7287f8bf37ca63e2eefdb07763592",
+      "334d86fb5769b33fc4136cfe089e4526ed1e11f1d809b2672526155475c3a534",
+      "a6324f0070e774d43fdd1ba9f52e55bd24886abbc76c73b41974a84d44f7aa10",
+      "8db33d4f9eef3d9afaf0a1eea6913da07ce11a0baa81f3e3f1d99944c4d3ee90",
+      "8ea33c70a29c04074ca8a805e69ddb1414c367133ac74b610d7b07b58b470985",
+      "b827b6ceb8080ca2d66bc233887c7d29a3f0d5af6d49ae32d6617ced1c06a863",
+      "e954dfbee64a4eaaa82c86ac6dc08f9a72b93932bd4b541f129b7023effbe91d",
+      "23cdd26091d6ec320b87d6d43df9c1b84393e9b60ade42944f35b240113f5542",
+      "8b804ba3cc7fdba325bc2ce25050f40779362740a0503cb6460be5b7df8e20d8",
+      "04ed91d4b7c439e3c497aceb344f0cbebe907419f1ecfc34f94b3ea45a9c4115",
+      "d3a347db974b3cffd5854f0030b9eb5f8e3c3c166dff7aa39e79a613ae02f3f7",
+      "fe5e42d1c3bcb556c24e0952a217349f175695894358b86a54f582476f95ac69",
+      "bfdbb2d6dbfe1a060f4cb7aae22929ed28ad86713a90414df7ff166424dca37e",
+      "04df9cc3d563ba98e67d3e1e6eafd48127700878848a57acd34c44b32e509ef2",
+      "538b6bb65c433df1fd0b4ec93dea66a4a028e6b06bacfa822e7d84b1b81dc53a",
+      "320134638936345a69d4ce6db4c082cc12a6b004bcbccb4888d36fb3522d3be2",
+      "9b2019d42516ad9fee65e48d84afcc795a2e970192b3a5c4a4c81338589b1fe8",
+      "45eaa66b4f863a1842e8f560b202dbc5a618db1679cb94f0f106b7d07271780c",
+      "9e62ab45269ece470c13e42ff128a149c66d4676f06b178a0282e2f94535da1b",
+      "e18274bc99e91f1370e38185aad5df8d0ba5cc3f3fb36d34d8b06b46828f82dc",
+      "65302cd5b300a775403fe732db7677b3b798e3d97c998713eff4786f697968ac",
+      "2102cba298d5b8a0948b36e67838e25a4637366abac83fe25c7a3986e656b434",
+      "fdb3f6748248f4ace960b1f41743226d5cedbf5f503103cf6d0e69e1d5c911fa",
+      "178db596111c24290a2d8c3ce9c25cd832ee648a8fe74a6bda19ff86a24755c7",
+      "6fb46e0e1ced5d995c379d746a7d014978ca04ac54074b61285e5d8549cc6aab",
+      "88e3a7103e0cb5d25351109b01db6f8654f28651540137b8fc506bafe4b14f08",
+      "701c20f1bcdeee9ad5d4df4d20729bdcd15b40ec7bc02f43e13ad0e99673ec8a",
+      "c9065376dcb7db1b540b74d1d456e13330a1cc394a9f53c99ae8a1dcde5d0c97",
+      "603104d08900b7a0931a50ec1d1ffe81329de461e60b941f450e7fefe35b5e82",
+      "1dd614dc3121637404c4215742be51b75cb1d4141c143997238cee976270c0f6",
+      "fde0243185f7766c51bb121433d7a88666761fb75ff3bca70cb1775725094e76",
+      "1a3c88aaf6400384d247f1241d0d283ec012bdd45de876f9470cd5e3fbaa61ee",
+      "7ece99d097532bf800d0c792fda3cd7b4a62f20205548033e4c7d3227e253253",
+      "9b1144b25c2053a566981ddaeb5f5dcb1f3694641bdf88491ce6dd52a8a4845a",
+      "9c0033dcba3480e6f313a9b48eb927ed2cb48021a7f38fd85a700c69dfb0146c",
+      "a8e1914561edb42e056d7483f72661afe5606a546d994401a1c2740d5bcc18f5",
+      "8734d33643b2deeb3e198eb73a9daec119ea5ede99031d6960398ba39c120fc4",
+      "2f511aee6f9d3b1d96da91710a5ab3a47620dc59be772e0b9bf885eec7e1c10c",
+      "489f29a9d1b1dcb017d73448add5baae5040a4cd6f35e671b904beab2618e8c0",
+      "f0b22b39a411a257694f965cceb3a537b424619f772357a8758fabb0fd9dc1a8",
+      "1b584e2b39190d7742e0d29e399b316d8e52fa82f9cc1994128c3424d1ee1771",
+      "953df8ee9467c8e26a77a24c976207c1bcd795d22997cc2bd6a17f8b3640407c",
+      "c59b09def51d121cd36c68d0f421d1f7f36f6c271c028cbb1713f80f7254e805",
+      "9e95211096727f66dde2febac82c49d89809eeff53b99c20825e09e84b4041b1",
+      "22fd60e827538c57555fe9c1600a5db932255c6241566373b8b10ccf8a841cc3",
+      "1b38f35d1931a230e6fe9d0058fd315015ccd651331edaac60799f4b94ea54bc",
+      "b4ff60085a09ed97793f951af8e7a7b28d8639ed3b6f107ebc035677b4ec9d69",
+      "a11348723ab91bb736b6dc6925d901733619864b3365eb0062eab708bc375a47",
+      "02c1ac6cb333d05c888bca1d6f78ed79038a4c25f30a3dd1e128f723f352cef0",
+      "3b677dff2e6782cec1291681935d1074a0ecbc4d6cd8d6d776fbb4d100c73227",
+      "8814d93ee0ec5c202615a7cb9e142572c08313b4b6636b6b31d4568858809750"
+    ],
+    "agreement": 0.9999998807907104,
+    "output": "a98e38d03d1fdb9511a0e2b75ee56fa29a572578af4162e120220f1ee4277026",
+    "seconds": 812.7050999170169
+  },
+  "bundles": {
+    "full": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "58160d53fd8fa15dabb53272db5d40de705d4bf49cf64e1d29eb180fd22ad1b1"
+    },
+    "perp": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "0c0a2d2f7552d9a37a6c5c39ea2e097b8e60abf51a8f6f65c3f9e2f7f6da2a2f"
+    },
+    "early": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "e2f7d4623ca3cd5062dcbc5c691c89bdbb1d6d0ae491e441dc6df436ff5b98af"
+    },
+    "late": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "e565dc13aaa39f1b20a2e9bae7dcdafe7678315e7c740831c10150f35996c312"
+    }
+  },
+  "movement": {
+    "full": {
+      "scale": 0.4188092350959778,
+      "before": 1142.2137451171875,
+      "after": 1142.7333984375
+    },
+    "perp": {
+      "scale": 0.5,
+      "before": 1142.2137451171875,
+      "after": 1142.87060546875
+    },
+    "early": {
+      "scale": 0.5,
+      "before": 1175.4552001953125,
+      "after": 1176.0916748046875
+    },
+    "late": {
+      "scale": 0.5,
+      "before": 1175.5533447265625,
+      "after": 1176.1885986328125
+    }
+  },
+  "agreement": 0.8883622288703918,
+  "changes": {
+    "full_rules minus wp64_rules": [
+      0.0025982141394216944,
+      0.00011612391221715872,
+      0.005055073043702816
+    ],
+    "full_rules minus v1": [
+      0.011925637092459121,
+      0.008331205013829814,
+      0.01546648313417413
+    ],
+    "perp_rules minus wp64_rules": [
+      0.0011739767205569914,
+      -0.0013448626215681533,
+      0.0036904499852444483
+    ],
+    "perp_rules minus v1": [
+      0.010501399673594421,
+      0.006970568311420405,
+      0.014156047133024168
+    ],
+    "early_rules minus wp64_rules": [
+      0.0014887755589930505,
+      -0.0010432505017577611,
+      0.004004593532191555
+    ],
+    "early_rules minus v1": [
+      0.010816198512030476,
+      0.007251120408120248,
+      0.014460885300108113
+    ],
+    "late_rules minus wp64_rules": [
+      -0.00018063721359404782,
+      -0.002680409756813506,
+      0.002347152186975538
+    ],
+    "late_rules minus v1": [
+      0.009146785739443376,
+      0.0055631543146013925,
+      0.012800551473718847
+    ],
+    "perp_rules minus full_rules": [
+      -0.0014242374188647058,
+      -0.0032987679448627343,
+      0.0004538236750797385
+    ]
+  },
+  "paired": "6811bf659dbf0fa76cf0746d3f4cc53c679ad7dbec511e8504bb8d778ddbe70e"
+}

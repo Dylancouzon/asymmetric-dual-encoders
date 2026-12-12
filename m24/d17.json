@@ -1,0 +1,133 @@
+{
+  "label": "Privileged coefficients fitted to full Stella queries. Diagnostic only.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "trim": 0.8423781834647399,
+        "lexical": 0.8510144569818175,
+        "isolated": 0.8523861799614971,
+        "joint": 0.8550457096891736,
+        "unregularized": 0.8537786682938737
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "trim": 0.7562542683926734,
+        "lexical": 0.7593835402679289,
+        "isolated": 0.763002315327217,
+        "joint": 0.7636825222571912,
+        "unregularized": 0.7635037767101929
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "trim": 0.6200268774005913,
+        "lexical": 0.6377038366189935,
+        "isolated": 0.6405492726369649,
+        "joint": 0.646985721219353,
+        "unregularized": 0.6486805429290488
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "trim": 0.5567272622169612,
+        "lexical": 0.5727094772389463,
+        "isolated": 0.5765634246275587,
+        "joint": 0.5884619252496611,
+        "unregularized": 0.5973692104832634
+      }
+    }
+  },
+  "script": "da05431ccbb76402436537efda70d2555e31b42e0b1399f90ad4530e26eacaf6",
+  "parent": "bcf2bf15974c297bd0287902053e699bf31fd151007ee9865bc71cbc36405190",
+  "helper": "83093d0fc187881ec327f86f301d261da572600f38fbe69755e5dc3244920fd7",
+  "teachers": {
+    "squad": "782cf76785b7a01f177df3de800561b446b8edc78ff5331a1d3f513114e1adf2",
+    "esci": "9e132c95e7ab97a7d06ae5b173282730938540d00b74474d750a19ba53e43abb",
+    "physics": "8e547e09fd5abbb8af9377a30cce0d1d493aae8d4acf4c2d295b0626b6e28df4",
+    "programmers": "84c54e93be436fdac2324dbdf057c72893f4facab36cbedff3130e8dbb285977"
+  },
+  "changes": {
+    "lexical minus trim": [
+      0.01135617990818002,
+      0.008168070185919385,
+      0.014528945943499292
+    ],
+    "lexical minus v1": [
+      0.027984515376409995,
+      0.023751763384509926,
+      0.03217946626701519
+    ],
+    "isolated minus trim": [
+      0.01427865026956793,
+      0.011364047304905549,
+      0.0172566727034425
+    ],
+    "isolated minus v1": [
+      0.03090698573779789,
+      0.02697994302636011,
+      0.034937903273109645
+    ],
+    "joint minus trim": [
+      0.019697321735103218,
+      0.016238710732916006,
+      0.02327613565208388
+    ],
+    "joint minus v1": [
+      0.036325657203333174,
+      0.03180682971534487,
+      0.040928779616005134
+    ],
+    "unregularized minus trim": [
+      0.021986401735353198,
+      0.018049961665227616,
+      0.025911241293517052
+    ],
+    "unregularized minus v1": [
+      0.038614737203583174,
+      0.033772525484777036,
+      0.043598741129183285
+    ],
+    "joint minus lexical": [
+      0.008341141826923191,
+      0.006465498845354476,
+      0.010304497276090759
+    ],
+    "joint minus isolated": [
+      0.005418671465535287,
+      0.0031861705099779114,
+      0.007651014296762705
+    ]
+  },
+  "paired": "0dff412e7157a5037e738661dfbfc41c1fa481ae24b2c3d3e9db818d8f1a122b"
+}

@@ -1,0 +1,205 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "lex_doc": {
+        "n_docs": 30522,
+        "prefix": "",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "fc81a61ac20bdee63ac149cdb6049e9bd4e4580883bbcb0e690aa6cba4bfe556",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "lex_query": {
+        "n_docs": 30522,
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "1232f1dc8b38974eb2deb74a92e015d796dedf156686ca9de3a65e658b3b8843",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      }
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "norm0.0": "79d6659e1adb82151b3f0901ba2b2e1f8b53ea8dc5efd918e0cce4203479ade7",
+      "norm0.5": "c90dfd209cc8bb8949da4ed5befa0eaa4e45d7070c2a7f83895bea372a5445bc",
+      "norm1.5": "443afaf4d766ea1e0ec330f2ecdd9a32bbb0efdf306353d3f1834f53a2bbb9c3",
+      "pc8": "e6e34aba39550ed98c40de4b6a85f9600040d5b808ca67b6d47995933f81f788",
+      "lex_doc0.15": "dc4b05f9b792fc80aa7f18e2fdf0d0604fc6a118719eedb76c2e8fd74dbcc114",
+      "lex_doc0.5": "46964cede0a88ffff72bf874c97aaf4068cc6b654321a6d3e4cee225bf61397a",
+      "lex_query0.15": "3dc0172ba9657a2d354f5786061d58cb357262853397037f46c33d4782a2c99c",
+      "lex_query0.5": "2d70002a4815edee1cb05afcafd214db57d6f15e6e3b60235081e8008bee56ae"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "squad": {
+      "inputs": {
+        "sources": {
+          "datasets--rajpurkar--squad/snapshots/7b6d24c440a36b6815f21b70d25016731768db1f/plain_text/validation-00000-of-00001.parquet": "8c6646d36bd5a95061e076788cf3161d11f6f3e7d625dac7a83bbed0a49f69f7"
+        },
+        "n_docs": 2067,
+        "n_queries": 10570,
+        "missing_title_rows": 0,
+        "no_positive": 0,
+        "doc_order": "8008161d699aaab687b54ada78ed82ce93526a4e9426ccc2a49cab94935aa75d",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "d9f9954968fd7feaac6e7dcfca9844bbc7665141dedfa5ebd56f81a6d94b9535",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "08819de1c1b4e9786e3ff377f084438bbc89c9fd8dfe644c88a02ecd5805e332",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.8293651630468214,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "norm0.0": {
+          "ndcg10": 0.7661569857317456,
+          "delta": -0.06320817731507576,
+          "wins": 763,
+          "losses": 2368
+        },
+        "norm0.5": {
+          "ndcg10": 0.8210134227408997,
+          "delta": -0.008351740305921803,
+          "wins": 629,
+          "losses": 924
+        },
+        "norm1.5": {
+          "ndcg10": 0.8239920410678212,
+          "delta": -0.005373121979000183,
+          "wins": 530,
+          "losses": 798
+        },
+        "pc8": {
+          "ndcg10": 0.8294088895047178,
+          "delta": 4.3726457896409904e-05,
+          "wins": 809,
+          "losses": 803
+        },
+        "lex_doc0.15": {
+          "ndcg10": 0.829223915421227,
+          "delta": -0.00014124762559421087,
+          "wins": 472,
+          "losses": 487
+        },
+        "lex_doc0.5": {
+          "ndcg10": 0.8221164836453397,
+          "delta": -0.0072486794014817845,
+          "wins": 733,
+          "losses": 1065
+        },
+        "lex_query0.15": {
+          "ndcg10": 0.8291332184825977,
+          "delta": -0.0002319445642238929,
+          "wins": 450,
+          "losses": 486
+        },
+        "lex_query0.5": {
+          "ndcg10": 0.8223489889226377,
+          "delta": -0.007016174124183636,
+          "wins": 731,
+          "losses": 1036
+        }
+      }
+    },
+    "esci": {
+      "inputs": {
+        "sources": {
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00000-of-00004-d48474212b95f33b.parquet": "01b0da5ffc4d8e414ae1d04e98c89bd06ebb35196796de1fd99032a775b04a8e",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00001-of-00004-b7602f1b5c136953.parquet": "05464fbc5b8f52cd3ffdf25ef44934b4f1be3ffd7f9776812641946d6db7dab6",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00002-of-00004-a81cff173329b486.parquet": "ccdf71514d154d66e1bd6cae9c9260748e738976858a0d604dbdacaf5ca058c4",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00003-of-00004-22af4ca7fa1313b2.parquet": "0327278114a59c6c7815b30477412d44ac36186b426634a4a8828b8cf34d451f"
+        },
+        "n_docs": 19166,
+        "n_queries": 1024,
+        "missing_title_rows": 0,
+        "no_positive": 0,
+        "doc_order": "23f75d0cec3289910f2be9c9b5a662a3d3ea3f1a7398ba11ed4181d4021781c2",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "e9f770b0618290822eb29c5d3b52e3a5c0068e201881e5784785f5e3ef5f0404",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.7471113753476457,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "norm0.0": {
+          "ndcg10": 0.7423358738106678,
+          "delta": -0.004775501536977898,
+          "wins": 239,
+          "losses": 269
+        },
+        "norm0.5": {
+          "ndcg10": 0.7502083864904817,
+          "delta": 0.0030970111428361108,
+          "wins": 200,
+          "losses": 183
+        },
+        "norm1.5": {
+          "ndcg10": 0.7440114556970074,
+          "delta": -0.003099919650638325,
+          "wins": 144,
+          "losses": 208
+        },
+        "pc8": {
+          "ndcg10": 0.747834694742241,
+          "delta": 0.0007233193945953289,
+          "wins": 137,
+          "losses": 146
+        },
+        "lex_doc0.15": {
+          "ndcg10": 0.7467824595532242,
+          "delta": -0.000328915794421512,
+          "wins": 136,
+          "losses": 186
+        },
+        "lex_doc0.5": {
+          "ndcg10": 0.7446157114889763,
+          "delta": -0.002495663858669416,
+          "wins": 192,
+          "losses": 283
+        },
+        "lex_query0.15": {
+          "ndcg10": 0.7465052090613362,
+          "delta": -0.0006061662863094163,
+          "wins": 108,
+          "losses": 155
+        },
+        "lex_query0.5": {
+          "ndcg10": 0.7449253164355941,
+          "delta": -0.0021860589120515864,
+          "wins": 180,
+          "losses": 262
+        }
+      }
+    }
+  },
+  "paired_sha256": "863e841602c8854c1b4d1b45e4ba106e882ea30e181debb1845229c1d35f1527"
+}

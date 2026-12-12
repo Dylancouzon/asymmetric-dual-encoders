@@ -1,0 +1,236 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "data": {
+        "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+        "source": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+        "n_docs": 2048,
+        "n_queries": 8192,
+        "ids": "101ab04975072c92a290a9b193afba5dd769d00e5c410d31d3c7389524471efe",
+        "script": "4d36456ac62934ce6d321684587425c35b16fdb54d6c94718fd1b5dcb41508a0",
+        "filters": "6252185607d4d02d6769f8f5cd12530c8646f6ac5135fc143174c77a126b20cb",
+        "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+        "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "teacher_code": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0",
+        "precision": "MPS fp16, float32 output",
+        "queries": {
+          "sha": "16ff9475b8e7004b367ea2357545203212d0f9edf2f014138ef04868383f6710",
+          "order": "842c91c0d6f0878627aa5f1256cb89b0952a8aeb22916980e1c74ff40bc4e53a"
+        },
+        "docs": {
+          "sha": "b4cefa3dce9019bb6f512b3af3800dba65c9e7bad08829884bab314d01206879",
+          "order": "e050740dcd41695a226e0f0efa4f876f68c6c0e530b77ef988069e7403694710"
+        },
+        "pairs": "d35513355db7353e33f00e9cef51b9af3625c4fc9d2f6ef593df94a2711f86f8"
+      },
+      "training": "b6626e26989fd1b0698397da47cd87b74d74aefc88da99b87d3dedfdad882d70",
+      "shared": "7ec1a6fd2dbfe8faac7dbbf00966935d59c38c86d135d136c9b77e253743e7d9",
+      "diagnostic": {
+        "v1_wrong": 850,
+        "teacher_wrong": 971,
+        "teacher_fixes": 250,
+        "teacher_breaks": 371
+      },
+      "lr": 2848.357177734375,
+      "steps": 4,
+      "seed": 20261211,
+      "temperature": 0.05,
+      "active_rows": 10344,
+      "runs": {
+        "labels": {
+          "teacher_queries": 0,
+          "hard_weight_sum": 8192,
+          "drift": 0.04258591681718826,
+          "train_wrong_before_export": 388
+        },
+        "every": {
+          "teacher_queries": 8192,
+          "hard_weight_sum": 8192,
+          "drift": 0.04760481044650078,
+          "train_wrong_before_export": 388
+        },
+        "selective": {
+          "teacher_queries": 250,
+          "hard_weight_sum": 8192,
+          "drift": 0.04282128065824509,
+          "train_wrong_before_export": 375
+        },
+        "random": {
+          "teacher_queries": 250,
+          "hard_weight_sum": 8192,
+          "drift": 0.04274659976363182,
+          "train_wrong_before_export": 388
+        },
+        "replay": {
+          "teacher_queries": 0,
+          "hard_weight_sum": 8442,
+          "drift": 0.0440949909389019,
+          "train_wrong_before_export": 347
+        },
+        "teacher_only": {
+          "teacher_queries": 8192,
+          "hard_weight_sum": 0,
+          "drift": 0.015239043161273003,
+          "train_wrong_before_export": 794
+        }
+      }
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "labels": "c30ed522d27a6aff6b94aacaebf0813d9573362af57096a4856388ba0f705dc2",
+      "every": "86bc606cd2796fa56a62927415bbc6318422db1ada1b707b3a28e13dbe076b45",
+      "selective": "d3c22d855aa19f97b2ee5e318dda53e771e779915b833ab39d8a7cbf0eaec60e",
+      "random": "9b31ee137928b548e6ccf6581d02fe63050bcc1e51f9b62ea6d9a2dcb8ecb4a6",
+      "replay": "b567973e6bbef9a8aedda1b1dec8d94511d584c79bc02338d4dbf92b33b3ed64",
+      "teacher_only": "34b5cf307700869b4884f65b712d2cabaa08ea854293f6f21b6215d47d6a9ae0"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "squad": {
+      "inputs": {
+        "sources": {
+          "datasets--rajpurkar--squad/snapshots/7b6d24c440a36b6815f21b70d25016731768db1f/plain_text/validation-00000-of-00001.parquet": "8c6646d36bd5a95061e076788cf3161d11f6f3e7d625dac7a83bbed0a49f69f7"
+        },
+        "n_docs": 2067,
+        "n_queries": 10570,
+        "missing_title_rows": 0,
+        "no_positive": 0,
+        "doc_order": "8008161d699aaab687b54ada78ed82ce93526a4e9426ccc2a49cab94935aa75d",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "d9f9954968fd7feaac6e7dcfca9844bbc7665141dedfa5ebd56f81a6d94b9535",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "08819de1c1b4e9786e3ff377f084438bbc89c9fd8dfe644c88a02ecd5805e332",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.8293651630468214,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.8319594769258952,
+          "delta": 0.0025943138790737084,
+          "wins": 513,
+          "losses": 352
+        },
+        "every": {
+          "ndcg10": 0.8319847469201858,
+          "delta": 0.0026195838733642273,
+          "wins": 550,
+          "losses": 391
+        },
+        "selective": {
+          "ndcg10": 0.8319568290982495,
+          "delta": 0.0025916660514280257,
+          "wins": 518,
+          "losses": 352
+        },
+        "random": {
+          "ndcg10": 0.8319845591228374,
+          "delta": 0.0026193960760159886,
+          "wins": 514,
+          "losses": 352
+        },
+        "replay": {
+          "ndcg10": 0.8318280079332987,
+          "delta": 0.0024628448864772315,
+          "wins": 520,
+          "losses": 359
+        },
+        "teacher_only": {
+          "ndcg10": 0.8326678667413824,
+          "delta": 0.0033027036945609046,
+          "wins": 499,
+          "losses": 307
+        }
+      }
+    },
+    "esci": {
+      "inputs": {
+        "sources": {
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00000-of-00004-d48474212b95f33b.parquet": "01b0da5ffc4d8e414ae1d04e98c89bd06ebb35196796de1fd99032a775b04a8e",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00001-of-00004-b7602f1b5c136953.parquet": "05464fbc5b8f52cd3ffdf25ef44934b4f1be3ffd7f9776812641946d6db7dab6",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00002-of-00004-a81cff173329b486.parquet": "ccdf71514d154d66e1bd6cae9c9260748e738976858a0d604dbdacaf5ca058c4",
+          "datasets--tasksource--esci/snapshots/8113b17a5d4099e20243282c926f1bc1a08a4d13/data/test-00003-of-00004-22af4ca7fa1313b2.parquet": "0327278114a59c6c7815b30477412d44ac36186b426634a4a8828b8cf34d451f"
+        },
+        "n_docs": 19166,
+        "n_queries": 1024,
+        "missing_title_rows": 0,
+        "no_positive": 0,
+        "doc_order": "23f75d0cec3289910f2be9c9b5a662a3d3ea3f1a7398ba11ed4181d4021781c2",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "e9f770b0618290822eb29c5d3b52e3a5c0068e201881e5784785f5e3ef5f0404",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.7471113753476457,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.7467221925796172,
+          "delta": -0.0003891827680284699,
+          "wins": 58,
+          "losses": 96
+        },
+        "every": {
+          "ndcg10": 0.7471853777126258,
+          "delta": 7.400236498007686e-05,
+          "wins": 71,
+          "losses": 101
+        },
+        "selective": {
+          "ndcg10": 0.7467881243496606,
+          "delta": -0.00032325099798520063,
+          "wins": 59,
+          "losses": 96
+        },
+        "random": {
+          "ndcg10": 0.7466345564545683,
+          "delta": -0.000476818893077469,
+          "wins": 58,
+          "losses": 97
+        },
+        "replay": {
+          "ndcg10": 0.7469414505937706,
+          "delta": -0.00016992475387513388,
+          "wins": 58,
+          "losses": 95
+        },
+        "teacher_only": {
+          "ndcg10": 0.7474908526039918,
+          "delta": 0.0003794772563462155,
+          "wins": 33,
+          "losses": 54
+        }
+      }
+    }
+  },
+  "paired_sha256": "c144480b7fb70d2b0ce28c241833a54e3cd14dc72e4274affc813794dd3605df"
+}

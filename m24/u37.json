@@ -1,0 +1,236 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "ends": 0.8405957682892359,
+        "ends_title": 0.8422827918216458,
+        "diagonal": 0.8434743739965211,
+        "diagonal_title": 0.8449841796353154
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "ends": 0.7559402806634308,
+        "ends_title": 0.7568090435284771,
+        "diagonal": 0.7581562445703734,
+        "diagonal_title": 0.758910845054483
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "ends": 0.6096207173333158,
+        "ends_title": 0.6116199707029516,
+        "diagonal": 0.6117913701337354,
+        "diagonal_title": 0.6142416841754789
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "ends": 0.5474459895153118,
+        "ends_title": 0.5486529355557952,
+        "diagonal": 0.5514714191940506,
+        "diagonal_title": 0.5526312102357948
+      }
+    }
+  },
+  "script": "c073fd6b52dedaab258e6f8b5c54192f208e756ee31017b8fdfd2c76e41fe352",
+  "u33": "665472225ed7433f0acda47a953f1dfca4678ab902017f5b9aa5153f9d01e8e6",
+  "coverage": {
+    "squad": {
+      "queries": 758,
+      "distinct": 373,
+      "occurrences": 798,
+      "fallback_before": 1714,
+      "fallback_after": 1037
+    },
+    "esci": {
+      "queries": 15,
+      "distinct": 15,
+      "occurrences": 15,
+      "fallback_before": 88,
+      "fallback_after": 75
+    },
+    "physics": {
+      "queries": 93,
+      "distinct": 68,
+      "occurrences": 102,
+      "fallback_before": 155,
+      "fallback_after": 71
+    },
+    "programmers": {
+      "queries": 33,
+      "distinct": 23,
+      "occurrences": 33,
+      "fallback_before": 113,
+      "fallback_after": 81
+    }
+  },
+  "deps": {
+    "word_check": "8d1a220a7017dbc4a714932502c30fdd86ee414bdb798a381fc18dbf205f00c5",
+    "unseen_repeat": "c803304902190896d0b99f086a5f8dbfd760c8b809518a78b7717b89feb6dcdf",
+    "dict_inputs": "3dc65255ba118fa7644269cad7b9b2aa54c37ff0135e083b14b87f7ea5c4d1d1",
+    "rank_loss": "e0c465b4f8920199e21e5512c3944f4bafd5cfe85c38165e0e9cf53d75fdd705"
+  },
+  "job": {
+    "url": "https://dumps.wikimedia.org/enwiki/20261201/enwiki-20261201-all-titles-in-ns0.gz",
+    "sha": "c35cbf711e062693ca31aa3a7802b0dac4a8b68d9865ca78cb069307ae141faf",
+    "credit": "English Wikipedia contributors, CC BY-SA 4.0. Derived word counts.",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "titles": 19399828,
+    "candidates": 2507055,
+    "terms": "d478d330e1bff33d2bd464bd1360df174c4a8538eb372b47e0275b80a09e4038",
+    "data": "432656522d35ea5174e318ffb1681934262e16b801fe8f1321f1c4f6fefa6c81",
+    "n": 131072,
+    "minimum": 12,
+    "script": "3affc553fe487d96a5f75216604febe629bb24a7a6425ffd338b71eaefbe06ed",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "u16": "2a3d151a8b56611209fc0c2c0438b36a56992c41a5d147a29b2fcde27e8082d6"
+  },
+  "worker": {
+    "source": "789c1caad3852dc521784ed27542475cb237c3a1f031d054011c7d56a8196df5",
+    "script": "99d22dd08f38766fec7b5b044b8f29ae84de3aa7917b207c1ad5c618be4dee38",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "torch": "2.8.0",
+    "shards": [
+      "fc873b8faa2725a99a84b9135af809ff8ca88f5c1c10a63b5330bc245a93d280",
+      "ed63c725f33e9d7a2bbab917fc838d56a34487c02a6dce19a36ce7209c01ac29",
+      "d4fee79a4a1766fc380216d9529f1b76a35e30a3903e951125ed042f99f75a8b",
+      "695ae35323e1beef936d74320f729c8ae05b5032a793c4e09e113fd471628b56",
+      "9492b682b8d4c49e5e677563ec8688358ad21c48a1e4a1fceb9b43c3f3422f57",
+      "9f46d4399c250e2a4c4f83e5a26af09370924b7229aca509bf052320347318b5",
+      "0754ab27a1f8045e9ae58fe9223cbcace55844925c9ce8f9256870717cc82813",
+      "60978deb145564bdaee3bab714c6cb5ab2594da7d96ecfdbec594e7da0d8fd4c",
+      "b24ec7e3e6e0c98ef597a88d64c4148c0c942750e0f9c34ad88d794575a03c8e",
+      "1b30b2db957831fcfc702e67e1649890d5e26b20c51f6685aeab6f96461f0ded",
+      "a27ea50166bf042fe65261380cacd30ac27d73ab4aa4613896d9469b51a11eb5",
+      "2328b009d35a3eab74c252c5b099cfbac172aad50119e5d964ea677d7badc9e3",
+      "b88d433151bf39643c2fc696322cf3b381e12f4cc27d776337a3bdea146f95c1",
+      "d50ee2890a5b98e5d22e488df24330cc57e356727cbd954497a1426e429a17d9",
+      "3ac2b933e33a40ae4018f365fa32fc9d426c39b6ab6d91d16b30937b5fada978",
+      "42c4e60db8aaf4a49302dc29b9e9e19bcb6691f2ee427833c561b73d9dd16c8d"
+    ],
+    "agreement": 0.9999998211860657,
+    "aligned": 0.9999998211860657,
+    "sha": "b9a12a39316c487f7ab1ed4dbc2e8944bff404e0365f676efd0fd0256b3c2e34",
+    "seconds": 324.5919211670116
+  },
+  "lex": {
+    "n_docs": 30522,
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "sha256": "1232f1dc8b38974eb2deb74a92e015d796dedf156686ca9de3a65e658b3b8843",
+    "dtype": "fp16 MPS, fp32 output",
+    "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "torch": "2.8.0"
+  },
+  "added_sha": "512d73b0c2a6d29dc538481a712fe97b4e0e0a72c9a2b7bcb35efb970d01ccfd",
+  "added_bytes": 136727856,
+  "changes": {
+    "ends_title minus ends": [
+      0.0014404964518939048,
+      0.0008797346635436009,
+      0.002074662038126229
+    ],
+    "ends_title minus v1": [
+      0.012622873001705916,
+      0.009533077462163005,
+      0.015820434411395995
+    ],
+    "diagonal_title minus diagonal": [
+      0.001468627801597908,
+      0.0008800325158112605,
+      0.0021322717296023575
+    ],
+    "diagonal_title minus v1": [
+      0.015473667374756462,
+      0.012208042085355555,
+      0.018835343492297544
+    ],
+    "diagonal_title minus ends_title": [
+      0.002850794373050543,
+      0.0016331860568230886,
+      0.004097895317315666
+    ]
+  },
+  "paired": "e38035eb840bad817fc8c6deee4f072bbf585f5ef8c648726ea8a47fe35a1e67"
+}

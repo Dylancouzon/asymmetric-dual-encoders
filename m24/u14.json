@@ -1,0 +1,182 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "segment": 0.8294175300736807,
+        "word": 0.8323990776682495
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "segment": 0.7470795578408225,
+        "word": 0.7518193977961172
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "segment": 0.6001334400770821,
+        "word": 0.6042799022190022
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "segment": 0.5327842291583833,
+        "word": 0.5368319283635825
+      }
+    }
+  },
+  "script": "8cd735409d5bcfd943d5b126211084429775b97693bde4a6681f8464d6e21481",
+  "word_inputs": {
+    "source": "85b45c94908ae46106036d1b2bbd1b350c80ad172094c6051e6cc9c3dad29ba5",
+    "kept": 307244,
+    "n": 65536,
+    "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "script": "3fc29189e14a585a4ddcdd9e598d46b71e2ff108437a81c7f89de86dfa30da7c",
+    "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "keys": "71a8ccfd4e22f3c2e826e529d11af295160224e4aac13a2d21a53de876168b1f",
+    "words": "6152dfe5ba426799a3dbb78fcf11da3a50d817364b7cdd8ef91ec432fa281ea7",
+    "torch": "2.8.0",
+    "precision": "MPS fp16",
+    "teacher_code": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "exclusions": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b"
+  },
+  "isolated": {
+    "n_docs": 30522,
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "sha256": "1232f1dc8b38974eb2deb74a92e015d796dedf156686ca9de3a65e658b3b8843",
+    "dtype": "fp16 MPS, fp32 output",
+    "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "torch": "2.8.0"
+  },
+  "bundles": {
+    "segment": {
+      "model.safetensors": "36ac9a1d56560f8f1447c9c6c171b8198427da2191ceb7fde2669515462ce98a",
+      "tokenizer.json": "ce3ef4563a030a0caa2e4bda16fdb8408c69ed06358d7a7534baf3f90b8d137b"
+    },
+    "word": {
+      "model.safetensors": "76e300e04d1237cc7f58b2733d0b82e0f034a732b81757393816c9fadc025377",
+      "tokenizer.json": "ce3ef4563a030a0caa2e4bda16fdb8408c69ed06358d7a7534baf3f90b8d137b"
+    }
+  },
+  "coverage": {
+    "squad": {
+      "affected": 2064,
+      "total": 10570
+    },
+    "esci": {
+      "affected": 414,
+      "total": 1024
+    },
+    "physics": {
+      "affected": 273,
+      "total": 1039
+    },
+    "programmers": {
+      "affected": 139,
+      "total": 876
+    }
+  },
+  "changes": {
+    "segment minus v1": [
+      0.00013537688698055838,
+      -2.4238199992204198e-05,
+      0.00035905562753112515
+    ],
+    "word minus v1": [
+      0.004114264111226274,
+      0.0024424456818770836,
+      0.005849835968232237
+    ],
+    "word minus segment": [
+      0.003978887224245715,
+      0.0023689640656082956,
+      0.0056922715808359805
+    ],
+    "word minus u7": [
+      0.0016540071632376967,
+      -0.0009322793680053258,
+      0.004364948563424106
+    ]
+  },
+  "paired": "8288fc2ee3647da0775a2a352d0367f0fd817057ffb0dc8a96f5f657fdb5f915"
+}

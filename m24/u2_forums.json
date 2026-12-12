@@ -1,0 +1,177 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "training": "525d99a5808edf205c2288ad3f1c22103dea38165f3026e0297e45da9842037c",
+      "lex_doc": {
+        "n_docs": 30522,
+        "prefix": "",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "fc81a61ac20bdee63ac149cdb6049e9bd4e4580883bbcb0e690aa6cba4bfe556",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "lex_query": {
+        "n_docs": 30522,
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "1232f1dc8b38974eb2deb74a92e015d796dedf156686ca9de3a65e658b3b8843",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      }
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "identity0.25": "7383a81bea207ac9aa624e65186bd64ed47b5e02aa012939047fbe5a2805f5ea",
+      "identity1.0": "a32de9c6c1277e78e22a6bad17b5f73bb852c42e27da944d80f2c524eba45b59",
+      "soft0.25": "ceb524de0e25181f7237526e48883f06fde35ef78c9ca0fb6854b4723f7d21e8",
+      "soft1.0": "ced3cfc6e9fc295605168911c431e2aa15d564fbe398d063f8a114c1c34c937a",
+      "repel0.25": "0abfc3371d6ef42c0cc76c8b34bdab12dd63ffde8f7955db8180a6a38e6417d2",
+      "repel1.0": "c471f2e79c84a442abb27848c1a7ed3f7e2ec60d2baa6fc8cc862e980d8244c3"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "physics": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 1039,
+        "positives": 1933,
+        "sources": {
+          "work/dev/cqadup-physics.json": "0c4cca861b59641f5ecd95c6f893d5297de362ea8d24dee6b3a09868e9441ec8"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "f6f541cf5462a12c382573850623bf955e6e35eecb5688e7eefb7ad7e4e6b8bf",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5996596680947146,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "identity0.25": {
+          "ndcg10": 0.5973251537952393,
+          "delta": -0.0023345142994752517,
+          "wins": 94,
+          "losses": 92
+        },
+        "identity1.0": {
+          "ndcg10": 0.5807800168689354,
+          "delta": -0.018879651225779157,
+          "wins": 123,
+          "losses": 215
+        },
+        "soft0.25": {
+          "ndcg10": 0.5985956346104729,
+          "delta": -0.0010640334842416193,
+          "wins": 39,
+          "losses": 42
+        },
+        "soft1.0": {
+          "ndcg10": 0.5964008427036561,
+          "delta": -0.003258825391058323,
+          "wins": 91,
+          "losses": 110
+        },
+        "repel0.25": {
+          "ndcg10": 0.5980644495211878,
+          "delta": -0.0015952185735266936,
+          "wins": 50,
+          "losses": 57
+        },
+        "repel1.0": {
+          "ndcg10": 0.5903715026217127,
+          "delta": -0.009288165473001866,
+          "wins": 107,
+          "losses": 163
+        }
+      }
+    },
+    "programmers": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 876,
+        "positives": 1675,
+        "sources": {
+          "work/dev/cqadup-programmers.json": "f7a07fdbc38e48a255f861edce266584e03baaa3660446c0e8d02602bd51cb5f"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "ffe710a34514820388dcd8a200f8a94f998b0dab6fb60ea9f7f93dfce576fc83",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5327370431128645,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "identity0.25": {
+          "ndcg10": 0.5339831864879342,
+          "delta": 0.001246143375069651,
+          "wins": 87,
+          "losses": 73
+        },
+        "identity1.0": {
+          "ndcg10": 0.5253167377232013,
+          "delta": -0.007420305389663256,
+          "wins": 140,
+          "losses": 161
+        },
+        "soft0.25": {
+          "ndcg10": 0.5338589093410502,
+          "delta": 0.0011218662281856685,
+          "wins": 42,
+          "losses": 26
+        },
+        "soft1.0": {
+          "ndcg10": 0.5320545160856571,
+          "delta": -0.000682527027207399,
+          "wins": 85,
+          "losses": 93
+        },
+        "repel0.25": {
+          "ndcg10": 0.5316333268881049,
+          "delta": -0.001103716224759636,
+          "wins": 50,
+          "losses": 53
+        },
+        "repel1.0": {
+          "ndcg10": 0.5153911921905056,
+          "delta": -0.017345850922358956,
+          "wins": 93,
+          "losses": 173
+        }
+      }
+    }
+  },
+  "paired_sha256": "01ffb9cef51c814dcf3ab4e3d35c1acaec929efd95bef0fb4381e8c49c956173"
+}

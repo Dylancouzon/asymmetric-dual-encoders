@@ -1,0 +1,117 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "full": 0.8445501430261532,
+        "lex": 0.8430469127868142,
+        "context": 0.8446943631164598,
+        "both": 0.8428177946269265
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "full": 0.7602599382429769,
+        "lex": 0.7593431449164072,
+        "context": 0.7600618144604163,
+        "both": 0.7590778741542539
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "full": 0.6268929918289577,
+        "lex": 0.6244497012328695,
+        "context": 0.6268555458918904,
+        "both": 0.6247344001573609
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "full": 0.5603462434592635,
+        "lex": 0.5567645815505565,
+        "context": 0.5600822814361761,
+        "both": 0.5566023931101259
+      }
+    }
+  },
+  "source": "588e1b70e0ed79628597b529afcc929d28bc367bf5b48e67f2c589c208e16493",
+  "parent": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+  "helper": "d7cb0198b14e42dbfb852fad223707bb9d5a4ee3fe17060d2a0dc462f77bd578",
+  "channels": {
+    "extra": {
+      "saved": 82313600,
+      "zeros": 0,
+      "packed": "7dc608f77eeff6916acc5d9991784c693f022662f14ede167dee332334b4bb81",
+      "step": "1e594375ada04ef51bb657ce5bf37b449759bf73d72e8f2297e7b768843f13a0"
+    },
+    "rest": {
+      "saved": 82313600,
+      "zeros": 0,
+      "packed": "027a45a3b5c8665430da5362c996c1909425e841572e446f0b466d2384774f01",
+      "step": "077e8704799f5dd4dc0a6945d9b0365c4cf057d994d58e26ca0fbed569a98f0a"
+    }
+  },
+  "changes": {
+    "context minus full": [
+      -8.882791310221117e-05,
+      -0.0002979923950606677,
+      8.678858877923265e-05
+    ],
+    "context minus v1": [
+      0.02070518882572411,
+      0.017176780081483024,
+      0.024274830927460984
+    ],
+    "lex minus full": [
+      -0.002111244017675957,
+      -0.0030842764384187713,
+      -0.0011816123907958075
+    ],
+    "lex minus v1": [
+      0.018682772721150362,
+      0.015285312189420886,
+      0.02217213125562058
+    ],
+    "both minus full": [
+      -0.002204213627171031,
+      -0.0032309675015612426,
+      -0.0012261395628525476
+    ],
+    "both minus v1": [
+      0.018589803111655284,
+      0.015186682308715772,
+      0.02206089965308695
+    ]
+  },
+  "paired": "c1f9f60fc2cfe69c96fc33a6a7b1c7ea7f541cea58b3faf52d6db61c62534c8d"
+}

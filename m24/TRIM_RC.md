@@ -1,0 +1,9 @@
+# Vocabulary trim screen
+
+Freeze the D19 packed U57 model, original tokenizer, native library, scalar trees, and 32-term limit. Trim only extra lexical entries. Keep every original token ID and fallback array. Evaluate three nested budgets of 160,000, 260,000, and 360,000 extra rows.
+
+Prioritize generated short forms and all-digit forms. Rank other entries by occurrences in the frozen U54 training questions, matched with U57's WordPiece grouping. Break ties by case-insensitive unigram counts from the pinned Wikipedia title export, then original row order. Apply the same order at each budget, then retain original relative ID order in the packed artifact. Development queries and labels do not enter selection. Record the retained counts and source hashes.
+
+Use the original D19 inference path and semantically identical packed arrays for retained terms. Rebuild all positional arrays and the term hash index. Check the complete vocabulary index, verify segmentation and bitwise output on unaffected synthetic and development queries, and verify the expansion of removed terms on those queries. Report package bytes including the tokenizer and shared library. Compare each variant against locked U57 and released v1 on the same four adaptive development tasks with exact search and the usual paired pointwise intervals. Verify the original U57 packed hits exactly. Check that the smallest arm under consideration loses at most 0.001 mean nDCG@10 and at most 0.002 on each task, and report whether its paired interval excludes a 0.001 mean loss. A trim must also reach the +0.020 development point target over v1 to warrant future evaluation.
+
+Keep these artifacts private. This screen does not alter the locked model, measure external performance or release readiness, or measure latency. Maximum wall time is 15 minutes, with four threads and less than 4 GB of extra files.

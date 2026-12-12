@@ -1,0 +1,29 @@
+{
+  "script": "3b566d06058346eee7e8453e09d645583d79ea0fc146828879ec419501fb8ec1",
+  "revision": "6bb167dc6f60d3992602235b8e8aaa374a309168",
+  "min_rows": 4,
+  "fastembed": "523b86d6532c02ef60631d4936533ba02c455d6f",
+  "lengths": [
+    64
+  ],
+  "timings": {
+    "1": {
+      "p50_ms_per_batch": {
+        "CPU": 2.607563,
+        "CoreML": 2.5347295
+      },
+      "min_cosine": 1.0
+    },
+    "16": {
+      "p50_ms_per_batch": {
+        "CPU": 14.263124999999999,
+        "CoreML": 13.231229500000001
+      },
+      "min_cosine": 0.9999999403953552
+    }
+  },
+  "providers": [
+    "CoreMLExecutionProvider",
+    "CPUExecutionProvider"
+  ]
+}

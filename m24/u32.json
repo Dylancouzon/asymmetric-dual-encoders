@@ -1,0 +1,251 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "ends": 0.8405957682892359,
+        "union_rules": 0.8396280825398507,
+        "wp64_rules": 0.8392285709281249,
+        "control": 0.8384667479439841,
+        "first": 0.8385169966299777,
+        "second": 0.8372370076809598,
+        "transfer": 0.8396280825398507,
+        "transfer_fallback": 0.8405957682892359,
+        "combination": 0.8385903981269451,
+        "with_fallback": 0.8399294729971994
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "ends": 0.7559402806634308,
+        "union_rules": 0.7548238198948588,
+        "wp64_rules": 0.7549804293926192,
+        "control": 0.7544899592667562,
+        "first": 0.7546516878495142,
+        "second": 0.7543395500472636,
+        "transfer": 0.7548238198948588,
+        "transfer_fallback": 0.7559402806634308,
+        "combination": 0.754679918137807,
+        "with_fallback": 0.7551210935546525
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "ends": 0.6096207173333158,
+        "union_rules": 0.6088968221057562,
+        "wp64_rules": 0.6074368051678587,
+        "control": 0.6142369273441336,
+        "first": 0.6159102916430544,
+        "second": 0.6143744114474688,
+        "transfer": 0.6088968221057562,
+        "transfer_fallback": 0.6096207173333158,
+        "combination": 0.6149171232668051,
+        "with_fallback": 0.6154918933637684
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "ends": 0.5474459895153118,
+        "union_rules": 0.5455751042655738,
+        "wp64_rules": 0.5445371359255929,
+        "control": 0.5493821634170089,
+        "first": 0.5497303311484345,
+        "second": 0.5479477302299756,
+        "transfer": 0.5455751042655738,
+        "transfer_fallback": 0.5474459895153118,
+        "combination": 0.5499019635677208,
+        "with_fallback": 0.5509082319162513
+      }
+    }
+  },
+  "script": "71f2f892290301be199d371f2f687e2ff0aa7d49799e1e8231d8059b5a9da7b3",
+  "u28": "80b3c98ef8ebcebc9819ab68c2373c6f49ac1a4983a68500157627201a8a326e",
+  "u30": "61957205f5cad479a9807bb40c42af4ecfa51fb70bd81b649c78c68c3f7fda6f",
+  "inputs": [
+    "95a6816e3a5ca1c926e986fcc9d0b46670723ea742e45b427155083cfc583e94",
+    "d37de97227d9b0bcf8bc7b41fdb9f2a534d2abafa679b2b57c6bb192530b1edd"
+  ],
+  "scale": 0.4188092350959778,
+  "composition": "8d1a220a7017dbc4a714932502c30fdd86ee414bdb798a381fc18dbf205f00c5",
+  "artifacts": {
+    "control": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "58160d53fd8fa15dabb53272db5d40de705d4bf49cf64e1d29eb180fd22ad1b1"
+    },
+    "first": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "dc6ad48bd900d3a19dfe7a73c429b1f03bb41937a5a6fa270a6fdd0e618932b1"
+    },
+    "second": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "4af53dbbe579f8d066a6cc71a52bb9fc9bc07163ac84c828e645f2e48f714888"
+    },
+    "transfer": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "c88d1698347bf04ab14ffaa5fea3e9a6808c730c16671e67e11f900ff1ac36ee"
+    },
+    "combination": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "d932aca15307363f9c5fe15d8e06ecf7b7a0d9a99359fab930be9e711fe781d3"
+    }
+  },
+  "initial_differences": {
+    "weights": 1676,
+    "embeddings": 118
+  },
+  "remapped": 65534,
+  "changes": {
+    "first minus wp64_rules": [
+      0.0031565914641962112,
+      0.0006550032065397484,
+      0.005708906273128803
+    ],
+    "first minus v1": [
+      0.012484014417233647,
+      0.008837923040264893,
+      0.016115159146694546
+    ],
+    "second minus wp64_rules": [
+      0.0019289394978679562,
+      -0.000569540670369044,
+      0.004422455313315029
+    ],
+    "second minus v1": [
+      0.011256362450905385,
+      0.0076847353485058265,
+      0.01485587880279031
+    ],
+    "control minus wp64_rules": [
+      0.0025982141394216944,
+      0.00011612391221715872,
+      0.005055073043702816
+    ],
+    "control minus v1": [
+      0.011925637092459121,
+      0.008331205013829814,
+      0.01546648313417413
+    ],
+    "combination minus union_rules": [
+      0.0022913935733096533,
+      -0.00017735166901760435,
+      0.004701087867965917
+    ],
+    "combination minus v1": [
+      0.012304038374307982,
+      0.00879525323648947,
+      0.015887404981566308
+    ],
+    "with_fallback minus combination": [
+      0.0008403221831483746,
+      6.0886781393817793e-05,
+      0.0016158973963242998
+    ],
+    "with_fallback minus ends": [
+      0.001961984007644346,
+      -0.0004475802590336049,
+      0.004336866692124816
+    ],
+    "with_fallback minus v1": [
+      0.013144360557456354,
+      0.00955351657315775,
+      0.016774943222657223
+    ],
+    "transfer minus union_rules": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "transfer_fallback minus ends": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "with_fallback minus transfer_fallback": [
+      0.001961984007644346,
+      -0.0004475802590336049,
+      0.004336866692124816
+    ],
+    "combination minus transfer": [
+      0.0022913935733096533,
+      -0.00017735166901760435,
+      0.004701087867965917
+    ]
+  },
+  "paired": "919292e246b05ae3d5c79fa71f48f194ab5f5578288cb65c1bde7c68cb09f048"
+}

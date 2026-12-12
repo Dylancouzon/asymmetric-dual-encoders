@@ -1,0 +1,34 @@
+{
+  "script": "16870d4df689e437961f821a8d640fc18d16f28cca9899f5b2828ba74480b12d",
+  "u52": "bcf2bf15974c297bd0287902053e699bf31fd151007ee9865bc71cbc36405190",
+  "eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+  "tasks": {
+    "squad": {
+      "n": 10570,
+      "matched": 384,
+      "cap": 0.004580975216514226,
+      "perfect": 0.017593995634432914
+    },
+    "esci": {
+      "n": 1024,
+      "matched": 0,
+      "cap": 0.0,
+      "perfect": 0.009142893045027724
+    },
+    "physics": {
+      "n": 1039,
+      "matched": 29,
+      "cap": 0.011281068324738254,
+      "perfect": 0.031648277630615014
+    },
+    "programmers": {
+      "n": 876,
+      "matched": 21,
+      "cap": 0.00739060819809534,
+      "perfect": 0.03138082730219201
+    }
+  },
+  "label": "Exploratory coverage bound. No new model.",
+  "ceiling": 0.022441498403066914,
+  "increment": 0.0058131629348369546
+}

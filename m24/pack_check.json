@@ -1,0 +1,318 @@
+{
+  "method": "9ce273b8e7b1f3ecf916c6f9b2b732c2dac9ab3b86bac19522892dfe9c5641f6",
+  "d19": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+  "script": "43d065c92570ff82bc5b89a64764e0c871934b486f26dff2b9d393d85562a648",
+  "implementation": {
+    "fastzero.py": "d7a99fb2d617294a9c8147850f2efdf957692a82abe2c391c11c67b52dcc8ec0",
+    "fastzero_pack.py": "be95a8fcde118b601988be4806fd4a68f6a183220f39d8566aa0bf4b2adea814",
+    "term_native.py": "a5e33bfddf79da4fad8a7d7c593851d846fa428a8f71fc0dd6deabd4cdd2aa2f",
+    "term_native.cpp": "bfea5fa8e988ee89d7ee7e4c03a8e49c874c173a6223942ca4e9b3da72e0d713"
+  },
+  "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+  "numpy": "2.5.2",
+  "assets": {
+    "model": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb",
+    "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "library": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2"
+  },
+  "asset_bytes": {
+    "model": 505942658,
+    "tokenizer": 619472,
+    "library": 34200
+  },
+  "tensor_bytes": {
+    "table": 31254528,
+    "weight": 122088,
+    "original": 31254528,
+    "ow": 122088,
+    "ptr": 2057844,
+    "piece": 5741548,
+    "bucket": 262148,
+    "entry": 2057840,
+    "flags": 61044,
+    "extra": 131701760,
+    "scale": 32925440,
+    "projection": 2057840,
+    "codes": 30852096,
+    "step": 120516,
+    "mapping": 244176,
+    "centers": 15627264,
+    "rest": 131701760,
+    "center_scale": 1953408,
+    "residual": 32925440,
+    "alpha": 2057840,
+    "features": 50138344,
+    "tree": 93696,
+    "threshold": 62464,
+    "bias": 16,
+    "tags": 544982
+  },
+  "original_package_bytes": 506596330,
+  "original_zstd": [
+    {
+      "level": 3,
+      "uncompressed": {
+        "bytes": 505942658,
+        "sha256": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb"
+      },
+      "compressed": {
+        "bytes": 460168717,
+        "sha256": "52dc38c45228b4dedc2a0fab02a71eaf94580d29316b20eb093a3111a3fec554"
+      },
+      "decoded": {
+        "bytes": 505942658,
+        "sha256": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb"
+      },
+      "transfer_package_bytes": 460822389
+    },
+    {
+      "level": 9,
+      "uncompressed": {
+        "bytes": 505942658,
+        "sha256": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb"
+      },
+      "compressed": {
+        "bytes": 459012565,
+        "sha256": "2e25f66aec5f60c9671f145f579670ba8cae48e9cea5724f9ac7767f64b7394a"
+      },
+      "decoded": {
+        "bytes": 505942658,
+        "sha256": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb"
+      },
+      "transfer_package_bytes": 459666237
+    }
+  ],
+  "static_raw_bytes": 50138344,
+  "static_packed_bytes": 12057755,
+  "layout": {
+    "rows": 544982,
+    "columns": [
+      {
+        "column": 0,
+        "mode": "raw",
+        "bits": 32,
+        "thresholds": 118,
+        "splits": 300,
+        "offset": 0,
+        "bytes": 2179928
+      },
+      {
+        "column": 1,
+        "mode": "index",
+        "bits": 7,
+        "thresholds": 65,
+        "splits": 138,
+        "offset": 2179928,
+        "bytes": 476861
+      },
+      {
+        "column": 2,
+        "mode": "index",
+        "bits": 8,
+        "thresholds": 134,
+        "splits": 385,
+        "offset": 2656789,
+        "bytes": 544984
+      },
+      {
+        "column": 3,
+        "mode": "index",
+        "bits": 4,
+        "thresholds": 8,
+        "splits": 76,
+        "offset": 3201773,
+        "bytes": 272492
+      },
+      {
+        "column": 4,
+        "mode": "raw",
+        "bits": 32,
+        "thresholds": 2,
+        "splits": 78,
+        "offset": 3474265,
+        "bytes": 2179928
+      },
+      {
+        "column": 5,
+        "mode": "index",
+        "bits": 3,
+        "thresholds": 6,
+        "splits": 90,
+        "offset": 5654193,
+        "bytes": 204369
+      },
+      {
+        "column": 6,
+        "mode": "index",
+        "bits": 7,
+        "thresholds": 90,
+        "splits": 257,
+        "offset": 5858562,
+        "bytes": 476861
+      },
+      {
+        "column": 7,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 20,
+        "splits": 24,
+        "offset": 6335423,
+        "bytes": 340615
+      },
+      {
+        "column": 8,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 31,
+        "splits": 52,
+        "offset": 6676038,
+        "bytes": 340615
+      },
+      {
+        "column": 9,
+        "mode": "index",
+        "bits": 6,
+        "thresholds": 41,
+        "splits": 70,
+        "offset": 7016653,
+        "bytes": 408738
+      },
+      {
+        "column": 10,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 26,
+        "splits": 37,
+        "offset": 7425391,
+        "bytes": 340615
+      },
+      {
+        "column": 11,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 24,
+        "splits": 30,
+        "offset": 7766006,
+        "bytes": 340615
+      },
+      {
+        "column": 12,
+        "mode": "index",
+        "bits": 6,
+        "thresholds": 41,
+        "splits": 57,
+        "offset": 8106621,
+        "bytes": 408738
+      },
+      {
+        "column": 13,
+        "mode": "index",
+        "bits": 6,
+        "thresholds": 32,
+        "splits": 41,
+        "offset": 8515359,
+        "bytes": 408738
+      },
+      {
+        "column": 14,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 18,
+        "splits": 18,
+        "offset": 8924097,
+        "bytes": 340615
+      },
+      {
+        "column": 15,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 24,
+        "splits": 30,
+        "offset": 9264712,
+        "bytes": 340615
+      },
+      {
+        "column": 16,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 27,
+        "splits": 40,
+        "offset": 9605327,
+        "bytes": 340615
+      },
+      {
+        "column": 17,
+        "mode": "index",
+        "bits": 6,
+        "thresholds": 39,
+        "splits": 65,
+        "offset": 9945942,
+        "bytes": 408738
+      },
+      {
+        "column": 18,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 19,
+        "splits": 33,
+        "offset": 10354680,
+        "bytes": 340615
+      },
+      {
+        "column": 19,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 30,
+        "splits": 40,
+        "offset": 10695295,
+        "bytes": 340615
+      },
+      {
+        "column": 20,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 20,
+        "splits": 25,
+        "offset": 11035910,
+        "bytes": 340615
+      },
+      {
+        "column": 21,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 20,
+        "splits": 29,
+        "offset": 11376525,
+        "bytes": 340615
+      },
+      {
+        "column": 22,
+        "mode": "index",
+        "bits": 5,
+        "thresholds": 30,
+        "splits": 41,
+        "offset": 11717140,
+        "bytes": 340615
+      }
+    ],
+    "comparisons": 471409430
+  },
+  "packed_zstd": {
+    "level": 3,
+    "uncompressed": {
+      "bytes": 467864757,
+      "sha256": "750ba81e70769e6728b5c465520d7a6285ccbc71c5826a1eaee012d6ea5d1109"
+    },
+    "compressed": {
+      "bytes": 428453766,
+      "sha256": "201a4a25b5d0b0ef86d9859751e241c14813d1dc1f1c2382b861c4fa298c468f"
+    },
+    "decoded": {
+      "bytes": 467864757,
+      "sha256": "750ba81e70769e6728b5c465520d7a6285ccbc71c5826a1eaee012d6ea5d1109"
+    },
+    "transfer_package_bytes": 429107438,
+    "installed_package_bytes": 468518429
+  },
+  "seconds": 5.040986291976878
+}

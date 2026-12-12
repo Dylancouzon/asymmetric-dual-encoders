@@ -1,0 +1,180 @@
+{
+  "label": "Exploratory. Diagnostic routing and kernels cannot ship.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "breadth": "6e272060a06867dfa93ebd8db8d7484d21423144d742656a8483236e35b04ce8",
+    "project": "f8cad991004c5171ae70094973f1b41959ef75aa2d49447a16aa07fd2ba96e2b",
+    "studio_input": "407f731634161ec8ef5b80300cf21cdd9a94dfe06df47321ff31e7412a26975f",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "balance_affected": 1832,
+      "compound_affected": 815,
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "balance": 0.8262760572466522,
+        "compound": 0.8288798128728847,
+        "power": 0.8292531832543563,
+        "rotated": 0.8292160398296965,
+        "oracle": 0.8341427778239594
+      }
+    },
+    "esci": {
+      "balance_affected": 240,
+      "compound_affected": 164,
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "balance": 0.7351756248847914,
+        "compound": 0.742099284397255,
+        "power": 0.7463797057335873,
+        "rotated": 0.7468461123483774,
+        "oracle": 0.7541118442698355
+      }
+    },
+    "physics": {
+      "balance_affected": 166,
+      "compound_affected": 133,
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "balance": 0.5928272558699665,
+        "compound": 0.5973602599842271,
+        "power": 0.5986687246407912,
+        "rotated": 0.5984425121359297,
+        "oracle": 0.6047087872901262
+      }
+    },
+    "programmers": {
+      "balance_affected": 150,
+      "compound_affected": 127,
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "balance": 0.5268429557865589,
+        "compound": 0.52797958364875,
+        "power": 0.5315961558027468,
+        "rotated": 0.5320608909506063,
+        "oracle": 0.53739929113758
+      }
+    }
+  },
+  "changes": {
+    "balance minus v1": [
+      -0.006937838953519303,
+      -0.009041599736650457,
+      -0.004849970737506518
+    ],
+    "balance minus u7": [
+      -0.009398095901507881,
+      -0.012294716375226354,
+      -0.006429891905204505
+    ],
+    "compound minus v1": [
+      -0.0031385771747323597,
+      -0.004522389097033764,
+      -0.001880239919508426
+    ],
+    "compound minus u7": [
+      -0.005598834122720938,
+      -0.008206927961948066,
+      -0.0030425234335376126
+    ],
+    "oracle minus v1": [
+      0.005372362729863708,
+      0.004326925088784131,
+      0.006541943320398135
+    ],
+    "oracle minus u7": [
+      0.0029121057818751305,
+      0.0004838822204888257,
+      0.005459374790654393
+    ],
+    "power minus v1": [
+      -0.0007438700426411272,
+      -0.0016134280653629786,
+      7.084457047733437e-05
+    ],
+    "power minus u7": [
+      -0.003204126990629703,
+      -0.005561974631669076,
+      -0.0008177525571894878
+    ],
+    "rotated minus v1": [
+      -0.0005769235843590562,
+      -0.0015770805335752923,
+      0.0004017382321434642
+    ],
+    "rotated minus u7": [
+      -0.003037180532347631,
+      -0.0053682955085201794,
+      -0.000739043832712904
+    ]
+  },
+  "paired": "38c32f1ad41aabca97518daad7fd56ae27dd8aae4c4d192a2aa5a8bcb982b94a"
+}

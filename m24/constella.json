@@ -1,0 +1,11 @@
+{
+  "endpoint": "https://huggingface.co/api/models/Qdrant/constella-zero?blobs=true",
+  "repository": "Qdrant/constella-zero",
+  "revision": "d06c1cc2b0cbf77be922459bfffe063873e69a3b",
+  "hub_files": {
+    "model.npz": "a7007b1a6af120b976f093fd69ddcb5001996ec0b84b5864b4fd25d7af878abf",
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "9b65c0653dbeaf89a76c7109ca9d1b797cc637ea"
+  },
+  "local_tokenizer_sha256": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+}

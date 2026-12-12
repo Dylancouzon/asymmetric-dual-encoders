@@ -1,0 +1,136 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "full": 0.8454831473319906,
+        "scale": 0.8465113600555306,
+        "direction": 0.8546410279574784,
+        "joint": 0.8550457096891736
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "full": 0.7610108167256677,
+        "scale": 0.761980589997725,
+        "direction": 0.7633448642743622,
+        "joint": 0.7636825222571912
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "full": 0.6274867753344134,
+        "scale": 0.6302542854348391,
+        "direction": 0.6453197643966484,
+        "joint": 0.646985721219353
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "full": 0.561452384563181,
+        "scale": 0.5623810561827017,
+        "direction": 0.5829450331159776,
+        "joint": 0.5884619252496611
+      }
+    }
+  },
+  "script": "d3b98fa30fc40f789468838039583f412601730319e46ba5c7ab183982645b84",
+  "references": {
+    "u56": "ab69f6bc140cc8c56528780664368dd2fb0e4ef8af1cfde989c6da0a5541a420",
+    "d17": "4fd25a8bdee41e2ed4f29c11a6cccb309f41d03d52c8af7f112cdba0e1ad2c9f"
+  },
+  "diagnostic": "Privileged per-query projections using full teacher. Development only.",
+  "geometry": {
+    "squad": {
+      "n": 10570,
+      "rank_two": 10570,
+      "inside_sq": 29.69406592434423,
+      "outside_sq": 260.31194486464597,
+      "inside_share": 0.10239120852550117
+    },
+    "esci": {
+      "n": 1024,
+      "rank_two": 1024,
+      "inside_sq": 4.106748985398727,
+      "outside_sq": 7.792252658039221,
+      "inside_share": 0.3451339119415547
+    },
+    "physics": {
+      "n": 1039,
+      "rank_two": 1039,
+      "inside_sq": 5.74663157775138,
+      "outside_sq": 29.384487083420844,
+      "inside_share": 0.1635766749466677
+    },
+    "programmers": {
+      "n": 876,
+      "rank_two": 876,
+      "inside_sq": 6.572982734358039,
+      "outside_sq": 27.92057367982135,
+      "inside_share": 0.19055682909101418
+    }
+  },
+  "changes": {
+    "scale minus full": [
+      0.001423541928885887,
+      8.135622622071047e-05,
+      0.002758286220868385
+    ],
+    "direction minus full": [
+      0.012704391447303412,
+      0.009907555320233033,
+      0.015682015028761476
+    ],
+    "joint minus full": [
+      0.014685688615031505,
+      0.01169673184107416,
+      0.017772510717462112
+    ],
+    "direction minus scale": [
+      0.011280849518417523,
+      0.008481357119629196,
+      0.014178693468818176
+    ],
+    "joint minus direction": [
+      0.0019812971677280935,
+      0.00044823519286780734,
+      0.0035233999154712647
+    ],
+    "joint minus scale": [
+      0.013262146686145615,
+      0.01036730758673642,
+      0.016211389397669335
+    ]
+  },
+  "paired": "0828ff79924a26c222b69cc906d53a86446ce79d49899cbfbc81ec911793f6c8"
+}

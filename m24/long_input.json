@@ -1,0 +1,179 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "original": 0.8445501430261532,
+        "original_wide": 0.8445501430261532,
+        "original_span": 0.8445501430261532,
+        "paste": 0.47278953938724677,
+        "paste_wide": 0.5142051412299624,
+        "paste_span": 0.6087069922432039
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "original": 0.7602599382429769,
+        "original_wide": 0.7602599382429769,
+        "original_span": 0.7602599382429769,
+        "paste": 0.24652963073137257,
+        "paste_wide": 0.46314866350193074,
+        "paste_span": 0.6643544125435584
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "original": 0.6268929918289577,
+        "original_wide": 0.6268929918289577,
+        "original_span": 0.6268929918289577,
+        "paste": 0.3472618063966276,
+        "paste_wide": 0.36952378170627276,
+        "paste_span": 0.48029280165064026
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "original": 0.5603462434592635,
+        "original_wide": 0.5603462434592635,
+        "original_span": 0.5603462434592635,
+        "paste": 0.23030617188599922,
+        "paste_wide": 0.23464177250580587,
+        "paste_span": 0.3740861040917521
+      }
+    }
+  },
+  "script": "ba7a7ec2f10d02f699d86026f385299fb3a05d648365db113647c1f8a81dc33e",
+  "parent": "611bef19733044da7c00daaf849a89ab8e9a972477c7b81329d30520737d76e3",
+  "helper": "d7cb0198b14e42dbfb852fad223707bb9d5a4ee3fe17060d2a0dc462f77bd578",
+  "cases": {
+    "squad": {
+      "original": {
+        "n": 10570,
+        "over32": 0,
+        "over80": 0
+      },
+      "paste": {
+        "n": 10570,
+        "over32": 10570,
+        "over80": 0
+      }
+    },
+    "esci": {
+      "original": {
+        "n": 1024,
+        "over32": 0,
+        "over80": 0
+      },
+      "paste": {
+        "n": 1024,
+        "over32": 1024,
+        "over80": 0
+      }
+    },
+    "physics": {
+      "original": {
+        "n": 1039,
+        "over32": 1,
+        "over80": 0
+      },
+      "paste": {
+        "n": 1039,
+        "over32": 1039,
+        "over80": 0
+      }
+    },
+    "programmers": {
+      "original": {
+        "n": 876,
+        "over32": 0,
+        "over80": 0
+      },
+      "paste": {
+        "n": 876,
+        "over32": 876,
+        "over80": 0
+      }
+    }
+  },
+  "cpp": "8c63eb4451d22f3b4c8d73dd9fae29d53ead26a41c97044cf06d85bcd4da62c6",
+  "library": "56e8265de772026081d4f497b09e68edbaab29e3bdf95fe9a0e9d39bdd62f214",
+  "flags": [
+    "clang++",
+    "-O3",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-ffp-contract=off",
+    "-dynamiclib"
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+  "changes": {
+    "original_wide minus original": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "original_span minus original": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paste_wide minus paste": [
+      0.07115805263568137,
+      0.06466942189476897,
+      0.07758250034779347
+    ],
+    "paste_span minus paste": [
+      0.20763829053197702,
+      0.1963907799478921,
+      0.2190984535258029
+    ],
+    "original minus v1": [
+      0.020794016738826318,
+      0.017270316026256782,
+      0.024365428484839757
+    ],
+    "original_wide minus v1": [
+      0.020794016738826318,
+      0.017270316026256782,
+      0.024365428484839757
+    ],
+    "original_span minus v1": [
+      0.020794016738826318,
+      0.017270316026256782,
+      0.024365428484839757
+    ]
+  },
+  "paired": "0015457c637dcbc50ce72e98ae8aa58fc6621224df8d79c5237c19b859e6c536"
+}

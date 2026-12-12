@@ -1,0 +1,283 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "weighted": 0.8408051153159753,
+        "core2": 0.8410393768991621,
+        "core4": 0.8409714259444341,
+        "combined": 0.8424700868581549,
+        "broad2": 0.8425920981750971,
+        "broad4": 0.8424996701490831
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "weighted": 0.7536988294382738,
+        "core2": 0.7537781569550028,
+        "core4": 0.7535795554789376,
+        "combined": 0.7562339354960056,
+        "broad2": 0.7561189938714293,
+        "broad4": 0.7561675616113837
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "weighted": 0.6182268078946956,
+        "core2": 0.6159536245584749,
+        "core4": 0.6183993606255137,
+        "combined": 0.6199182680248945,
+        "broad2": 0.6170671256678321,
+        "broad4": 0.619870251060429
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "weighted": 0.5495623482556438,
+        "core2": 0.5502295583485481,
+        "core4": 0.5494157690007319,
+        "combined": 0.5567272622169612,
+        "broad2": 0.5574118503622887,
+        "broad4": 0.5564656776355541
+      }
+    }
+  },
+  "script": "d1a67a5d6fba1b043123e5f3e08e8666a2f34e9c286a7b6fbd368482af946717",
+  "build": {
+    "script": "37d551cb71d4b73282986203662bc6556131c8454f40461ff4aea47c1abf3edb",
+    "loader": "dbfde075972e8194c470924ad076cce3326afc133216e14d2abcb28ce55b9f10",
+    "cpp": "8a0a8b8d20c2fcbe23a5f7033b34239d80b5d7e5d6113d980f0ec86e0dceebd1",
+    "library": "67ab3520859bb03938228b269d8e93979d774e048f1268fe220820565cbfeace",
+    "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "helpers": {
+      "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+      "public_table": "431acac076722ffa2d0270b0255b8267bc3cb031306b15bde2a53ad0ee120990"
+    },
+    "u43": "4c014e7ee31c6d349da6b053c7cfb62cacc064e40a778487aa2ad223f5cef79e",
+    "u48": "e8a911b1fa8870d0dcf358d2aa22b01642d99ed1bcfedb53f407201c9ea5452d",
+    "include": true,
+    "numpy": "2.5.2",
+    "flags": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-dynamiclib"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+    "models": {
+      "core4": {
+        "n": 262143,
+        "bits": 4,
+        "sha": "5c395e0335c9e1930d0bb1246889d9004e3940d4398f49f2543193ba32d48477",
+        "bytes": 250923272
+      },
+      "broad4": {
+        "n": 645532,
+        "bits": 4,
+        "sha": "6f5dbe080d9058d35fe8cd91ed5584aec411f182384be28bf5cbe0f905a2e3bf",
+        "bytes": 479018356
+      },
+      "core2": {
+        "n": 262143,
+        "bits": 2,
+        "sha": "71a7d642bd33d2d8fd5fdff5a83e05c60842d813c905eeae5f7f221e3006c47f",
+        "bytes": 184863236
+      },
+      "broad2": {
+        "n": 645532,
+        "bits": 2,
+        "sha": "3a28950f837021020e0740ebb655381f3cf44ed5270194797ae4f6ca180b7e46",
+        "bytes": 316344292
+      }
+    },
+    "seconds": 9.560994832980214
+  },
+  "helper": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+  "validation": {
+    "squad": {
+      "core2": {
+        "n": 10577,
+        "fixtures": 7,
+        "max_error": 4.470348358154297e-08
+      },
+      "core4": {
+        "n": 10577,
+        "fixtures": 7,
+        "max_error": 4.470348358154297e-08
+      },
+      "broad2": {
+        "n": 10577,
+        "fixtures": 7,
+        "max_error": 4.470348358154297e-08
+      },
+      "broad4": {
+        "n": 10577,
+        "fixtures": 7,
+        "max_error": 4.470348358154297e-08
+      }
+    },
+    "esci": {
+      "core2": {
+        "n": 1031,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      },
+      "core4": {
+        "n": 1031,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      },
+      "broad2": {
+        "n": 1031,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      },
+      "broad4": {
+        "n": 1031,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      }
+    },
+    "physics": {
+      "core2": {
+        "n": 1046,
+        "fixtures": 7,
+        "max_error": 3.725290298461914e-08
+      },
+      "core4": {
+        "n": 1046,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      },
+      "broad2": {
+        "n": 1046,
+        "fixtures": 7,
+        "max_error": 3.725290298461914e-08
+      },
+      "broad4": {
+        "n": 1046,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      }
+    },
+    "programmers": {
+      "core2": {
+        "n": 883,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      },
+      "core4": {
+        "n": 883,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      },
+      "broad2": {
+        "n": 883,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      },
+      "broad4": {
+        "n": 883,
+        "fixtures": 7,
+        "max_error": 2.9802322387695312e-08
+      }
+    }
+  },
+  "changes": {
+    "core4 minus v1": [
+      0.013373215361892808,
+      0.01010261654911908,
+      0.016616572494603202
+    ],
+    "core4 minus weighted": [
+      1.8252536257253515e-05,
+      -0.0003680053291117215,
+      0.0003792613161061023
+    ],
+    "broad4 minus v1": [
+      0.0165324777136009,
+      0.013196568980001024,
+      0.01994364210754787
+    ],
+    "broad4 minus combined": [
+      -8.65980348916385e-05,
+      -0.0004558360978310448,
+      0.00024157418291623266
+    ],
+    "core2 minus v1": [
+      0.013031866789785398,
+      0.009856958342234655,
+      0.016245648788011303
+    ],
+    "core2 minus weighted": [
+      -0.00032309603585015367,
+      -0.0011553202223849482,
+      0.0004608872766867079
+    ],
+    "broad2 minus v1": [
+      0.016079204618650235,
+      0.012798720459967723,
+      0.019432816417216187
+    ],
+    "broad2 minus combined": [
+      -0.0005398711298422976,
+      -0.0014152918673605336,
+      0.00028162441574791164
+    ],
+    "core2 minus core4": [
+      -0.0003413485721074073,
+      -0.0011473663263280897,
+      0.0004359309542858951
+    ],
+    "broad2 minus broad4": [
+      -0.000453273094950659,
+      -0.0012915701584338439,
+      0.0003579949695592445
+    ],
+    "broad2 minus core2": [
+      0.00304733782886484,
+      0.0019867388472084454,
+      0.004260951015544354
+    ],
+    "broad4 minus core4": [
+      0.003159262351708092,
+      0.0020415330395285435,
+      0.004415688258140576
+    ]
+  },
+  "paired": "30c85362066442c68e887ed492f4e2baf53b85e86d13bd081586211a4662e6f5"
+}

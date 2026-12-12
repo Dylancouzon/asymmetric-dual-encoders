@@ -1,0 +1,53 @@
+{
+  "script": "6c54e83c29bae906536c0fb0aa6f1d9b6e0319f65d739022f0086f76682e22a8",
+  "loader": "92e93ee40b061556f294974bcf384b9a14163d94ee4e57818ee34d193e8cc754",
+  "source": "a35a602dc82c9db05bf5e02a973e4f8aec931ef37229f32e2f61263ec15aae61",
+  "tasks": {
+    "MLQuestions": {
+      "repeated_positive": 415,
+      "full_v1": {
+        "ndcg10": 0.5195347184883474,
+        "changed": 0,
+        "difference": 0.0
+      },
+      "full_stella": {
+        "ndcg10": 0.6384883741232902,
+        "changed": 0,
+        "difference": 0.0
+      },
+      "unique_v1": {
+        "ndcg10": 0.5739439311631578,
+        "changed": 0,
+        "difference": 0.0
+      },
+      "unique_stella": {
+        "ndcg10": 0.6937341121591654,
+        "changed": 0,
+        "difference": 0.0
+      }
+    },
+    "TempReasonL1": {
+      "repeated_positive": 0,
+      "full_v1": {
+        "ndcg10": 0.0073226212054515755,
+        "changed": 0,
+        "difference": 0.0
+      },
+      "full_stella": {
+        "ndcg10": 0.009997915398175948,
+        "changed": 0,
+        "difference": 0.0
+      },
+      "unique_v1": {
+        "ndcg10": 0.0073226212054515755,
+        "changed": 0,
+        "difference": 0.0
+      },
+      "unique_stella": {
+        "ndcg10": 0.009997915398175948,
+        "changed": 0,
+        "difference": 0.0
+      }
+    }
+  }
+}

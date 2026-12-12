@@ -1,0 +1,19 @@
+{
+  "script": "c86506e0813eeaa30267d32fce4989b1ac89e8d4adbb08a186e18cab753bde64",
+  "parent": "66a757073b351ab555c7d580065eaee81e60c2015e83337fdeb7849c618d298b",
+  "n": 16384,
+  "target": 0.3496821256635485,
+  "mean": 0.1049174815416336,
+  "arms": {
+    "raw": {
+      "prediction": 3.3161616036711505,
+      "error": 2.3842668099705406,
+      "mean_projection": 4.416136264801025
+    },
+    "centered": {
+      "prediction": 0.6386215346276458,
+      "error": 0.4263900791523838,
+      "mean_projection": 1.6431654691696167
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "terms2": 0.8445501430261532,
+        "recomputed": 0.8445028393364655
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "terms2": 0.7602599382429769,
+        "recomputed": 0.7602599382429769
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "terms2": 0.6268929918289577,
+        "recomputed": 0.6268983960632478
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "terms2": 0.5603462434592635,
+        "recomputed": 0.5603688538483148
+      }
+    }
+  },
+  "u57": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+  "script": "0d8914b047294d05a81b9da258f0b5ac870fa25d69cae4c3cf4d20703a23f42d",
+  "stats": {
+    "squad": {
+      "coefficients": 3385,
+      "queries": 2651,
+      "features": {
+        "43": 4211,
+        "39": 1666,
+        "42": 2
+      },
+      "l2": [
+        1.1608406325080978e-07,
+        0.0033771575661376116,
+        0.004972905125468959,
+        0.006151213776320219
+      ]
+    },
+    "esci": {
+      "coefficients": 0,
+      "queries": 0,
+      "features": {},
+      "l2": [
+        9.298352665609855e-08,
+        1.3249916364088676e-07,
+        1.4756132586057898e-07,
+        1.6358391974335973e-07
+      ]
+    },
+    "physics": {
+      "coefficients": 171,
+      "queries": 139,
+      "features": {
+        "43": 223,
+        "39": 85
+      },
+      "l2": [
+        1.0545366535552603e-07,
+        0.003240560460835695,
+        0.003631946933455762,
+        0.0053605311550199986
+      ]
+    },
+    "programmers": {
+      "coefficients": 130,
+      "queries": 106,
+      "features": {
+        "42": 1,
+        "43": 166,
+        "39": 69
+      },
+      "l2": [
+        1.0393790716989315e-07,
+        0.003217650402802974,
+        0.0034621701925061643,
+        0.006013414356857538
+      ]
+    }
+  },
+  "changes": {
+    "recomputed minus v1": [
+      0.020789194472239703,
+      0.017258948307982788,
+      0.024357378412199367
+    ],
+    "recomputed minus terms2": [
+      -4.82226658661271e-06,
+      -2.781807414160486e-05,
+      1.160104855360446e-05
+    ]
+  },
+  "paired": "03e1b44063ee7f0f6b4872018385940b2b59fb7f590e7125b51c866b37d6d9ea"
+}

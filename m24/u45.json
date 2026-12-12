@@ -1,0 +1,267 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "public": 0.8365086306855304,
+        "complete": 0.8414073494578035,
+        "factor": 0.8400220308676877,
+        "average": 0.8404746689856982
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "public": 0.7539128402455244,
+        "complete": 0.7515932500458631,
+        "factor": 0.7521090920968505,
+        "average": 0.7526101796154694
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "public": 0.609206035136274,
+        "complete": 0.6093629244340183,
+        "factor": 0.6073082323389964,
+        "average": 0.6094965184100156
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "public": 0.5457597363838359,
+        "complete": 0.5396542532887053,
+        "factor": 0.5374482986575375,
+        "average": 0.5398587028210936
+      }
+    }
+  },
+  "script": "82b157430326d84dbee44eef593a885d9349e8e961a7774c915082934c4126cb",
+  "model": {
+    "job": {
+      "script": "0c66c028bb63bf422917faa3131bc46f8ea1fa9a506efdd727de2e6306109b72",
+      "teacher": {
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "_paths": "02907db427add704a3aea996fed6fc42700092329f8d310f3eb56d0f5592abbe",
+        "encoders": "e3c88e04cbcb62b12d9f0cad735d00b673f23cfa1628752d3804f0d3356be9d3"
+      },
+      "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+      "encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+      "keys": "a144625d68dd3655755aaffb6082aa5b2fd10768c49e17e5a8fdf398f819e668",
+      "table": "0ecbc53b8d2c1694e4fb1ac41eb1d322d2d244c3b24d97c315cedc9b85fdcbde",
+      "n": 23695,
+      "reps": [
+        1996,
+        1997,
+        2000,
+        1999,
+        2003,
+        1998,
+        2054,
+        2129,
+        2128,
+        5292,
+        15775,
+        23939,
+        1050,
+        1040,
+        1038,
+        4983,
+        17126,
+        12360,
+        21918,
+        1054,
+        6643,
+        14209,
+        1049,
+        1048,
+        14855,
+        7842,
+        17200,
+        1047,
+        1042,
+        14525,
+        12436,
+        1056
+      ],
+      "seed": 20261223,
+      "numpy": "2.5.2"
+    },
+    "probe": {
+      "job": "e4006803d95540789b8c1291c12e9329b58b4214bdba1663c80fc6581fa0a607",
+      "torch": "2.8.0",
+      "prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+      "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+      "agreement": 0.9999997615814209,
+      "parts": [
+        "ce2386002fb2ef110b79542b7724a48a58dc2138131cc4a57f0d6f2242a62cb2",
+        "b53c7f2631fd59b61680deaea3c5e111509729f136f5c4e762ef96a176ecafba",
+        "773c2af4c746e522bbe6c62d61c5e6ab83c373e5c1ddedc8b3492bbd1c2ec350",
+        "9aa7cc8b25da6f32c9ee31339c01c4cd3d36bc9d6c763907148146db59d9db95",
+        "1dc67ef12148ed97c9c5f8d432e5020bcfc35b406795d22cb26c02efb68335db",
+        "f86c27038771f5eb6eed2ca81c98ebca6bbb84a4d76a3eac914304f071f8ff72",
+        "43ca747249c6db0b6449534d6d69fb10e3dcc622f28d24ef3bacf70744d76b45",
+        "24570fa603ffebcdee48abd03d1cc7ace460943501ba656a2b3f8c1dacf47e66",
+        "ac662e80a72de797acd461cc79a9069a8db70d171d8b503bfa1adc5970c26d4d",
+        "3dea5787bb7b17e9125c0372d3d1076556bd882c8f66e31ddefef10f0a752b7c",
+        "90d4c853e960c9ef7d786be7940f4ac35303ed04b7e81b4497dbc5530d49d5c5",
+        "a5ae835233085a6fd4df30e035e6b55c8a604d80ce2d198f5d4aca68f50c19af",
+        "fca538683aeb36be933f7e4d7d219a64841b58c7daf70acadf364a4af3694295",
+        "a2b24601ba2f17e052124f78724ecef8bbe47b91ea94ea411b068b28427e04b2",
+        "d5ca94bd857bf608127f503315d49676074d5113372d6e246ba632752174d11b",
+        "2c50038e7a283af4bcf17e5ce9681fc6a8da716c80962ccb7c9ff41e6651f898",
+        "efc82a072f0d5b809a5768f3ec0064589520728703d6367e73170777571b213f",
+        "03b28051637fffe0c68c25efed05b70929ca256890585531dc74e4c5b20ed002",
+        "7e778c6bd4bc453ec977b3ecb4495cfa1398450375bb1373be8aba03c65b6fe0",
+        "4bba0d9a04c65bd2a514ca5284395dae7bb2fd7e47b0664adfc3f99415af73b2",
+        "e72299ce8bad0e496b090f24b5bacf57b879a6db129617c4cd30cf75dff1df77",
+        "751e1facc3e78460e3ace5476ee35c258613c1d8a27af9efc0ab881c2a793bb8",
+        "9bc254a2cff1a8791b1d018103e87f02f9ef0e48031d033b81d29be392ad6660",
+        "17193ca2e232d332c3b6ef5636d9513a5719ddb727fbe331df49ac2281e6801a",
+        "c9c9747246956953beb25243b80a0a839145e048f923a667a60b98edd3db42a7",
+        "77b52ca2fc65d1ef603b89ea4351bb0a3b143a6e5c50666707991fdefb00e934",
+        "b47956b94763089f24d9caafbff7832c08b21930016ca6a34d1cbc0dd2ac277c",
+        "d1f721936f3de6d21636c387e0ec1de3fd4e51aeed1a2c74b9c2c88241451803",
+        "01cc60bf17bca8e76772a98b576051d1c9a7795548d561860667a263af88582c",
+        "51369fd683d2ccc596ce51afeb25c602abf639b9b444ac2eb0a8f3a96cf19ea5",
+        "75399b1ece97f354f3657640a142202774aca2b07aa983c0d8c4823c33b34c62",
+        "b0c43a693ae0f1c3173d8688df0f55edc5330e12d538f8747bd66438638ce847",
+        "6772205eb635d80e34d6f5e373c97b6836c310723398adf8af694fd4df06fe74",
+        "80bee20c0a6b1af094093cc197b971bee1c0952157c9a54e843a3a999ec4faa6",
+        "9800c3ef55d108a528a74e6f2d24439c542a33d0d2642e7c593863d6a325b877",
+        "7296b1cca71d3855e041454593b64437716939bab9b8559bbbf1bc8adb2176f8",
+        "4428ab970cebe80f9a493832492372318144d82d9391b42830cd7669cf1d23fd",
+        "6dbc2bfefc862ddb838ee7afaed923a90bc72a5530f94c40574309cb32ff3c9a",
+        "4065ddbd322f37bcaafed2564d0c7e864389eee7085a2aa941d90ebd1b5fd2da",
+        "da44475808765d4944596a8664ed4635333ba53a6e13f3e34363ddb90ef7478b",
+        "4048eaeaab4e23f3bc662846996d287c53071ab5729b14fc4c5ed7f1c83c5cfb",
+        "8d04c50eaac48bd6ee7d54fbebef1d3bde6f7441f19d8f79081f30dedcdc46c2",
+        "78830ff7f7988fb9fc85e539b0af074709e98b795d0381c5199e572f0b6097cd",
+        "0bcf34840357ca911f26fff265e714c3538f41f8b51c6fd883ca8e846659aa84",
+        "02f92ec6fb7e9c4dcaa532719ca25c6fcd7dceb49104acdd0c37f2cf14449ac3",
+        "94e87be8aec1d6d4a4c95da31e044629609bf4c9cb72a486fed4f55b8243b5b5",
+        "e9ccfb221cb8c5ac90b044bd26a2aff6a6734aa489d2a11b12b33d375fa197fc",
+        "399f6e88d8cf6c41fc83504872765729c243343d1fc60664c1c2e343024c6e4f",
+        "27d89171fba106b3ef04ca44aaf1f1b96f06b4ca69d8933007690d50658ae920",
+        "8e8c6051e1a24197f6aa99ef6df996729879b9f03632770591dd334c2e154c89",
+        "b78d996d817776a00b21c5f0063f407dcbd2104b4952a00ae1550bd502b514f3",
+        "9743dbabce9e702870f26243585c7fdb26595341cadcf1849f0040808c3edf05",
+        "15f3b182263ac0c4ccd83033d697453ab62e3b2a50eba633e40f0fcd19a8c072",
+        "3d6b8908d6a8ed8798e4cbe489a981e23bae79e58b6f2900a1b0c804b2a83c1c",
+        "1d111927441fad1f6c475c6cf0439af8ca0f67e18a2bbde3d4906935cb2f4fe7",
+        "fb37a64693c07e3a6edd14a058e8ab8c9cbf954fff81cfe3ea6426aaac0c7428",
+        "83023bcdabed8bedddf35bc8b2f2d271c003041f1a76c2aae5d0b7edd45f8e36",
+        "c4e4bbf6d5a31ec7c8a265c8d375397111552c971df72b7b81c7154954c2479f",
+        "6c4357d66ebe3ea93d9657ceacbef3f221b5f2b683ef7a886984c02ef7f88e09",
+        "0010ec2a400c5a6e51473fb52a6895ca3f2fce2d471e3b63db324c382382b0e1",
+        "e103175be569b93edd7d397ef5f59bf00310ae4e5b4d5ec25e8e427799045b89",
+        "242b32a5de7a962b477586e34f1595cbe56da4dacefad840b52372cbb9a9311b",
+        "319ce571ac1ee309b709bf5f6c50ff66f20478ffd0ac8e88ab737c29acc664ee",
+        "9098ac5447e3dede5e942719c07676d2249563e9224a570f8a45758190034333"
+      ],
+      "seconds": 3490.572327083006
+    },
+    "script": "855c13bb213f148ed07f38331780e2fada346ba89cd8e0475eb2c0922e4a186d",
+    "numpy": "2.5.2",
+    "penalty": 0.0001,
+    "fraction_error": 0.42998272324710307,
+    "file": "9ea0906ae3c996bcf47dafbcfe9999e67f74a7065e44c6dcc9a7720d9ab85901",
+    "bytes": 163037726,
+    "uncompressed": 3105759232,
+    "seconds": 25.169778040988604
+  },
+  "u42": "31ea2c527d2fbc6cbe89c1acfc4515acf588b2f982e73151170af0b239f13f6f",
+  "coverage": {
+    "squad": {
+      "eligible": 102858,
+      "edges": 113039,
+      "changed": 10568
+    },
+    "esci": {
+      "eligible": 1853,
+      "edges": 2711,
+      "changed": 750
+    },
+    "physics": {
+      "eligible": 8440,
+      "edges": 9619,
+      "changed": 1028
+    },
+    "programmers": {
+      "eligible": 7880,
+      "edges": 8696,
+      "changed": 873
+    }
+  },
+  "changes": {
+    "complete minus v1": [
+      0.008286131906086009,
+      0.005274792556365064,
+      0.011218350586556977
+    ],
+    "complete minus public": [
+      -0.0008423663061935975,
+      -0.0034794854713376152,
+      0.0016647963805235628
+    ],
+    "factor minus v1": [
+      0.007003601089756497,
+      0.0041428032956682655,
+      0.009939618733577855
+    ],
+    "factor minus public": [
+      -0.002124897122523106,
+      -0.004699477582673579,
+      0.0003981118421406533
+    ],
+    "average minus v1": [
+      0.008391705057557666,
+      0.005484157880806563,
+      0.011354814369904848
+    ],
+    "average minus public": [
+      -0.0007367931547219405,
+      -0.003257087657575149,
+      0.001694593905963867
+    ],
+    "factor minus complete": [
+      -0.0012825308163295084,
+      -0.0025670191866953513,
+      -2.448193932959528e-05
+    ],
+    "factor minus average": [
+      -0.0013881039678011664,
+      -0.002939715442115077,
+      0.00011501409921093436
+    ]
+  },
+  "paired": "9e1e34c071b1c167b926e2dbfeb55f60982cb24e5eae3d6f95323f3cf360e4c3"
+}

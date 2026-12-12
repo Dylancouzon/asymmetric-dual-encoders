@@ -1,0 +1,283 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "ends": 0.8405957682892359,
+        "union_rules": 0.8396280825398507,
+        "native4": 0.8407465452722341,
+        "native8": 0.8405957682892359
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "ends": 0.7559402806634308,
+        "union_rules": 0.7548238198948588,
+        "native4": 0.755177982932727,
+        "native8": 0.7559402806634308
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "ends": 0.6096207173333158,
+        "union_rules": 0.6088968221057562,
+        "native4": 0.6103171702188986,
+        "native8": 0.6096207173333158
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "ends": 0.5474459895153118,
+        "union_rules": 0.5455751042655738,
+        "native4": 0.5473690469446402,
+        "native8": 0.5474459895153118
+      }
+    }
+  },
+  "script": "8d1a220a7017dbc4a714932502c30fdd86ee414bdb798a381fc18dbf205f00c5",
+  "parent": "61957205f5cad479a9807bb40c42af4ecfa51fb70bd81b649c78c68c3f7fda6f",
+  "build": {
+    "files": {
+      "extra8.npz": {
+        "sha": "7ae0bca460874c99adfb41618f99d0536bec180adf0a7cc11f41b71ced792a09",
+        "bytes": 173085894
+      },
+      "extra4.npz": {
+        "sha": "0d79023d06c0a7b36cdcb46181b6c309f615a90981a10a01bc507caf21331fbf",
+        "bytes": 96982202
+      },
+      "shared.npz": {
+        "sha": "2e588abae827033f7d5b132a17df50c29c366e1e7910c7627995646053f6b0af",
+        "bytes": 35333870
+      },
+      "packed.npz": {
+        "sha": "5d186e7a53dcb9f8b811c90ecbdb154908aaa4480e6e67269d70d3b63d09c665",
+        "bytes": 1961202
+      },
+      "tokenizer.json": {
+        "sha": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+        "bytes": 619472
+      },
+      "model.safetensors": {
+        "sha": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+        "bytes": 31376776
+      }
+    },
+    "sizes": {
+      "native4": 166273522,
+      "native8": 242377214
+    },
+    "native": "a347e8b009f8eb20025d23fa99d5cbf9fbf0a80f05b41ac36cc1ec0d90ffd4df",
+    "flags": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-dynamiclib"
+    ],
+    "u30": "61957205f5cad479a9807bb40c42af4ecfa51fb70bd81b649c78c68c3f7fda6f",
+    "support": 30729,
+    "scripts": {
+      "word_native.cpp": "735b3667e30663a4d37bd2cbf55128b93232a05ed49e383cdff4045709c2c4c8",
+      "word_native.py": "78cda7a1d489a45dea55b0ab0a77026cc0a98f397b8f19d502048dbc90ec624f",
+      "local_zero.py": "152169eceb2ff181218ad17386fdb5288047dd834c1650333c28f32b45d0d1cb",
+      "masks.cpp": "022505cbc5ea2eeb17a8229abeb5b7a54959e428c83c5032a42faf73f66ed0e5",
+      "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+    },
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)"
+  },
+  "tests": {
+    "synthetic": {
+      "4": {
+        "n": 169,
+        "changes": 64,
+        "verified": 169,
+        "max_difference": 0.3154170513153076
+      },
+      "8": {
+        "n": 169,
+        "changes": 64,
+        "verified": 169,
+        "max_difference": 0.3056589365005493
+      }
+    },
+    "squad": {
+      "4": {
+        "n": 10570,
+        "changes": 0,
+        "verified": 197,
+        "max_difference": 0.10350627452135086
+      },
+      "8": {
+        "n": 10570,
+        "changes": 0,
+        "verified": 197,
+        "max_difference": 2.0945876144651265e-07
+      }
+    },
+    "esci": {
+      "4": {
+        "n": 1024,
+        "changes": 0,
+        "verified": 76,
+        "max_difference": 0.10291508585214615
+      },
+      "8": {
+        "n": 1024,
+        "changes": 0,
+        "verified": 76,
+        "max_difference": 1.7755100145677716e-07
+      }
+    },
+    "physics": {
+      "4": {
+        "n": 1039,
+        "changes": 0,
+        "verified": 77,
+        "max_difference": 0.09275926649570465
+      },
+      "8": {
+        "n": 1039,
+        "changes": 0,
+        "verified": 77,
+        "max_difference": 1.8156033831928653e-07
+      }
+    },
+    "programmers": {
+      "4": {
+        "n": 876,
+        "changes": 1,
+        "verified": 76,
+        "max_difference": 0.23507937788963318
+      },
+      "8": {
+        "n": 876,
+        "changes": 1,
+        "verified": 76,
+        "max_difference": 0.22783707082271576
+      }
+    }
+  },
+  "helpers": {
+    "unseen_repeat": "c803304902190896d0b99f086a5f8dbfd760c8b809518a78b7717b89feb6dcdf",
+    "dict_inputs": "3dc65255ba118fa7644269cad7b9b2aa54c37ff0135e083b14b87f7ea5c4d1d1",
+    "rank_loss": "e0c465b4f8920199e21e5512c3944f4bafd5cfe85c38165e0e9cf53d75fdd705"
+  },
+  "changes": {
+    "native4 minus ends": [
+      1.9973918014341187e-06,
+      -0.00039558469227797565,
+      0.00042920956793145133
+    ],
+    "native4 minus union_rules": [
+      0.001171729140615116,
+      0.000371798843614117,
+      0.0020194986435114787
+    ],
+    "native4 minus v1": [
+      0.011184373941613446,
+      0.00820296353510716,
+      0.014227617792986362
+    ],
+    "native8 minus ends": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native8 minus union_rules": [
+      0.001169731748813682,
+      0.00048454452410372277,
+      0.0019155667743060087
+    ],
+    "native8 minus v1": [
+      0.011182376549812016,
+      0.008201616526886371,
+      0.014271476185597992
+    ],
+    "native4 minus native8": [
+      1.9973918014341187e-06,
+      -0.00039558469227797565,
+      0.00042920956793145133
+    ]
+  },
+  "paired": "80088c1a3d4faff5d707a0ac31eec54b8e820ba73727e1ecc7a2fea6542777e4"
+}

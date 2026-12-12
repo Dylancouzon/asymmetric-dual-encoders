@@ -1,0 +1,207 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "clean": 0.8446591562419103,
+        "transpose_v1": 0.7477981962333812,
+        "transpose_compact": 0.7693349090150255,
+        "transpose_full": 0.7696946404512283,
+        "delete_v1": 0.7607686497908277,
+        "delete_compact": 0.7799274778258986,
+        "delete_full": 0.7801592624057019,
+        "join_v1": 0.7782417812230712,
+        "join_compact": 0.7907788106661681,
+        "join_full": 0.7910533566337672,
+        "front_v1": 0.30416560518867103,
+        "front_compact": 0.3171557720055743,
+        "front_full": 0.3171557720055743,
+        "back_v1": 0.30416560518867103,
+        "back_compact": 0.3171557720055743,
+        "back_full": 0.3171557720055743,
+        "signature_v1": 0.03954563876271753,
+        "signature_compact": 0.0475543723742185,
+        "signature_full": 0.0475543723742185
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "clean": 0.7588277796193541,
+        "transpose_v1": 0.5781293535016472,
+        "transpose_compact": 0.5972185208631948,
+        "transpose_full": 0.5984121897410948,
+        "delete_v1": 0.6111615532793292,
+        "delete_compact": 0.6302489222548917,
+        "delete_full": 0.6316017691480561,
+        "join_v1": 0.677334663094532,
+        "join_compact": 0.6844193210039899,
+        "join_full": 0.6848854992215636,
+        "front_v1": 0.11554386245474983,
+        "front_compact": 0.20651380365073307,
+        "front_full": 0.20651380365073307,
+        "back_v1": 0.11554386245474983,
+        "back_compact": 0.20651380365073307,
+        "back_full": 0.20651380365073307,
+        "signature_v1": 0.0934792765005446,
+        "signature_compact": 0.1023348116120721,
+        "signature_full": 0.1023348116120721
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "clean": 0.6264638857983444,
+        "transpose_v1": 0.5175939942735628,
+        "transpose_compact": 0.5379374658861505,
+        "transpose_full": 0.5396119911808039,
+        "delete_v1": 0.534168981860898,
+        "delete_compact": 0.5535519840220097,
+        "delete_full": 0.5557509106114237,
+        "join_v1": 0.5515977254205703,
+        "join_compact": 0.5692878556103248,
+        "join_full": 0.5701935168380189,
+        "front_v1": 0.2978298453387407,
+        "front_compact": 0.3360271893649148,
+        "front_full": 0.3360271893649148,
+        "back_v1": 0.2978298453387407,
+        "back_compact": 0.3360271893649148,
+        "back_full": 0.3360271893649148,
+        "signature_v1": 0.1414367135547423,
+        "signature_compact": 0.13105264002266176,
+        "signature_full": 0.13105264002266176
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "clean": 0.5589791864292987,
+        "transpose_v1": 0.44547679510216887,
+        "transpose_compact": 0.4666540295039709,
+        "transpose_full": 0.46745218531315746,
+        "delete_v1": 0.45291568754598127,
+        "delete_compact": 0.4771672815123465,
+        "delete_full": 0.47830364785366336,
+        "join_v1": 0.47185132503024524,
+        "join_compact": 0.48637821164999534,
+        "join_full": 0.48725382745889906,
+        "front_v1": 0.16172903316205478,
+        "front_compact": 0.16395095982377694,
+        "front_full": 0.16395095982377694,
+        "back_v1": 0.16172903316205478,
+        "back_compact": 0.16395095982377694,
+        "back_full": 0.16395095982377694,
+        "signature_v1": 0.011754961570543222,
+        "signature_compact": 0.009260943847176007,
+        "signature_full": 0.009260943847176007
+      }
+    }
+  },
+  "sources": {
+    "compact_noise.py": "a279615d3b0cb42ab6156cdb950926be530c683bbf683f2b49dacb830ddd9bb1",
+    "compact_zero.py": "2b05fd7c9c0868daaa3f08137fc17c990dd14bd6269b6f55f8a1bb949c46ff76",
+    "compact_build.json": "e2ee647520810baf9ab34634952233529756cd08ed6a85e6dd30102e1919a1ee",
+    "compact_check.json": "e103865a94bada5a236c7cfb8466c3e2d9ec103e5067ff671d062261b1bb916a",
+    "challenge.py": "63ec5ac40e998b3182f61c5ee31b9698e81f7683178dce0c932884bad9f7b395",
+    "challenge.json": "6c3a78eac5e5e6369de6fa2414aa181d0b1c60b6a267e3fb8d40ebab3c011a69",
+    "shared_row.json": "1313169ff4b628cd982386a33ad4b0810b443b42a6a02a80003384d8de6ccec3",
+    "fastzero.py": "d7a99fb2d617294a9c8147850f2efdf957692a82abe2c391c11c67b52dcc8ec0",
+    "fastzero_test.py": "a158c7da7c1ab2b05d6d948dfb0583acc643b9bca6e6014382aa12cfc9d2d87c",
+    "generalize.py": "d7cb0198b14e42dbfb852fad223707bb9d5a4ee3fe17060d2a0dc462f77bd578"
+  },
+  "changes": {
+    "clean minus v1": [
+      0.020014189621715348,
+      0.016499919477071783,
+      0.02350192979266204
+    ],
+    "transpose_compact minus transpose_v1": [
+      0.020536646539395416,
+      0.016717687513827184,
+      0.02444414201460345
+    ],
+    "transpose_compact minus transpose_full": [
+      -0.0010065203544857475,
+      -0.001656904488163161,
+      -0.0003568506104214942
+    ],
+    "delete_compact minus delete_v1": [
+      0.020470198284527587,
+      0.016591973433963188,
+      0.0242431923913338
+    ],
+    "delete_compact minus delete_full": [
+      -0.0012299811009246662,
+      -0.0018388120660087167,
+      -0.0006616071121692606
+    ],
+    "join_compact minus join_v1": [
+      0.012959676040514831,
+      0.009540553499905352,
+      0.016555665857595932
+    ],
+    "join_compact minus join_full": [
+      -0.0006305003054427709,
+      -0.0010976364225453077,
+      -0.00022545460964725934
+    ],
+    "front_compact minus front_v1": [
+      0.03609484467519569,
+      0.02933268376358802,
+      0.04281821007306051
+    ],
+    "front_compact minus front_full": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "back_compact minus back_v1": [
+      0.03609484467519569,
+      0.02933268376358802,
+      0.04281821007306051
+    ],
+    "back_compact minus back_full": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "signature_compact minus signature_v1": [
+      0.0009965443668951681,
+      -0.0021198821107085487,
+      0.004136514654642607
+    ],
+    "signature_compact minus signature_full": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "paired": "075fb0db0cc4da7027c9f335e91e5d12c24b4eb461dac6362595701344b12595"
+}

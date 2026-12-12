@@ -1,0 +1,109 @@
+{
+  "status": "exploratory, four known-test sets, exact nDCG@10",
+  "helper_sha": "bc89c607b91c7e8aeef39b2cbe450400702f12475b7a2507033dae0bbc2ce4bb",
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "baseline_sha": "75a38ec3b49bea005f92fd5dd25b0e5078038d95394a9545a978d20f2577c824",
+  "cache": {
+    "work/enc/e8-six-scifact-docs-fp16-4c2362829d4c": [
+      "b1b4849501fb85c526c4b3b0bea59aefbb956ba710d5bc287e777893cc0da095",
+      "e6b144d9f7909669bda3a81014026d60a050147cfa176b2d808a1dd1dc3929b1"
+    ],
+    "work/enc/e8-six-nfcorpus-docs-fp16-6d2862ddd521": [
+      "4ebff48a71a6bc034de22049bac65dbcdf4e7b42f853ff732157052807581d37",
+      "25f1ee1a8e30f8708719797bcbc9500d425b28ad97f7d605c956b5fe3b3b1494"
+    ],
+    "work/enc/e8-six-scidocs-docs-fp16-bfd278adbb21": [
+      "ad7dd24ee5569b32af066266e45d3b65b6e4563fc76bc4b4dc401348cf1383f4",
+      "a1d96a065fafa1f635128bfbd0d1539dac576166031d1fb10213a63c30adcd83"
+    ],
+    "work/enc/e8-six-arguana-docs-fp16-a0d5998685e7": [
+      "91f18457f2a0de1e043884f7adf73f9b5050073c5fc80e5525520337491f455c",
+      "325c4b2639cc1bdaabd9ae41d437add2ea01f29b48223fb59b3ab3a4c05dfe84"
+    ]
+  },
+  "sets": {
+    "scifact": {
+      "n": 300,
+      "docs": 5183,
+      "terms": 14651,
+      "postings": 805025,
+      "ndcg": {
+        "zero": 0.6096943021470217,
+        "idf_control": 0.6264835484802244,
+        "postings_only": 0.5293121201496223,
+        "add_0.25": 0.673696663138286,
+        "add_0.5": 0.6770530962739344
+      }
+    },
+    "nfcorpus": {
+      "n": 323,
+      "docs": 3633,
+      "terms": 14019,
+      "postings": 590008,
+      "ndcg": {
+        "zero": 0.31262710079488687,
+        "idf_control": 0.3174487078025826,
+        "postings_only": 0.28618401099653074,
+        "add_0.25": 0.34907347126222743,
+        "add_0.5": 0.3529371499008902
+      }
+    },
+    "scidocs": {
+      "n": 1000,
+      "docs": 25657,
+      "terms": 22204,
+      "postings": 3073804,
+      "ndcg": {
+        "zero": 0.16775362105903857,
+        "idf_control": 0.17271152746562018,
+        "postings_only": 0.13047523643948905,
+        "add_0.25": 0.18931792646120266,
+        "add_0.5": 0.19077300891651588
+      }
+    },
+    "arguana": {
+      "n": 1406,
+      "docs": 8674,
+      "terms": 20480,
+      "postings": 1040741,
+      "ndcg": {
+        "zero": 0.5918052057569367,
+        "idf_control": 0.5946571225615112,
+        "postings_only": 0.450427532083111,
+        "add_0.25": 0.6036375221937499,
+        "add_0.5": 0.591258876989286
+      }
+    }
+  },
+  "script_sha": "fbfb069fabc5490f2c1836a651dfc28019d87d178a0ee1a079cc2b3c76e62478",
+  "method": "Untrained, per-collection posting aggregates for retrieval. No export.",
+  "mean": {
+    "zero": 0.42047005743947097,
+    "idf_control": 0.42782522657748456,
+    "postings_only": 0.34909972491718827,
+    "add_0.25": 0.45393139576386643,
+    "add_0.5": 0.45300553302015667
+  },
+  "delta_CI95_vs_zero": {
+    "zero": [
+      0.0,
+      0.0
+    ],
+    "idf_control": [
+      0.005003185241940071,
+      0.009892550304035378
+    ],
+    "postings_only": [
+      -0.0857533080319526,
+      -0.05690555578518752
+    ],
+    "add_0.25": [
+      0.02688531096312831,
+      0.040126773409953784
+    ],
+    "add_0.5": [
+      0.0241486350642511,
+      0.0409847531782889
+    ]
+  }
+}

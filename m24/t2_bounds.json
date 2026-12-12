@@ -1,0 +1,211 @@
+{
+  "label": "Exploratory ID ambiguity only. Registered T2 incomplete.",
+  "job": {
+    "revision": "69916e31c68aa5963c00248fd7f0bc12d04fd235",
+    "questions": "e25066f4eff3843dd0f3df0d1348113471e072e75007ffe390a0aa83f2a80af2",
+    "documents": "6b0747bf160af9427b12101537d53056ac592ada9831c1a98ae01fa50a8d2a9f",
+    "lock": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+    "train": "32cbdc27d9932b8de5bf016f8a4002916339feebee5a4a42d57edac444255d9b",
+    "dev": "af25539d0bcda277704f6827bd5a5fc80ad19a711d8940cd3c720b22db19d063",
+    "scripts": {
+      "enterprise.py": "3e66d3b0df68ed46fb7ff1b2f03ccc60520adb146d91edb5e3cf1d3357c4e92c",
+      "enterprise_index.py": "27224e9625fe6232c1072f9b97436611cab7d1f88135f20c2b2254b2bea31bc2",
+      "ENTERPRISE.md": "eb077cfda6317ce010a91a30dccf87f3cfe41472fde4cf8e2886800ce0fcfc2e",
+      "transfer.py": "2ae2e383324db6759c4fb40f37422342674d460033c109c97a855150b74c94ea",
+      "transfer_data.py": "70c402f221391e135ce59174250b180b73454e7492d7860f9e5ebc2b17de84d9",
+      "transfer_docs.py": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+      "transfer_pins.json": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+      "TRANSFER.md": "e708bef55be11f9e87408fbac22c4b4b18cdf70e77f81ed6c68e3c1baa517119",
+      "public_words.py": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+      "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+      "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+      "enterprise_bounds.py": "3af6c08b7939dccb430876dc910d05446c121c8e519c6ebdb68c67ab5eaee0d2",
+      "BOUNDS.md": "92f357c2bcc0a3361751d03874a7f37086a5b05b4b1b5cacd56dd641bbb0a5eb"
+    },
+    "ids": "7ddb5c6c376030294e66f3e5a99c4a23ae40c23a573114f654be61848039a75a",
+    "texts": "ee7ff1be4a788884e97404367e9e9303e584511a794d58d58b2d7c19e7f7efa1",
+    "grades": "a0a9e06d6c4e1672d0370da3e65b62e70833aa6651f7a699c6f227b756aff621",
+    "ordered_docs": "28fc7334491a006a3ed4f0d853190d085fc2bd12da322d99a3ef4f6975d42825",
+    "input": {
+      "source": "6b0747bf160af9427b12101537d53056ac592ada9831c1a98ae01fa50a8d2a9f",
+      "teacher": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+      "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+      "code": "27224e9625fe6232c1072f9b97436611cab7d1f88135f20c2b2254b2bea31bc2",
+      "base": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+      "ids": "a3f58abac6ba0aee93082e5a29b01f7fa94d6cb2f9805fb45f4984e9274cbe76",
+      "n": 511962,
+      "machine": "studio",
+      "step": 512,
+      "pyarrow": "25.0.1"
+    },
+    "n": 470,
+    "skipped": {
+      "high_level": 10,
+      "info_not_found": 20
+    },
+    "duplicate_questions": 0,
+    "fallback": 205,
+    "truncated": 0,
+    "affected": 412,
+    "first": 219902,
+    "second": 219903,
+    "vectors": "cc64f18ecedea05d34ccef4e7a1beb7783202ad345710804745aca461fed8bce"
+  },
+  "worker": {
+    "spec": {
+      "source": "6b0747bf160af9427b12101537d53056ac592ada9831c1a98ae01fa50a8d2a9f",
+      "teacher": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+      "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+      "code": "27224e9625fe6232c1072f9b97436611cab7d1f88135f20c2b2254b2bea31bc2",
+      "base": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+      "ids": "a3f58abac6ba0aee93082e5a29b01f7fa94d6cb2f9805fb45f4984e9274cbe76",
+      "n": 511962,
+      "machine": "studio",
+      "step": 512,
+      "pyarrow": "25.0.1"
+    },
+    "agreement": 0.9999998807907104,
+    "blank": 0,
+    "truncated": 484060,
+    "tokens": 259305381,
+    "seconds": 8314.075329542015
+  },
+  "ranking": {
+    "spec": {
+      "source": "6b0747bf160af9427b12101537d53056ac592ada9831c1a98ae01fa50a8d2a9f",
+      "teacher": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+      "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+      "code": "27224e9625fe6232c1072f9b97436611cab7d1f88135f20c2b2254b2bea31bc2",
+      "base": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+      "ids": "a3f58abac6ba0aee93082e5a29b01f7fa94d6cb2f9805fb45f4984e9274cbe76",
+      "n": 511962,
+      "machine": "studio",
+      "step": 512,
+      "pyarrow": "25.0.1"
+    },
+    "queries": "cc64f18ecedea05d34ccef4e7a1beb7783202ad345710804745aca461fed8bce",
+    "sha": "6c769e6a38edcec7fe11a52d32e35287a91abb3476cfbe03cdd183daf5ad8206",
+    "index": "f6b260778cd46cb6d2824c46a52969b2a635140bbbbd0fd690fec460293ac4b8",
+    "ids": "28fc7334491a006a3ed4f0d853190d085fc2bd12da322d99a3ef4f6975d42825",
+    "seconds": 186.1107208339963
+  },
+  "paired": "2abe2c5494334220fbeb0fbbcead6ed61ceb015e8d13321e183ebcf471e47379",
+  "results": {
+    "cases": {
+      "first": {
+        "n": 470,
+        "v1": 0.41525181430033253,
+        "terms2": 0.4336885431897045,
+        "delta": 0.018436728889372027,
+        "wins": 77,
+        "losses": 65,
+        "interval": [
+          0.0045010398004283305,
+          0.03313527768437752
+        ],
+        "groups": 459,
+        "max_group": 2,
+        "train_dev_overlap": [
+          0,
+          0
+        ],
+        "disjoint": {
+          "n": 470,
+          "v1": 0.41525181430033253,
+          "terms2": 0.4336885431897045,
+          "delta": 0.018436728889372027,
+          "wins": 77,
+          "losses": 65
+        }
+      },
+      "second": {
+        "n": 470,
+        "v1": 0.4160370701437974,
+        "terms2": 0.43290328734623956,
+        "delta": 0.016866217202442062,
+        "wins": 76,
+        "losses": 66,
+        "interval": [
+          0.0029274580455867826,
+          0.031645067482360435
+        ],
+        "groups": 459,
+        "max_group": 2,
+        "train_dev_overlap": [
+          0,
+          0
+        ],
+        "disjoint": {
+          "n": 470,
+          "v1": 0.4160370701437974,
+          "terms2": 0.43290328734623956,
+          "delta": 0.016866217202442062,
+          "wins": 76,
+          "losses": 66
+        }
+      },
+      "both": {
+        "n": 470,
+        "v1": 0.4160370701437974,
+        "terms2": 0.4336885431897045,
+        "delta": 0.017651473045907043,
+        "wins": 76,
+        "losses": 65,
+        "interval": [
+          0.0038127982143991556,
+          0.03232846704210315
+        ],
+        "groups": 459,
+        "max_group": 2,
+        "train_dev_overlap": [
+          0,
+          0
+        ],
+        "disjoint": {
+          "n": 470,
+          "v1": 0.4160370701437974,
+          "terms2": 0.4336885431897045,
+          "delta": 0.017651473045907043,
+          "wins": 76,
+          "losses": 65
+        }
+      },
+      "either": {
+        "n": 470,
+        "v1": 0.4160370701437974,
+        "terms2": 0.4336885431897045,
+        "delta": 0.017651473045907043,
+        "wins": 76,
+        "losses": 65,
+        "interval": [
+          0.0038127982143991556,
+          0.03232846704210315
+        ],
+        "groups": 459,
+        "max_group": 2,
+        "train_dev_overlap": [
+          0,
+          0
+        ],
+        "disjoint": {
+          "n": 470,
+          "v1": 0.4160370701437974,
+          "terms2": 0.4336885431897045,
+          "delta": 0.017651473045907043,
+          "wins": 76,
+          "losses": 65
+        }
+      }
+    },
+    "range": [
+      0.016866217202442062,
+      0.018436728889372027
+    ],
+    "unrestricted": [
+      0.01552381347143896,
+      0.01977913262037513
+    ]
+  },
+  "seed": 20261213,
+  "draws": 10000
+}

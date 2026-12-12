@@ -1,0 +1,132 @@
+{
+  "scope": "Test only. Exploratory diagnostics.",
+  "tasks": {
+    "MLQuestions": {
+      "inputs": {
+        "files": {
+          "queries/dev-00000-of-00001.parquet": "80ca7417845c7b569063032c56c34e4b3cb9984612f99b99c15f7b1374f74e52",
+          "corpus/dev-00000-of-00001.parquet": "8e987f386960ea14a3c448311ca9738dadc948dccb6e2634176e0d7cf210f297",
+          "qrels/dev-00000-of-00001.parquet": "34e7b738ea618924dd9ab92c32e1be16001c2bf7b5c290cdd3c5d384c9cbb16a"
+        },
+        "rev": "99f13956087b5c2e21beeec8022a5f0f86d9f577",
+        "split": "dev",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "teacher_script": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0",
+        "script": "41edfdd90b075a03a3220c0d0dc3dbb4ce87abd5b70c532abe93d91d2352d2cd",
+        "precision": "fp16 MPS with float32 output",
+        "docs": {
+          "order": "785627ac37d1c522bdddc57eee7bdd3e7ae45016bb9fe4f4cf4d833392f7a379",
+          "digest": "a788b583a61ff9b0dbe7731681b4480961d3df7707ea609a80c3825b10c89e6d"
+        },
+        "queries": {
+          "order": "36483e39d6df010cba73b8b336b7c1e0000ddaeb2bd8b61dba96ed17242a6d5d",
+          "digest": "d992bc2510f375aeee38837753584973b85959b9255f4360d2ba1ea1a77af5ff"
+        }
+      },
+      "queries": 1500,
+      "documents": 11000,
+      "unique_docs": 9211,
+      "unique_questions": 1500,
+      "unique_bags": 1498,
+      "conflicting_bags": 1,
+      "queries_in_conflict": 2,
+      "shared_questions": {
+        "squad": 0,
+        "esci": 0,
+        "physics": 0,
+        "programmers": 0
+      },
+      "full": {
+        "v1": 0.5195347184883474,
+        "stella": 0.6384883741232902,
+        "delta": 0.11895365563494276,
+        "interval": [
+          0.10449539115547278,
+          0.13292157024365434
+        ],
+        "better": 544,
+        "worse": 157
+      },
+      "unique": {
+        "v1": 0.5739439311631578,
+        "stella": 0.6937341121591654,
+        "delta": 0.11979018099600747,
+        "interval": [
+          0.10605576782689514,
+          0.13351025776851427
+        ],
+        "better": 565,
+        "worse": 159
+      }
+    },
+    "TempReasonL1": {
+      "inputs": {
+        "files": {
+          "queries/test-00000-of-00001.parquet": "1ab56e6e92364574c8e1f1b8899d0937ecb8f5764f1b3375588883a8391cd08b",
+          "corpus/test-00000-of-00001.parquet": "ab8ca7817a235eac79e78824179101cec16636f2399d3c7deedbd83187bc3eb3",
+          "qrels/test-00000-of-00001.parquet": "7accd8bb7d7598486ae4300fe2a28e9470fd8603744dda0c76ef097773b363a0"
+        },
+        "rev": "d74a2efd8a9ea4aca126968b35e8b828caa6f703",
+        "split": "test",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "teacher_script": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0",
+        "script": "41edfdd90b075a03a3220c0d0dc3dbb4ce87abd5b70c532abe93d91d2352d2cd",
+        "precision": "fp16 MPS with float32 output",
+        "docs": {
+          "order": "be1256cbb920a47230902f4cf1f4fdb117ab725e5ad63c03674014508079444d",
+          "digest": "cca347c37ce0a647ea4769f408a64fc7c784f5ca243fd045ab2dbe8207361aad"
+        },
+        "queries": {
+          "order": "73ae987a9cbea29a960d1057b322395b17735c5ab9233f7f0a2fed710fe44830",
+          "digest": "c1f29641bbe8f10859a244ae014b30a8af1e6b73804d2b2355b61689c2bce87e"
+        }
+      },
+      "queries": 4000,
+      "documents": 12504,
+      "unique_docs": 12504,
+      "unique_questions": 4000,
+      "unique_bags": 3999,
+      "conflicting_bags": 1,
+      "queries_in_conflict": 2,
+      "shared_questions": {
+        "squad": 0,
+        "esci": 0,
+        "physics": 0,
+        "programmers": 0
+      },
+      "full": {
+        "v1": 0.0073226212054515755,
+        "stella": 0.009997915398175948,
+        "delta": 0.002675294192724373,
+        "interval": [
+          0.0011623553537735362,
+          0.004233413135150403
+        ],
+        "better": 54,
+        "worse": 25
+      },
+      "unique": {
+        "v1": 0.0073226212054515755,
+        "stella": 0.009997915398175948,
+        "delta": 0.002675294192724373,
+        "interval": [
+          0.0011768754117913545,
+          0.004261299358221806
+        ],
+        "better": 54,
+        "worse": 25
+      }
+    }
+  },
+  "model": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+  "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "script": "49a528cdddce70889f195f019fe1eb6b316793b886a502fe14d163874051cfb5",
+  "scorer": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+  "bootstrap": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+  "paired": "7185bc2467aa80d6acc6fd99538796715a3ae5e7bb9526781a8be0b86a090257"
+}

@@ -1,0 +1,170 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "training": "55b0c3c153eabb18df08c6e74a584859c15170e30dbd63b15ca9b61eda611495",
+      "unit": "525d99a5808edf205c2288ad3f1c22103dea38165f3026e0297e45da9842037c",
+      "lex_doc": {
+        "n_docs": 30522,
+        "prefix": "",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "fc81a61ac20bdee63ac149cdb6049e9bd4e4580883bbcb0e690aa6cba4bfe556",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "spelling": 5797,
+      "agreement": 5284
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "suffix0.75": "8b6725b93cecd1129ce48103fbd019d640a217645c5acbd47d147581adcf7645",
+      "suffix1.25": "8191d5e08ded02448d4eba0d6a49d8470713e50ea38ccab428b2625f8cdd17e5",
+      "spelling0.25": "3f6a5fcbcaa21210d94570be736bad2956d24ec7fb3dd451f77b451d81dacdc2",
+      "spelling0.5": "0771d4e6957f371bafbf2be87585734f8c0838ef6d30078cb49bbf20906bf0c0",
+      "agreement0.25": "bd489f3d0d4a4e3478f9b7e7bbd9ab892f4ff8bc40b78032ed4aee60edf5cb73",
+      "agreement0.5": "33437b998f3a5e26dbc4183e41f3f26ac34c20ac05f96e934a42d454fc370e7d"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "physics": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 1039,
+        "positives": 1933,
+        "sources": {
+          "work/dev/cqadup-physics.json": "0c4cca861b59641f5ecd95c6f893d5297de362ea8d24dee6b3a09868e9441ec8"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "f6f541cf5462a12c382573850623bf955e6e35eecb5688e7eefb7ad7e4e6b8bf",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5996596680947146,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "suffix0.75": {
+          "ndcg10": 0.5977032570616763,
+          "delta": -0.0019564110330382786,
+          "wins": 20,
+          "losses": 37
+        },
+        "suffix1.25": {
+          "ndcg10": 0.5992339794706791,
+          "delta": -0.0004256886240353873,
+          "wins": 26,
+          "losses": 22
+        },
+        "spelling0.25": {
+          "ndcg10": 0.6030884643783712,
+          "delta": 0.0034287962836566975,
+          "wins": 81,
+          "losses": 65
+        },
+        "spelling0.5": {
+          "ndcg10": 0.6009804853301233,
+          "delta": 0.00132081723540868,
+          "wins": 112,
+          "losses": 107
+        },
+        "agreement0.25": {
+          "ndcg10": 0.6038313916064912,
+          "delta": 0.004171723511776646,
+          "wins": 82,
+          "losses": 59
+        },
+        "agreement0.5": {
+          "ndcg10": 0.6022638011888324,
+          "delta": 0.0026041330941178296,
+          "wins": 114,
+          "losses": 105
+        }
+      }
+    },
+    "programmers": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 876,
+        "positives": 1675,
+        "sources": {
+          "work/dev/cqadup-programmers.json": "f7a07fdbc38e48a255f861edce266584e03baaa3660446c0e8d02602bd51cb5f"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "ffe710a34514820388dcd8a200f8a94f998b0dab6fb60ea9f7f93dfce576fc83",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5327370431128645,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "suffix0.75": {
+          "ndcg10": 0.528433023375761,
+          "delta": -0.0043040197371036005,
+          "wins": 11,
+          "losses": 29
+        },
+        "suffix1.25": {
+          "ndcg10": 0.5348901043670957,
+          "delta": 0.002153061254231165,
+          "wins": 30,
+          "losses": 16
+        },
+        "spelling0.25": {
+          "ndcg10": 0.5307294265778955,
+          "delta": -0.002007616534968994,
+          "wins": 66,
+          "losses": 68
+        },
+        "spelling0.5": {
+          "ndcg10": 0.5262445848916287,
+          "delta": -0.006492458221235829,
+          "wins": 108,
+          "losses": 111
+        },
+        "agreement0.25": {
+          "ndcg10": 0.530339528219527,
+          "delta": -0.002397514893337597,
+          "wins": 62,
+          "losses": 61
+        },
+        "agreement0.5": {
+          "ndcg10": 0.5245557553610953,
+          "delta": -0.008181287751769191,
+          "wins": 89,
+          "losses": 103
+        }
+      }
+    }
+  },
+  "paired_sha256": "c7fcb50174afd8adbe75afa7b72433f9aa12b74adfd37faa2f23a3f36c32473e"
+}

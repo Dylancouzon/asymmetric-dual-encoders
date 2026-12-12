@@ -1,0 +1,164 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "linear": 0.8329955205684506,
+        "poly": 0.8307579259266437
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "linear": 0.7445294286597843,
+        "poly": 0.7435647355112691
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "linear": 0.6034853910474716,
+        "poly": 0.6029356603825691
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "linear": 0.5283774809575399,
+        "poly": 0.5257246209967108
+      }
+    }
+  },
+  "worker": {
+    "inputs": "c935aa290c218d59f31211ff1a7dbc317cd94c87e096240a2caebcf7fc6d5c4f",
+    "script": "1b8bd01f11af0b0e8ba60963e605d40dd676b93c53b9ebbc4e8b5a0b06f13262",
+    "numpy": "2.0.2",
+    "threads": 8,
+    "penalty": 16,
+    "runs": [
+      {
+        "n": 512,
+        "outputs": 128,
+        "seconds": 0.03104633400000001,
+        "residual": 1.6060182730536614e-15
+      },
+      {
+        "n": 2048,
+        "outputs": 128,
+        "seconds": 0.11683041699999999,
+        "residual": 3.932524333868881e-15
+      },
+      {
+        "n": 27329,
+        "outputs": 13509,
+        "seconds": 28.228590125,
+        "residual": 3.514470313217768e-14
+      }
+    ],
+    "output": "765728c8c8e3ec7a67e75a587679e205ec9f283a7fee5685e302305b675cfd63"
+  },
+  "check": "8073e7724e06b3c2bd15b98651f69f86d4633a49627727524c8b264679b0ec7f",
+  "linear_error": 3.7245189987711314e-09,
+  "adjoint_error": 3.5326426783832687e-09,
+  "changes": {
+    "linear minus v1": [
+      0.0001286429078000504,
+      -0.0022970085643774407,
+      0.002540150225051906
+    ],
+    "linear minus u7": [
+      -0.002331614040188526,
+      -0.003937136166292343,
+      -0.0006778330804822935
+    ],
+    "poly minus v1": [
+      -0.0014725766962134625,
+      -0.0041174178421951,
+      0.0012167087808676558
+    ],
+    "poly minus u7": [
+      -0.003932833644202042,
+      -0.005819767657994626,
+      -0.002023463721503365
+    ],
+    "poly minus linear": [
+      -0.0016012196040135155,
+      -0.0027511994743175273,
+      -0.0005338555933399601
+    ]
+  },
+  "paired": "9fa1c35798c6d1703732546812c95bb2bca298212529d8b96485259de0a23bd4"
+}
