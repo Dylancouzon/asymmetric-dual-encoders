@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "purpose": "Pinned public retrieval panels for external evaluation. No data is fetched until load() or hashes() is called.",
+  "license_policy": "Use evaluation only and preserve each upstream license and attribution. Dataset-card license claims do not replace upstream terms where noted.",
+  "datasets": {
+    "recare_rat2rev_en": {
+      "repo": "kasys/ReCaRe",
+      "revision": "6281b8c718fa9f6a2ac44fda2498a92ccf47825b",
+      "license": "CC-BY-4.0 for EU legal texts; CC0 for metadata",
+      "source_url": "https://huggingface.co/datasets/kasys/ReCaRe",
+      "paper_url": "https://research.lycorp.co.jp/en/publications/2831",
+      "domain": "EU legal revision retrieval",
+      "judgment_note": "Test qrels are automatically derived from official amendment relationships, not human relevance judgments. Report as its own task.",
+      "corpus_key": "recare_en",
+      "files": {
+        "corpus-en/corpus.jsonl": {"size": 141503918, "sha256": "dea3c9a5b5986e4aacb3add4c91263a1c8639e337818ed49cc6d19c7b11a9827"},
+        "queries-rat2rev-en/queries.jsonl": {"size": 2023478, "git_blob_sha1": "ffe6d4ef5891df39b23dc7e35be2642f4bf9c35e"},
+        "qrels-rat2rev-en/test.jsonl": {"size": 185107, "git_blob_sha1": "66d0d626595dce7eabb828c026d89a2b0956af29"}
+      },
+      "format": "jsonl",
+      "expected_corpus_docs": 91361,
+      "expected_test_queries": 113,
+      "expected_test_qrels": null,
+      "query_prefix": "q:recare_rat2rev_en:",
+      "document_prefix": "d:recare:"
+    },
+    "recare_rev2rev_en": {
+      "repo": "kasys/ReCaRe",
+      "revision": "6281b8c718fa9f6a2ac44fda2498a92ccf47825b",
+      "license": "CC-BY-4.0 for EU legal texts; CC0 for metadata",
+      "source_url": "https://huggingface.co/datasets/kasys/ReCaRe",
+      "paper_url": "https://research.lycorp.co.jp/en/publications/2831",
+      "domain": "EU legal revision retrieval",
+      "judgment_note": "Test qrels are automatically derived from official amendment relationships, not human relevance judgments. Report as its own task.",
+      "corpus_key": "recare_en",
+      "files": {
+        "corpus-en/corpus.jsonl": {"size": 141503918, "sha256": "dea3c9a5b5986e4aacb3add4c91263a1c8639e337818ed49cc6d19c7b11a9827"},
+        "queries-rev2rev-en/queries.jsonl": {"size": 3701086, "git_blob_sha1": "de42756e586a914d162acf7b582b3a4e31430192"},
+        "qrels-rev2rev-en/test.jsonl": {"size": 909846, "git_blob_sha1": "d9121bd0594507e7816b0768fe928c27aa922f65"}
+      },
+      "format": "jsonl",
+      "expected_corpus_docs": 91361,
+      "expected_test_queries": 503,
+      "expected_test_qrels": null,
+      "query_prefix": "q:recare_rev2rev_en:",
+      "document_prefix": "d:recare:"
+    },
+    "aila_statutes": {
+      "repo": "mteb/AILA_statutes",
+      "revision": "06b2a0adb872078b2fb4e9186212ab2f7251cd90",
+      "license": "CC-BY-4.0",
+      "source_url": "https://huggingface.co/datasets/mteb/AILA_statutes",
+      "upstream_url": "https://zenodo.org/records/4063986",
+      "paper_url": "https://huggingface.co/blog/rteb",
+      "domain": "Indian legal statute retrieval",
+      "judgment_note": "50 non-synthetic legal situation queries; query records are byte-identical to AILACasedocs and must not be treated as an independent query sample.",
+      "files": {
+        "corpus.jsonl": {"size": 166205, "sha256": "76789b724c7e0c1e600256fa9426c9cc096d55409b9ac30f33b2ac6cc1ea3c49"},
+        "queries.jsonl": {"size": 153417, "sha256": "fb14f0569f9a207eb0ef1285ecc5db71ccaebd99ff9d93ffa8c13a735848c179"},
+        "qrels/test.jsonl": {"size": 13237, "git_blob_sha1": "f67070429e60a1b426c35f13deea64243e6ad7a1"}
+      },
+      "format": "jsonl",
+      "expected_corpus_docs": 197,
+      "expected_test_queries": 50,
+      "expected_test_qrels": null,
+      "query_prefix": "q:aila:",
+      "document_prefix": "d:aila_statutes:"
+    },
+    "aila_casedocs": {
+      "repo": "mteb/AILA_casedocs",
+      "revision": "389dc76716833d7ef45703f41e2867727ad9c922",
+      "license": "CC-BY-4.0",
+      "source_url": "https://huggingface.co/datasets/mteb/AILA_casedocs",
+      "upstream_url": "https://zenodo.org/records/4063986",
+      "paper_url": "https://huggingface.co/blog/rteb",
+      "domain": "Indian Supreme Court precedent retrieval",
+      "judgment_note": "50 non-synthetic legal situation queries; query records are byte-identical to AILAStatutes and must not be treated as an independent query sample.",
+      "files": {
+        "corpus.jsonl": {"size": 5036108, "sha256": "1df8d719a1afa050abf0d92050c6240e8bf5c885f73c895e76b3c34af7964dcd"},
+        "queries.jsonl": {"size": 153417, "sha256": "fb14f0569f9a207eb0ef1285ecc5db71ccaebd99ff9d93ffa8c13a735848c179"},
+        "qrels/test.jsonl": {"size": 11895, "git_blob_sha1": "798771c77c38e3ea785c9fff5d0c875c3b17a66b"}
+      },
+      "format": "jsonl",
+      "expected_corpus_docs": null,
+      "expected_test_queries": 50,
+      "expected_test_qrels": null,
+      "query_prefix": "q:aila:",
+      "document_prefix": "d:aila_casedocs:"
+    },
+    "finqa": {
+      "repo": "mteb/FinQARetrieval",
+      "revision": "18dbd07c4e9dc8328d10a53b98f3caad6b7e07d9",
+      "license": "MIT for FinQA; financial report content is drawn from public SEC filings",
+      "source_url": "https://huggingface.co/datasets/mteb/FinQARetrieval",
+      "upstream_url": "https://github.com/czyssrs/FinQA",
+      "paper_url": "https://aclanthology.org/2021.emnlp-main.300/",
+      "domain": "financial numerical reasoning retrieval",
+      "judgment_note": "Expert-annotated source task reformatted as retrieval; 1,138 test queries over 380 report passages. Small corpus makes this a domain diagnostic, not a large-scale workload.",
+      "files": {
+        "corpus/test-00000-of-00001.parquet": {"size": 697844, "sha256": "2a6990a82516d6da1498f9349701a3ac23ddaec4a30af06ecd36781a64d35156"},
+        "queries/test-00000-of-00001.parquet": {"size": 56937, "sha256": "7189bda40f2a41a329bc512b72420a8c877767fea27546f1273836eeee6566ad"},
+        "qrels/test-00000-of-00001.parquet": {"size": 11192, "sha256": "67e146fefd6ada3f21f48cd1331251a33ad390347575825a081a48ac9d2ec001"}
+      },
+      "format": "parquet",
+      "expected_corpus_docs": 380,
+      "expected_test_queries": 1138,
+      "expected_test_qrels": 1138,
+      "query_prefix": "q:finqa:",
+      "document_prefix": "d:finqa:"
+    },
+    "humaneval": {
+      "repo": "mteb/HumanEvalRetrieval",
+      "revision": "db44dbc45b006cfb9588cde47e4408ad8022e836",
+      "license": "MIT",
+      "source_url": "https://huggingface.co/datasets/mteb/HumanEvalRetrieval",
+      "upstream_url": "https://huggingface.co/datasets/embedding-benchmark/HumanEval",
+      "paper_url": "https://arxiv.org/abs/2107.03374",
+      "domain": "Python code retrieval",
+      "judgment_note": "158 natural-language/code pairs; useful as a small code-domain diagnostic only.",
+      "files": {
+        "corpus/test-00000-of-00001.parquet": {"size": 17088, "sha256": "087395ce86a9f5d3059f0047014e19442b53dc303f2a446532ea943bd9837e4e"},
+        "queries/test-00000-of-00001.parquet": {"size": 26704, "sha256": "0cf9d9868c58c6f15ebed325efc941416c262f69744f810ea104bc1a44988d23"},
+        "qrels/test-00000-of-00001.parquet": {"size": 3465, "sha256": "db47c00599acb147ced9251f6b3dbde5190c14f7e90746911d2ea77e7304d160"}
+      },
+      "format": "parquet",
+      "expected_corpus_docs": 158,
+      "expected_test_queries": 158,
+      "expected_test_qrels": 158,
+      "query_prefix": "q:humaneval:",
+      "document_prefix": "d:humaneval:"
+    },
+    "nevir": {
+      "repo": "orionweller/NevIR",
+      "revision": "6263585072ce3b435ed09658613553fbf4e74184",
+      "license": "MIT for NevIR; source CONDAQA is Apache-2.0",
+      "source_url": "https://huggingface.co/datasets/orionweller/NevIR",
+      "upstream_url": "https://github.com/orionw/NevIR",
+      "source_documents_url": "https://huggingface.co/datasets/lasha-nlp/CONDAQA",
+      "paper_url": "https://aclanthology.org/2024.eacl-long.139/",
+      "domain": "negation-sensitive web retrieval diagnostic",
+      "judgment_note": "Each test row contains a contrastive question/document pair. Every query has one intended relevant document; preserve the pair id as a bootstrap cluster. Keep duplicate document texts as separate rows. Do not mix this paired stress test into broad natural-retrieval averages.",
+      "files": {
+        "test.jsonl": {"size": 2271154, "git_blob_sha1": "8ce8ee077833e6dca853be4e4c88c03c9939efb8"}
+      },
+      "format": "nevir_pairs_jsonl",
+      "expected_test_pairs": null,
+      "query_prefix": "q:nevir:",
+      "document_prefix": "d:nevir:"
+    }
+  }
+}

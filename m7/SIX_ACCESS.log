@@ -656,3 +656,10 @@
 {"ts": "2026-12-12T09:58:15-05:00", "dataset": "scidocs", "argv": ["m24/beir_mlx.py", "B2 Studio corpus-only throughput probe, no queries or judgments"], "pid": 83143}
 {"ts": "2026-12-12T12:31:44-05:00", "dataset": "fever", "argv": ["m24/beir_batch.sh", "B1 Studio second queue planned, pinned public documents only, no queries or judgments"], "pid": 9676}
 {"ts": "2026-12-12T12:31:44-05:00", "dataset": "dbpedia-entity", "argv": ["m24/beir_batch.sh", "B1 Studio second queue planned, pinned public documents only, no queries or judgments"], "pid": 9676}
+{"ts": "2026-12-12T12:57:15-05:00", "dataset": "scifact", "pid": 19985, "argv": ["m24/b3_run.py", "fresh pinned public B3 inputs"]}
+{"ts": "2026-12-12T12:57:15-05:00", "dataset": "nfcorpus", "pid": 19985, "argv": ["m24/b3_run.py", "fresh pinned public B3 inputs"]}
+{"ts": "2026-12-12T12:57:16-05:00", "dataset": "scidocs", "pid": 19985, "argv": ["m24/b3_run.py", "fresh pinned public B3 inputs"]}
+{"ts": "2026-12-12T12:57:18-05:00", "dataset": "trec-covid", "pid": 19985, "argv": ["m24/b3_run.py", "fresh pinned public B3 inputs"]}
+{"ts": "2026-12-12T12:57:21-05:00", "dataset": "fiqa", "pid": 19985, "argv": ["m24/b3_run.py", "fresh pinned public B3 inputs"]}
+{"ts": "2026-12-12T12:57:23-05:00", "dataset": "arguana", "pid": 19985, "argv": ["m24/b3_run.py", "fresh pinned public B3 inputs"]}
+{"ts": "2026-12-12T12:57:45-05:00", "dataset": "arguana", "pid": 20190, "argv": ["m24/b3_run.py", "fresh pinned public B3 inputs"]}
