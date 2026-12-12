@@ -999,3 +999,52 @@ Corpus: 2.4e+17 FLOPs, mean 109 tokens per passage (Stella document path, trunca
 Query vector, first values: 0.018, -0.002, -0.053.
 
 **Cannot show.** One hand-picked query; it says nothing about average quality.
+
+## C34. Teacher anisotropy and query centering
+
+**Label:** exploratory (E26 / M15.1, pre-specified 2026-12-11). **Source:** `results/m15_1_isotropy.json`, receipts `work/m15_1/`
+
+**Claim.** Subtracting the teacher's mean query vector from a fitted table's query vector, then renormalizing, raised 24 of 26 tables (mean +0.053 nDCG@10, tower bootstrap [+0.039, +0.067]); against the published E8/E8x tables the centered tables score +0.042 on average, above on 25 of 26. Centering the teacher lowered it (-0.010). Teacher-to-table rank agreement rose from +0.20 to +0.50. Centered fidelity tracks table retention; raw cosine does not.
+
+| tower | mean sq. norm | teacher | published table | refit table | centered table | table change | teacher change | raw cos | centered cos |
+|---|---|---|---|---|---|---|---|---|---|
+| multi-qa-minilm-l6 | 0.05 | 0.3716 | 0.3262 | 0.3267 | 0.3265 | -0.0002 | -0.0034 | 0.805 | 0.811 |
+| msmarco-minilm-l6 | 0.05 | 0.3147 | 0.2807 | 0.2803 | 0.2788 | -0.0015 | -0.0065 | 0.799 | 0.801 |
+| minilm-l6 | 0.05 | 0.4158 | 0.3491 | 0.3486 | 0.3509 | +0.0024 | -0.0025 | 0.740 | 0.742 |
+| minilm-l12 | 0.09 | 0.4177 | 0.3436 | 0.3437 | 0.3445 | +0.0008 | -0.0059 | 0.719 | 0.721 |
+| gte-base-en-v1.5 | 0.18 | 0.4958 | 0.3318 | 0.3308 | 0.3816 | +0.0508 | -0.0094 | 0.698 | 0.619 |
+| contriever-msmarco | 0.22 | 0.4058 | 0.3437 | 0.3231 | 0.3568 | +0.0337 | +0.0029 | 0.755 | 0.682 |
+| stella-400M-v5 | 0.23 | 0.5175 | 0.4025 | 0.4021 | 0.4157 | +0.0136 | -0.0132 | 0.780 | 0.707 |
+| arctic-embed-m-v1.5 | 0.23 | 0.4721 | 0.3111 | 0.3110 | 0.3816 | +0.0707 | -0.0077 | 0.739 | 0.687 |
+| contriever | 0.25 | 0.3504 | 0.2160 | 0.1802 | 0.2681 | +0.0878 | +0.0199 | 0.636 | 0.512 |
+| bge-base-en-v1.5 | 0.28 | 0.4921 | 0.3409 | 0.3386 | 0.3752 | +0.0366 | -0.0138 | 0.795 | 0.693 |
+| arctic-embed-l | 0.28 | 0.4797 | 0.3033 | 0.3016 | 0.3839 | +0.0824 | -0.0189 | 0.702 | 0.618 |
+| mxbai-embed-large-v1 | 0.34 | 0.5027 | 0.2914 | 0.2890 | 0.3433 | +0.0544 | -0.0116 | 0.771 | 0.639 |
+| bge-large-en-v1.5 | 0.34 | 0.4999 | 0.2954 | 0.2908 | 0.3622 | +0.0714 | -0.0133 | 0.784 | 0.642 |
+| bge-small-en-v1.5 | 0.37 | 0.4660 | 0.3501 | 0.3507 | 0.3801 | +0.0293 | -0.0193 | 0.856 | 0.754 |
+| gte-large-en-v1.5 | 0.39 | 0.5452 | 0.2837 | 0.2840 | 0.3560 | +0.0720 | -0.0145 | 0.734 | 0.546 |
+| arctic-embed-s | 0.43 | 0.4467 | 0.3278 | 0.3280 | 0.3750 | +0.0470 | -0.0205 | 0.850 | 0.743 |
+| arctic-embed-xs | 0.43 | 0.4146 | 0.3092 | 0.3099 | 0.3705 | +0.0607 | -0.0092 | 0.892 | 0.814 |
+| tas-b | 0.66 | 0.3513 | 0.2080 | 0.1747 | 0.3379 | +0.1632 | +0.0370 | 0.902 | 0.710 |
+| e5-base-v2 | 0.68 | 0.4266 | 0.2807 | 0.2532 | 0.3253 | +0.0721 | -0.0059 | 0.880 | 0.607 |
+| e5-large-v2 | 0.68 | 0.4406 | 0.2760 | 0.2497 | 0.3383 | +0.0886 | -0.0112 | 0.875 | 0.575 |
+| bge-base-en-v1 | 0.69 | 0.4767 | 0.2964 | 0.2963 | 0.3525 | +0.0563 | -0.0145 | 0.906 | 0.684 |
+| e5-base-v1 | 0.69 | 0.4506 | 0.2867 | 0.2582 | 0.2944 | +0.0362 | -0.0507 | 0.885 | 0.614 |
+| gte-base | 0.72 | 0.4858 | 0.3085 | 0.2600 | 0.3199 | +0.0599 | -0.0159 | 0.887 | 0.601 |
+| e5-small-v2 | 0.72 | 0.4018 | 0.2941 | 0.2934 | 0.3429 | +0.0494 | -0.0216 | 0.921 | 0.718 |
+| gte-large | 0.72 | 0.4821 | 0.2753 | 0.2256 | 0.3131 | +0.0875 | -0.0106 | 0.888 | 0.572 |
+| gte-small | 0.73 | 0.4607 | 0.3312 | 0.3311 | 0.3725 | +0.0414 | -0.0174 | 0.927 | 0.742 |
+
+| predictor | Spearman vs table | vs retention |
+|---|---|---|
+| teacher4 | +0.20 | -0.32 |
+| query_mean_sq_norm | -0.45 | -0.60 |
+| eval_raw_cos4 | -0.24 | -0.13 |
+| eval_centered_cos4 | +0.61 | +0.81 |
+| fit_centered_r2 | +0.71 | +0.84 |
+| score_corr4 | +0.45 | +0.70 |
+| hub_share_table4 | -0.66 | -0.81 |
+
+Four sets (SciFact, NFCorpus, ArguAna, SCIDOCS), exact search. Fit list: M7's superset screened against the six and dev, not the registered list. Teachers reproduce E8/E8x to 5e-4; 8 refit tables fall 0.02-0.05 below their published values (contriever, contriever-msmarco, e5-base-v1, e5-base-v2, e5-large-v2, gte-base, gte-large, tas-b; cause open). Released Zero v1 (trained, not fitted): 0.4205 uncentered, 0.4175 centered (`results/m15_1_released_zero.json`).
+
+**Cannot show.** Four of the six sets; Spearman over 26 related checkpoints; a refit stand-in for eight tables; serve-time centering on unit vectors is one extra vector operation, not an exact table edit; correlation, not a controlled cause.

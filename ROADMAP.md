@@ -21,6 +21,7 @@ with confirmation sealed and released Zero v1 retained.
 | M13 | Cloud E, build, final evaluation and cost frontier | Planned historical track, not current execution; `m13/STATUS.md`, `instructions-m13.md` |
 | M14 | Nano research preview (own Hub account, custom FastEmbed branch) | **Closed 2026-09-15**, published at revision `6bb167dc`; `m14/STATUS.md` |
 | M15 | Whitepaper (research paper, arXiv preprint) and evidence package | **Active on branch `m15-whitepaper`**: draft v22, experiments complete, internal review Google Doc prepared. Owner/coauthor review, fit-list and passage-identifier archival, and publication checks remain. `m15/HANDOFF.md`, `m15/REVISION_PLAN_V22.md` |
+| M15.1 | Teacher anisotropy and centering: does isotropy explain which teachers transfer, and does centering help? | **Complete 2026-12-11**, exploratory, 26 towers; centering raised 24 of 26 fitted tables; `instructions-m15.1.md`, `m15.1/STATUS.md` |
 | M16 | Image-model scoping | Unscheduled; `instructions-m16.md` |
 | M17 | Zero v1.1: vocabulary and modest quality improvement | **Closed 2026-09-12, negative result** (`no_survivor`: no screen arm met eligibility vs v1; zero v1 stays shipped); `m17/STATUS.md` |
 | M18 | Internal Qdrant project-memory system and specialized Zero | **Closed 2026-09-13** (`SYSTEM_READY` + `ENCODER_NO_IMPROVEMENT`); `m18/STATUS.md` |

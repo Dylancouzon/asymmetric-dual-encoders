@@ -821,3 +821,50 @@ exploratory, use public known-test sets only, and touch none of the reserved fou
   query encoder with its prompt, exact search over the committed Stella NQ document vectors; records the answer rank and
   the first values of the query and three shown passage vectors. Script `m15src/talk_slide2_example.py`; receipt
   `results/m15_talk_slide2_example.json`.
+
+## E26, teacher anisotropy and centering (M15.1; exploratory, pre-specified 2026-12-11, before any scoring)
+
+The paper reports that a teacher's own retrieval score does not predict its fitted table's score
+(E8/E8x, Spearman +0.09 over 26 towers) and that raw query-vector cosine fidelity does not either.
+E26 asks whether teacher anisotropy explains the spread, and whether centering helps.
+
+- **Algebra first.** The bag matrix has rows that sum to one and the ridge uses one penalty for
+  every output column. So fitting on centered targets with a centered initial table returns the
+  original table minus the mean, and whitening both returns the whitened table (checked numerically:
+  max difference 1.6e-14 and 9.9e-14). Fit-time centering therefore equals serve-time query
+  centering, and serve-time centering is absorbable into the table (`m15/PROOF_ABSORB.md`). The only
+  variants that can change rankings are serve-time query shifts and a document-side transform.
+- **Fit list (stand-in).** The registered 337,981-query list is not recoverable on this Mac
+  (`m15/REPRODUCE_INPUTS.md`). E26 uses M7's 349,934-query superset from git (`11bd703b`, SHA-256
+  `1610f4f4...`), minus every R1 hit (exact, near, contains) against the six and the dev forums. The
+  reserved four are not read, so their few overlaps stay in; no E26 evaluation touches them.
+  Manifest `work/m15_1/fit_manifest.json`, copied into the result.
+- **Recipe.** E8's tower code, initial table and block-CG ridge (fp32, tolerance 1e-6, CPU) at each
+  tower's frozen E8/E8x lambda. 26 towers: E8's ten plus E8x's 16 scored towers (the
+  `arctic-embed-l-mean` control is dropped).
+- **Sets.** SciFact, NFCorpus, ArguAna and SCIDOCS, exact search, nDCG@10, equal set weights.
+  TREC-COVID and FiQA are skipped for Mac time. Reproduction check: the four-set table mean against
+  E8/E8x's published per-set values for the same four sets.
+- **Predictors** (per tower): squared norm of the mean teacher query vector (mean pairwise cosine);
+  participation ratio over dimension and top-PC share of the centered query covariance; mean
+  document-vector squared norm; in-sample (20,000 fit queries) and held-out (eval queries) raw cosine,
+  centered cosine and centered R^2 between unit table and teacher vectors; score correlation (mean
+  over queries of the Pearson correlation, across documents, of table and teacher scores); hub share
+  (share of top-10 slots taken by the most frequent 1% of documents).
+- **Outcomes.** Four-set table nDCG@10 and retention (table over teacher). Spearman over towers.
+- **Centering variants.** Teacher and table queries minus the fit-set teacher mean (table also at
+  half the mean); both-sided centering (query minus its mean, documents minus their mean, both
+  renormalized, an index rewrite without re-encoding). Reported as the mean change over towers and
+  the count of towers improved, with per-query scores kept for paired intervals.
+- **Reading.** Anisotropy explains the spread if an anisotropy or centered-fidelity predictor
+  correlates with the outcome where raw cosine does not. Centering helps if the table gains on most
+  towers. Neither reading is causal: towers differ in many ways at once.
+- Script `m15src/m15_1_isotropy.py`; receipts `work/m15_1/<tower>.json`; result
+  `results/m15_1_isotropy.json`. Time cap: one Mac night.
+- **Amendment (2026-12-11, post hoc, after six towers were scored).** Full query centering raised
+  every anisotropic table on the first six towers. One variant is added: `table_calibrated` serves
+  `P - (1 - s) * mu`, where `s` is the slope of the table's centered vectors on the teacher's over the
+  20,000 fit queries (no relevance labels). It keeps the share of the mean the table would have if its
+  centered part were not shrunk. Towers scored before this amendment are rescored from cache so all
+  26 carry it. Report it as a post-hoc variant.
+- **Completed (2026-12-11).** Owner paused the sweep at eight towers, then resumed it for all 26 to update the paper. The calibrated variant was never scored and is removed. Post-hoc follow-up: the same query centering on the released Zero v1 table over Stella's index (`m15src/m15_1_released.py`, `results/m15_1_released_zero.json`). Result `results/m15_1_isotropy.json`, card C34, LEARNINGS L49.

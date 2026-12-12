@@ -458,6 +458,14 @@ Historical renumbering is in [ROADMAP.md](../ROADMAP.md). Earlier documents reta
 
 L04/L05/L08/L09 offer a construction-focused alternative paper. L21 offers a narrowly scoped patch case study, but relevance evidence is not ready. L28/L29 would make a useful engineering article rather than strengthen this paper's central research claim. Do not discard these merely because they are not in the selected manuscript.
 
+### L49. A fitted table inherits the teacher's mean query vector in full but shrinks the rest; centering at serve time recovers part of the loss
+
+- **Observation:** Over 26 towers, subtracting the teacher's mean query vector from each fitted-table query vector and renormalizing raised four-set nDCG@10 on 24 (mean +0.053, tower bootstrap [+0.039, +0.067]); the two misses are near-isotropic minilm variants (-0.002, -0.000). Against the paper's published tables the centered tables score +0.042 on average. Centering the teacher lowered it (-0.010). Teacher-to-table rank agreement rose from +0.20 to +0.50. Centered cosine fidelity tracks retention (Spearman +0.81); raw cosine does not (-0.13), which is why the paper's raw-similarity predictor failed. Stella's table still ranks first after centering (+0.014). The released Zero v1, a trained table, did not gain (0.4205 to 0.4175).
+- **Decision:** Fit-time centering is a no-op for this ridge (algebra, 1e-14 check), so only serve-time centering matters. A trained table can learn the offset itself, as Zero shows; the fix is for closed-form fits. Paper Section 2 gets corrections and one exploratory paragraph (owner, 2026-12-11).
+- **Evidence:** C34, MEASUREMENTS E26, `results/m15_1_isotropy.json`, `results/m15_1_released_zero.json`.
+- **Strength/reach:** Exploratory, four of six sets, related checkpoints; eight refit tables fall 0.02-0.05 below the published ones (stand-in fit list), though the gain holds on the 18 that reproduce (+0.041, 16 of 18). Correlation across towers, not a controlled cause.
+- **Use:** Paper Section 2.
+
 ## Work that could materially strengthen a claim
 
 1. **Native precision remedy:** measure supported magnitude-preserving query precision, quality/recovery and total cost together, accounting for collection rebuild/graph variation. Strengthens L11's production applicability; no full retraining needed.
