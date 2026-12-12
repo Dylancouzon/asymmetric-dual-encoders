@@ -499,3 +499,12 @@ For regeneration, use a separate private checkout. Keep original receipts in the
 ### G20
 
 Run .venv/bin/python m24/compact_noise.py verify in the G18 environment for the grouped contrasts and control flags. To regenerate, use a separate checkout with G9 and G18 prerequisites. Move compact_noise.json and compact_noise.npz aside there, then run without arguments. Enforce a five-minute timeout.
+
+### B3 to B5
+
+Use the G18 FastEmbed main environment. Keep the original B3 private files under work/m24/b3. The B3 executor and B5 both check the original December 13 deadline. Do not extend access to rerun a result. All known-suite comparisons use fresh public inputs. Keep the private scores and logs out of Git.
+
+* B3 uses four BLAS threads. Run b3_index.py for the B1 manifest and shard checks. Run b3_report.py test for sampling and aggregation. The B3 known launch loop calls b3_run.run("known", name, objects, inputs) for every b3_index.NAMES item except arguana. Create objects with b3_run.models() once. Set inputs to b3_run.sources("known"). Use b3_arguana.py for the separate amendment. Check the private paired files with b3_report.py known verify.
+* Use the same PyTorch and Transformers as B1 with .venv-mac for b3_embed.py validate then encode. Run b3_run.py external in the G18 environment. Run b3_report.py external verify and b3_sensitivity.py verify after creating the respective receipts. Omit verify only on the first summary. The original scores and access records are required for replay.
+* B4 uses one BLAS thread and four OpenMP threads. Run b4_cost.py start, timings, then verify in a quiet window. Keep every trial. The JSON and aggregate arrays include no text.
+* Run b5_stress.py under a 1,800-second timeout after B3 external. Use b5_stress.py verify with the original private receipts. The shared row comparison uses U57. The input damage test compares V1 and compact G18 on identical strings.
