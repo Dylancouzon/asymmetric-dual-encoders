@@ -217,3 +217,7 @@ The prototype reads only the trusted experimental files at work/m24 and uses a l
 ```
 
 Run local_check.py, local_speed.py, local_audit.py and local_process.py with the FastEmbed environment. The latter three measure the local serving configuration and fresh-process memory. The one-tokenizer implementation uses the union table, original packed U7 rules and a frozen integer expansion for those rules. Its C++ uses 128-bit integers and targets Clang on this Mac. These are prototypes outside stock FastEmbed. Keep u29_speed and u29_process separate. They differ in process layout, retained client state and timing order.
+
+## U30
+
+Run unseen.py and unseen_repeat.py in the FastEmbed environment after U29. The full and two half fits use the same frozen union table. The fallback applies only to eligible word groups that still split in context. The separate verification uses explicit counts, an independent raw pooling calculation and a control excluding covered spellings. Run verify_changes.py u30 u30_repeat.
