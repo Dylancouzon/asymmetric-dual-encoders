@@ -17,3 +17,7 @@ Use a fresh ignored work/m25 directory. Install [requirements.txt](requirements.
 10. Use [the input inventory](../m24/INPUTS.md) for approved training revisions and attribution. The only training sources used in M25 were SQuAD by Rajpurkar et al. (CC BY-SA 4.0) and Amazon Science ESCI (Apache 2.0). Keep these notices and the MIT notices from Qdrant and NovaSearch for any future distribution. The private scripts require the completed M24 caches. They cannot rebuild those caches from a standalone clone.
 
 Run m25/export_check.py for separate hidden-state parity and unprofiled Core ML reproduction. Run .venv/bin/python m25/verify.py timing to check recorded results and print timing medians. The initial screen hash is checked against Git commit bc73b34. The later generic scorer reuses the same metric and uncertainty calculation.
+
+## Second round
+
+Follow [ROUND2.md](ROUND2.md) after reproducing the first baseline. Use [requirements-r2.txt](requirements-r2.txt) and create private work/m25/r2/logs. Run m25/backbone.py first. Run m25/readout.py with smoke, build, and eval in order. The extractor authenticates and reuses completed shards. Use a new private directory for any independent rerun. The stored bounds use a linear span. See [the continuation log](ROUND2_LOG.md) for limitations.
