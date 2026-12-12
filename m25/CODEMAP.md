@@ -37,3 +37,5 @@ Run m25/replay.py smoke to check the unmodified export. Pass C4 to replay the fi
 Run m25/headroom.py with the two authenticated M24 query matrices. Run m25/paired.py headroom continued3 preferences middle to replay paired intervals. Run m25/gates.py with smoke, fit, then score. The scoring command skips execution when no arm passes. The gates use the A probes and never need new document vectors.
 
 The original E4 replay failed exact weight identity. Never substitute replayed weights. E5 starts from a fresh seed with m25/retained.py, then runs m25/edits.py on that private package. For H1 through H8 use m25/repair.py grad H1 then train H1, replacing the arm name in order. Use a separate process per command. Finish with repair.py score.
+
+Run m25/multiview.py smoke. Run I1 through I6 individually as the first argument, then score. Load m25/ranking.py before development.py adds the M24 path. This keeps the ranking module name unambiguous.
