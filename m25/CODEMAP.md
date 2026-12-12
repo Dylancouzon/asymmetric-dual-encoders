@@ -21,3 +21,5 @@ Run m25/export_check.py for separate hidden-state parity and unprofiled Core ML 
 ## Second round
 
 Follow [ROUND2.md](ROUND2.md) after reproducing the first baseline. Use [requirements-r2.txt](requirements-r2.txt) and create private work/m25/r2/logs. Run m25/backbone.py first. Run m25/readout.py with smoke, build, and eval in order. The extractor authenticates and reuses completed shards. Use a new private directory for any independent rerun. The stored bounds use a linear span. See [the continuation log](ROUND2_LOG.md) for limitations.
+
+Run m25/middle.py after the feature probes. Run m25/learn.py smoke, then train 25 C1 C2 C3 C4 C5 C6 C7 and score continued 25 C1 C2 C3 C4 C5 C6 C7. The train command writes private predictions keyed by arm and seed. The score command rechecks input identities, the released baseline and each prediction digest. The development rule needs three seeds even when the common scorer flags a single seed.
