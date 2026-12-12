@@ -4,7 +4,7 @@ import numpy as np
 from safetensors.numpy import load_file
 from public_encoder import PublicZero,normalized
 from quad_table import ARMS,sha,read,OUT,TABLE
-from probe_scores import evaluate,TASKS
+from public_eval import evaluate,TASKS
 
 
 def load(rec):

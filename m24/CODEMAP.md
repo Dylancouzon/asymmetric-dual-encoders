@@ -309,3 +309,9 @@ Run quad.py check and prepare after U42 training. Copy quad.py, wide.py, public_
 ## U44
 
 Run synthetic_rules.py check. Run synthetic.py generate with the project Python and synthetic.py probe with the offline Mac teacher environment after U42. Run synthetic_rules.py train locally. Run synthetic_scores.py in the FastEmbed environment and verify_changes.py u44. The fresh dynamic library comes from rules.cpp. Its ABI specifies 1,024 coordinates, four trees per coordinate, and 512 nodes per tree.
+
+For U42 without U7 artifacts run public_eval.py replay in the FastEmbed environment. Scoring needs U1 frozen inputs and v1 receipts. The final parity check uses committed U42 results. In the original U42 and U44 receipts, training at the top level names the U7 control inputs only. U42_replay and U43 omit this control. For U43 use public_eval.py u43 in place of verify_changes.py.
+
+## D12
+
+Run pair_limits.py in the FastEmbed environment and verify_changes.py d12. It needs the diagnostic D8 and D10 sums and the U41 and U42 builds. It cannot export a model.
