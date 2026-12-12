@@ -315,3 +315,7 @@ For U42 without U7 artifacts run public_eval.py replay in the FastEmbed environm
 ## D12
 
 Run pair_limits.py in the FastEmbed environment and verify_changes.py d12. It needs the diagnostic D8 and D10 sums and the U41 and U42 builds. It cannot export a model.
+
+## U45
+
+Run anchor_pairs.py check and prepare after U42. Run anchor_pairs.py probe in the offline Mac environment. Use pair_factor.py check and train locally. Run pair_scores.py then public_eval.py u45 with FastEmbed. The full control needs 64 private teacher effect shards. The compressed branch uses factor.npz and U42 only at inference. Factor dimensions and orientation are in pair_factor.py.

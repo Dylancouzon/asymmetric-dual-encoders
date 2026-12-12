@@ -623,3 +623,9 @@ For F(a,b) defined in D8 use F(a,B) + F(A,b) − F(A,B). Store float16 pair effe
 Stop. Relative to U42, the two independent sets of grammar trees lost 0.00271 and 0.00203. The full fit lost 0.00278. Its +0.00033 over the mean correction had a pointwise interval from −0.00126 to +0.00187. Verified all nine contrasts. There is no reason to carry this fit into U43.
 
 U45 prepared 23,695 singleton endpoints and 32 distinct anchors. Fresh singleton and replay checks passed. Use a small ridge of 0.0001 on the five coefficients to handle rank deficiency on self-pairs. Fit each pair independently against the word-centered effect. Store the means and singleton vectors as half precision for the cost calculation and inference. For compressed pairs use the same role orientation for both terms when the left endpoint is a representative and similarly for the right endpoint. This preserves exact cancellation of duplicate anchor interactions. Retain the complete float16 anchor-to-anchor grid for those cancellations and for the coarse term. The mean control uses the actual average over the 1,024 ordered anchor pairs.
+
+### U39 outcome
+
+Stop natural substitutions. Across 3,041,856 offline probes the two independent halves gained +0.01348 and +0.01360 over v1. Their joint fit gained +0.01350, or −0.00051 versus the simpler U33. Its pointwise interval against U33 spanned −0.00163 to +0.00061. All nine contrasts verified. Both output hashes matched before removal of the 36 private data and checkpoint files on the Studio.
+
+The first U43 passes took 44 and 42 seconds, and U45 took 58 and 54 seconds per shard on the laptop. The U45 ridge fixture matched direct augmented least squares on both sizes, including duplicated columns. The clustering rule selects individual letters among its representatives. Retain these and the declared anchor policy regardless of outcome.
