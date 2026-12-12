@@ -186,3 +186,7 @@ The binary hit verifier recomputes the scores from flags using an independent di
 Run gap.py with the compact_rule and teacher_check receipts to reproduce the score decomposition. Run rank_loss.py in the FastEmbed environment for U22. It uses the three strict U5 banks.
 
 For U23 run lex_synthetic.py prepare in the same environment. In the private Studio environment, place the script beside the generated syn_job.json and vocab.npz and run lex_synthetic.py worker. Return syn_receipt.json and syn_out.npz to work/m24/syn. Use lex_scores.py locally, then verify_changes.py u22 u23. All scripts expect new output paths.
+
+## D8 and U24
+
+Run edge_effects.py collect with .venv-mac, then edge_effects.py score with FastEmbed. Never give the resulting diagnostic vectors to training code. The training inputs for U24 come from role_inputs.py screen stats. These are exploration-only teacher residuals and numeric token lists, under work/m24/roles. Run role_fit.py run from that directory with the laptop environment and then role_scores.py from the repository root. The sparse factors are indexed by direction, marker, and principal component. Use verify_changes.py d8 u24 to check scores.
