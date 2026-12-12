@@ -339,3 +339,13 @@ Diagnostic only. missing_limits.py collect in the offline Mac environment create
 ## U48
 
 Run forms.py prepare locally, forms.py probe in the offline Mac teacher environment, and forms_fit.py train locally. Use forms_scores.py with FastEmbed for independent spot checks and paired hit verification. The seed dump is identical to U42. No queries enter vocabulary construction.
+
+## U49
+
+After U48 run native_build.py check and build with the project Python. The builder invokes clang++ and writes native_public.cpp's library and trusted local bundles to work/m24/native_public. The wrapper uses the original tokenizer and has no U7 runtime dependency. Use only with local files from this build.
+
+```sh
+.venv/bin/python m24/native_public.py --model broad2 --query "why is the sky blue"
+```
+
+Use the FastEmbed environment for native_quality.py and native_timing.py, then native_timing.py verify. The latter timing script owns a temporary copy of the same U40 graph. It checks every timing against the stored raw arrays and includes the hash of the local binary. The request panel and parameter configuration match U40. The standalone serving path here is a prototype. No upstream FastEmbed change was made.
