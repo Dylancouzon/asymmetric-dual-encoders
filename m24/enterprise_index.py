@@ -1,4 +1,5 @@
 """T2. Only public synthetic documents and two unlabeled query matrices on the Studio."""
+from collections import Counter
 import hashlib
 import json
 import math
@@ -24,11 +25,25 @@ def digest(values):
     return hashlib.sha256(json.dumps(values,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
 
 
-def doc_ids(path):
+COLLISIONS = {
+    "2391460459fe8f4bf7055823ff8e36b02375f5b3e6aa85fcc02336e00d024707",
+    "560d73a52d855be7dc1ecadcd536b2d7b69f6892f533e968b7ac650fe43e8f11",
+    "91f150cb0ac3ebba59694ad3381a7856d640cdca743cc7fd73242ed56c55dd2b",
+    "b88e276244899b273a2c855e7b77d6ec74303db8772fa526bd2f80c9f726b0a4",
+}
+
+
+def doc_ids(path,bounds=False):
     if sha(path)!=DOCUMENTS or pyarrow.__version__!=VERSION:
         raise ValueError("document source")
     raw = pq.read_table(path,columns=["doc_id"],use_threads=False)["doc_id"].to_pylist()
-    if (len(set(raw))!=len(raw) or not all(isinstance(s,str) and s.strip() for s in raw)
+    if bounds:
+        collisions = {digest(k):v for k,v in Counter(raw).items() if v>1}
+        if len(raw)!=511962 or collisions!=dict.fromkeys(COLLISIONS,2):
+            raise ValueError("unexpected collisions")
+    elif len(set(raw))!=len(raw):
+        raise ValueError("document identity")
+    if (not all(isinstance(s,str) and s.strip() for s in raw)
         or not 500000<=len(raw)<1000000):
         raise ValueError("document identity")
     return raw
@@ -106,10 +121,10 @@ def seal(path,values,seconds):
         write(path,dict(values,seconds=seconds))
 
 
-def encode(smoke):
+def encode(smoke,bounds=False):
     start = time.monotonic()
     guard(start,10800)
-    ids = doc_ids(DOC)
+    ids = doc_ids(DOC,bounds)
     spec = inputs(ids)
     t,torch = teacher()
     path = DATA/"parts"
@@ -168,9 +183,9 @@ def top(q,d):
     return np.asarray(ranks,"i4")
 
 
-def search(expected):
+def search(expected,bounds=False):
     start = time.monotonic()
-    ids = doc_ids(DOC)
+    ids = doc_ids(DOC,bounds)
     job = DATA/"vectors.npy"
     rec = read(DATA/"index.json")
     if (rec["spec"]!=inputs(ids) or sha(job)!=expected or (DATA/"ranking.json").exists()
@@ -207,7 +222,11 @@ def search(expected):
 
 if __name__=="__main__":
     os.umask(0o077)
-    if sys.argv[1:] in (["smoke"],["run"]):
+    if sys.argv[1:] in (["bounds-smoke"],["bounds-run"]):
+        encode(sys.argv[1]=="bounds-smoke",True)
+    elif len(sys.argv)==3 and sys.argv[1]=="bounds-rank":
+        search(sys.argv[2],True)
+    elif sys.argv[1:] in (["smoke"],["run"]):
         encode(sys.argv[1]=="smoke")
     elif len(sys.argv)==3 and sys.argv[1]=="rank":
         search(sys.argv[2])

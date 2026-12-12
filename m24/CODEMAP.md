@@ -422,3 +422,7 @@ The adapter rejects generic and passage embedding. Keep the original Stella enco
 [Enterprise stress test](ENTERPRISE.md) uses separate inputs and receipts. Run `.venv/bin/python m24/enterprise.py check` for synthetic fixtures. Use `.venv/bin/python m24/enterprise.py verify` for saved score replay.
 
 For a separate reproduction use the two verified Parquet files under work/m24/enterprise on the laptop. Keep only the document file on the worker. Generate vectors.npy locally with `enterprise.py query` in the U57 scoring environment. Use `enterprise_index.py smoke`, then `enterprise_index.py run` on the Studio with the T1 offline environment and PyArrow. Verify the input hashes and copy the query matrix to the worker. Run `enterprise_index.py rank DIGEST` with the query matrix hash. Verify the returned hashes for index.json, ranking.json and top.npy. Run `enterprise.py finish` locally to reproduce vectors, verify alignment, score and replay.
+
+### Enterprise ID sensitivity
+
+Strict T2 failed at input validation. See [the separate exploratory treatment](BOUNDS.md). Run `.venv/bin/python m24/enterprise_bounds.py check` and use `verify` for saved results. For a separate reproduction use the T2 sequence with enterprise_bounds.py for query generation and scoring. Use worker modes bounds-smoke, bounds-run and bounds-rank. Keep all rows. Never reuse the diagnostic as a strict T2 result.

@@ -55,16 +55,21 @@ def align(rows,index):
     return ids,questions,gold,dict(skip)
 
 
-def prepare():
+def prepare(bounds=False):
     if sha(Q)!=QUESTIONS:
         raise ValueError("questions")
-    raw = doc_ids(DOC)
+    raw = doc_ids(DOC,bounds)
     index = {k:i for i,k in enumerate(sorted(raw))}
     fields = ["question_id","question_type","question","expected_doc_ids"]
     rows = pq.read_table(Q,columns=fields,use_threads=False).to_pylist()
     if len(rows)!=500:
         raise ValueError("question count")
     ids,texts,gold,skips = align(rows,index)
+    if bounds:
+        linked = [(i,index[k],digest(k)) for k,n in Counter(raw).items() if n>1
+                  for i,g in enumerate(gold) if index[k] in g]
+        if len(linked)!=1 or linked[0][-1]!="b88e276244899b273a2c855e7b77d6ec74303db8772fa526bd2f80c9f726b0a4":
+            raise ValueError("ambiguous link accounting")
     tok,encode = t.encoders()
     train,dev = t.bags(tok)
     terms = [e.ids for e in tok.encode_batch_fast(texts)]
@@ -76,11 +81,15 @@ def prepare():
         ordered_docs=digest(sorted(raw)),input=inputs(raw),n=len(ids),skipped=skips,
         duplicate_questions=len(texts)-len(set(texts)),fallback=int(((n==0)|(n>32)).sum()),
         truncated=sum(len(z)>512 for z in terms))
+    if bounds:
+        i,last,_ = linked[0]
+        spec.update(affected=i,first=last-1,second=last)
+        spec["scripts"].update({k:sha("m24/"+k) for k in ("enterprise_bounds.py","BOUNDS.md")})
     return spec,np.stack(a),gold,matches
 
 
-def query():
-    spec,v,_,_ = prepare()
+def query(bounds=False):
+    spec,v,_,_ = prepare(bounds)
     path = DATA/"vectors.npy"
     if path.exists():
         np.testing.assert_array_equal(v,np.load(path))
@@ -107,10 +116,8 @@ def summary(a):
                 disjoint=t.delta_stats(scores[keep]) if keep.any() else None)
 
 
-def finish():
-    if FILE.exists() or FILE.with_suffix(".npz").exists():
-        raise FileExistsError(FILE)
-    spec,v,gold,overlap = prepare()
+def completed(bounds=False):
+    spec,v,gold,overlap = prepare(bounds)
     spec["vectors"] = sha(DATA/"vectors.npy")
     np.testing.assert_array_equal(v,np.load(DATA/"vectors.npy"))
     if spec!=read(DATA/"job.json"):
@@ -125,6 +132,13 @@ def finish():
     if (ranks.shape!=(2,len(gold),10) or ranks.dtype!=np.int32 or np.min(ranks)<0 or
         ranks.max()>=spec["input"]["n"] or np.any(np.diff(np.sort(ranks,axis=2),axis=2)==0)):
         raise ValueError("rank coverage")
+    return spec,gold,overlap,ranks,index,r
+
+
+def finish():
+    if FILE.exists() or FILE.with_suffix(".npz").exists():
+        raise FileExistsError(FILE)
+    spec,gold,overlap,ranks,index,r = completed()
     a = dict(group=groups(gold),overlap=overlap,top=ranks)
     for k,row in zip(t.MODELS_USED,ranks,strict=True):
         a[k],a["ideal"] = t.values(row,gold)
