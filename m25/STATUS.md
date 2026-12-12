@@ -1,3 +1,7 @@
 # M25 status
 
-December 12, 2026. Development open. Verify the released Nano baseline before comparing changes. [Plan](../instructions-m25.md) and [log](LOG.md).
+**Closed December 12, 2026. Keep current Nano.** None of 16 exploratory variants met the +0.003 development repeat threshold. The best point change was +0.00046 with a shopping regression. Fresh transfer remains unopened. The fixed diagnostic stayed private.
+
+The largest observed weakness was a letter transposition in a long query word. Current Nano lost 0.10828 on average across the two edited panels. The main FastEmbed branch improved short batches on this Mac. Single requests used CPU.
+
+See the [decision and deployment data](FINDINGS.md), [plan](../instructions-m25.md), [reproduction steps](CODEMAP.md), and [dated log](LOG.md).

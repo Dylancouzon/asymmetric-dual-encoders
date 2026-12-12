@@ -1,0 +1,25 @@
+{
+  "source": "db3591e474714fcf807eaf7420e5e3f7c964b1b0be4c71fb4aebf1db5e512a78",
+  "artifact": "6db8b1d69b8f13ca316f189529bff33a9405f3dcb211aee64dd79f60eb0b2857",
+  "errors": {
+    "1": {
+      "max_abs": 1.0167413794920366e-07,
+      "cosine": 0.9999999999998394,
+      "norm_error": 0.0
+    },
+    "2": {
+      "max_abs": 1.0167413794920366e-07,
+      "cosine": 0.9999999999998394,
+      "norm_error": 0.0
+    },
+    "9": {
+      "max_abs": 1.0167413794920366e-07,
+      "cosine": 0.999999999999866,
+      "norm_error": 0.0
+    }
+  },
+  "release_coreml16": {
+    "nano": "prediction failed without profiling",
+    "layer4": "prediction failed without profiling"
+  }
+}
