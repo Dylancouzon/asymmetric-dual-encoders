@@ -165,3 +165,27 @@ Context independently recalculated the G18 request and encoder percentiles, pass
 ## Decision
 
 Keep the 302 MB package as a private storage option. Keep V1 selected for release. Compression retained the vocabulary dependence and the 32-term cutoff. None of the tested interventions reliably improved generalization on unmodified inputs. Reconsider after a candidate improves ordinary retrieval on unseen words or long questions without the measured tradeoffs. Freeze it before new confirmation. Check cold starts, peak use on small devices, repeated concurrent tail latency, and all [release requirements](INPUTS.md) before shipping. The BEIR rebuild remains separate.
+
+## G20. Benchmark the compact package on noisy queries, December 12
+
+Freeze G18 by its [build hashes](compact_build.json). Use the unmodified private FastEmbed reader. Test every G9 input against released V1, U57 and G18 under identical corruption. Reuse the original four development corpora and judgments. Recreate all G9 input digests and U57 rank flags, and V1 flags where previously measured. Include every original query, even if an edit cannot apply. Require clean G18 and V1 rank replay. Score each of the six conditions separately with equal task weight, exact nDCG@10 and the original paired grouped bootstrap. Report losses. Do not pool across conditions or fit a rule. Cap five minutes. These synthetic strings cannot measure natural error prevalence or certify generalization. No external or protected access.
+
+### G20 results
+
+[The compact reader](compact_noise.json) reproduced clean G17 and all G9 controls available for comparison. The same 13,509 queries appear in each condition. Scores below are equal-task means. The paired changes use unrounded scores. Both model comparisons use the same modified inputs. The clean comparison with U57 comes from [G17](shared_row.json).
+
+| Input | V1 | Compact | Compact minus V1 (95%) | Compact minus U57 |
+| --- | ---: | ---: | --- | ---: |
+| Original | 0.67722 | 0.69723 | +0.02001 (+0.01650 to +0.02350) | −0.00078 |
+| Swapped letters | 0.57225 | 0.59279 | +0.02054 (+0.01672 to +0.02444) | −0.00101 |
+| Deleted letter | 0.58975 | 0.61022 | +0.02047 (+0.01659 to +0.02424) | −0.00123 |
+| Missing space | 0.61976 | 0.63272 | +0.01296 (+0.00954 to +0.01656) | −0.00063 |
+| Question first | 0.21982 | 0.25591 | +0.03609 (+0.02933 to +0.04282) | 0 |
+| Question last | 0.21982 | 0.25591 | +0.03609 (+0.02933 to +0.04282) | 0 |
+| Technical signature | 0.07155 | 0.07255 | +0.00100 (−0.00212 to +0.00414) | 0 |
+
+Both versions lose substantial quality after a typing error. The compact model preserves its advantage over V1 on swaps and deletions. All four tasks improved over V1 in those two conditions and with a missing space. Each of those three conditions lost ground to U57 on every task.
+
+In all three message layouts every query exceeded 32 distinct terms. [The encoder](term_native.cpp) returns the initial pooled vector at that limit. The two V2 variants share that computation. For each model the top-10 relevance flags matched between question-first and question-last on every query. Count this pattern once when interpreting the evidence. The technical signature produced losses versus V1 on Physics (−0.01038) and Programmers (−0.00249). A positive average can hide poor absolute retrieval for both models. Keep the release decision unchanged.
+
+Context independently checked the point differences, existing control flags, hashes, and matching front and back relevance flags. No essential issues. I audited its access list. It read shared and repository guidance, instructions-m24.md, and m24/{ROUND2.md,compact_noise.py,compact_noise.json,compact_noise.npz,compact_check.json,compact_build.json,challenge.py,challenge.json,challenge.npz,public_eval.py,compare.py,screen.py,term_native.cpp,shared_row.json,shared_row.npz}. It used standalone NumPy on the receipts and reviewed the bootstrap code. The main verifier replayed the intervals. The reviewer had no access to grouping inputs.

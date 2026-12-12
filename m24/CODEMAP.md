@@ -495,3 +495,7 @@ For regeneration, use a separate private checkout. Keep original receipts in the
 * Before G13 run long_docs.py prepare, then use .venv-mac/bin/python with long_docs.py worker and a UTC deadline in YYYYMMDDHHMMSS format.
 * For G14 run wide_cost.py check then timing. Before G18 run compact_zero.py build, then compact_check.py check and timing. Run timing separately on a quiet host. Enforce the 90-second deadline on the process group. Keep the D19 disposable graph and client settings.
 * G18 needs trusted, immutable local assets and the private FastEmbed adapter on Apple silicon. Keep a single package per process. Use .venv/bin/python m24/compact_zero.py query 'example question' for a single vector. G19 uses this adapter on the three previous development panels.
+
+### G20
+
+Run .venv/bin/python m24/compact_noise.py verify in the G18 environment for the grouped contrasts and control flags. To regenerate, use a separate checkout with G9 and G18 prerequisites. Move compact_noise.json and compact_noise.npz aside there, then run without arguments. Enforce a five-minute timeout.

@@ -27,3 +27,15 @@ The S2 broad stream reports a larger change in psutil USS than in RSS. Before re
 ## S4 bounded row cache
 
 D19 outputs must stay bitwise identical. After the S3 no-cache slowdown, test one 4-way set-associative cache, keyed by file offsets, for this single immutable model only. Share the fixed cache between threads. Allow roughly 15 MiB for cached rows. Keep the metadata path, scoring and file format unchanged. Run one fresh process with the S3 private uncached copy and one with normal file caching. Measure process memory, kernel disk reads, and median and tail encoding on first and second panel passes and the subsequent 13,509-query development stream. Verify against D19 and compare a shared four-thread replay. Reuse the D19 loopback under normal file caching if parity passes. Input order affects reuse. A repeated panel cannot establish the cost of new queries. Stop after this one budget or five minutes. No release claims.
+
+## B1 addendum for the compact model, December 12, 2026
+
+Before any BEIR query or judgment access, include the private G18 model in the planned descriptive benchmark. Preserve the original U57 comparison. Use one document reconstruction, the same eligible queries, the same [exact method](BEIR_EXACT.md), and three locked encoders. Require complete coverage for all three. Report each task and the 15-task mean separately for each model. Compare G18 against V1 and U57 directly. Preserve the 12 forum rows within their one task. Do not extrapolate from completed documents or score a partial roster as BEIR-15.
+
+| Encoder | Pinned identity | SHA-256 |
+| --- | --- | --- |
+| Released V1 | model.safetensors from [U57's V1 manifest](u57.json) | fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0 |
+| U57 | [D19 conversion and parity receipt](d19.json) | 0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80 |
+| Compact G18 | [Private package manifest](compact_build.json) | e2ee647520810baf9ab34634952233529756cd08ed6a85e6dd30102e1919a1ee |
+
+The document worker remains unchanged. This addendum authorizes no query or judgment access. The paired executor still needs source pins, coverage checks and independent review. BEIR cannot select a variant or confirm generalization. A new confirmation needs a separate registration with fresh tasks. G18 cannot inherit U57's T1 score.
