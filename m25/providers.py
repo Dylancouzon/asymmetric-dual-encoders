@@ -11,13 +11,17 @@ import fastembed
 from nano import ROOT,BASE,CPU,NAME,read,save,sha,norm,session,raw,TextEmbedding
 
 MAIN = "0873d9c029ba57d761dd18eaa768d20151a2260e"
+MAIN_DIR = ROOT/"main"
+if os.getenv("M25_PACKAGE")=="M6":
+    MAIN = "12fa81769817ab89d6e17735c07ed7e0590a616c"
+    MAIN_DIR = ROOT/"main-m6"
 CORE = "CoreMLExecutionProvider"
 
 
 def source(build):
     file = Path(fastembed.__file__).resolve()
     if build=="main":
-        root = ROOT/"main"
+        root = MAIN_DIR
         assert file.is_relative_to(root.resolve())
         assert subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],text=True).strip()==MAIN
         return MAIN

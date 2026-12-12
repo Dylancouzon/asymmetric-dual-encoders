@@ -1,5 +1,6 @@
 """E6. Retained package on the exact round-one graph and query panel."""
 from serve import ROOT,BASE,BGE,CPU,CORE,sha,read,save,server,digest
+from providers import MAIN_DIR
 import numpy as np
 from datetime import datetime,timezone
 import os
@@ -13,7 +14,7 @@ def bench(smoke=False):
     frozen=os.getenv("M25_PACKAGE")=="M6"
     candidates=("M6",) if frozen else ("C4","K2")
     if frozen:
-        label="m6-smoke-timing" if smoke else "m6-timing"
+        label="m6-current-smoke" if smoke else "m6-timing"
     out=ROOT/"r2"/label
     out.mkdir()
     stamp=time.monotonic()
@@ -45,7 +46,7 @@ def bench(smoke=False):
             for i in rng.permutation(len(arms)):
                 b,m,p=arms[i]
                 path=out/f"{r}-{i}.json"
-                env=dict(os.environ,PYTHONPATH=str((ROOT/"main").resolve()) if b=="main" else "")
+                env=dict(os.environ,PYTHONPATH=str(MAIN_DIR.resolve()) if b=="main" else "")
                 args=[sys.executable,"m25/serve.py","worker",b,m,p,http,grpc,r,16 if smoke else 128,path]
                 budget=min(50.,limit-time.time()-5)
                 assert budget>2

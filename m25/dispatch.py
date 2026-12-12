@@ -62,5 +62,8 @@ if __name__=="__main__":
     build=sys.argv[1]
     tag=sys.argv[2] if len(sys.argv)>2 else "C4"
     prefix={"C4":"","K2":"idf_","M6":"m6_"}[tag]
+    if os.getenv("M25_PACKAGE")=="M6":
+        assert tag=="M6" and build=="main"
+        prefix="m6_current_"
     results=[dispatch(build,p,b,tag) for p in (CPU,CORE) for b in ((1,16,9) if p==CPU else (1,16))]
     save(ROOT/"r2"/f"{prefix}dispatch-{build}.json",results)
