@@ -23,3 +23,7 @@ Dylan rejects large regressions from Zero v1. Doubling query latency is unaccept
 ### Latency scope clarified by Dylan
 
 Apply the latency constraint to end-to-end retrieval under realistic settings, including overfetch and rescoring. Keep encoder time separate for diagnosis. Reconsider the live rules on this basis. Production concurrency and reranker details are unspecified.
+
+## December 12, 2026. Generalization takes priority
+
+Dylan accepts +0.015 absolute equal-task mean exact nDCG@10 over released Zero V1 if a new model generalizes better. Keep +0.020 for the historical U57 and T1 decisions. This change is prospective. Show how much survives without stored whole-word matches, on unedited unfamiliar queries, and across domains. Report individual losses. Keep unknown formats, noisy inputs, deployment cost, and the original release scope in view. Use FastEmbed main. Keep RepLIQA closed for Nano.

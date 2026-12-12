@@ -1051,3 +1051,7 @@ Context independently reviewed the stress-test design before scores became avail
 Dylan confirmed main is the intended FastEmbed branch. Zero already used main at 523b86d. Pin current main at 0873d9c029ba57d761dd18eaa768d20151a2260e. Before relying on parity, compare D19 FastEmbed source hashes and replay both query output digests on every original development input. No new ranking or timing. Cap two minutes. Keep prior timings attached to their actual source revision.
 
 FastEmbed main revision 0873d9c029ba57d761dd18eaa768d20151a2260e matched the D19 source hashes checked by fastzero_test.sources(). I loaded V1, the original adapter, and direct rows through row_test.loader and streamed each task's float32 bytes to SHA-256. Every digest matched d19.json on SQuAD (10,570), ESCI (1,024), Physics (1,039), and Programmers (876). This verifies output parity only. Earlier latency numbers remain attached to their measured revision. Nano confirmed the same main revision. Keep RepLIQA closed for Nano. No Zero compute on the local M5 Pro from 13:00 to 13:10 UTC today.
+
+### G1 through G3. December 12
+
+Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions](../instructions-m24.md) for the new target and [generalization](GENERALIZATION.md) for the ablation, short-query failure, negative correction, and independent review. No selection on T1, T2, or BEIR.
