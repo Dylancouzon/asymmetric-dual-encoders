@@ -40,3 +40,18 @@ Train on 4,096 distinct U56 rows per source per seed from the A training split. 
 * C7 uses C3 with a uniform mixture of C4, C5 and a short irrelevant request prefix. Test breadth against specialized augmentation.
 
 Use the first 512 diagnostic rows per source. Compare clean cosine and two unseen edits against the same clean targets. Substitute a character or remove punctuation and function words. Keep numbers, negations, and boundary tokens in the latter. Report actual changes and unchanged rows. These edits approximate input shifts and can change meaning. Also measure exact clean development retrieval for each arm. Run two further fits for a clean gain of at least 0.002 or a mean spelling cosine gain above 0.005 with both clean task losses smaller than 0.010. Only the original three-fit rule permits a repeat. Stop after ten minutes per fit. Keep code, digests, predictions and losses private except for aggregate receipts. Save full weights only for follow-up. Smoke 32 and 64 rows and verify resumed optimization before extending.
+
+## R2.4. Teach document preferences
+
+December 12, 2026. A small direction change can reorder close documents even if it hurts query cosine. Test score geometry, relevance labels and their conflicts on U5 paragraphs and U4 titles. Match U56 teacher targets by identical source and complete token sequence. Reject duplicate matches. Use authenticated training documents only. Keep the existing overlap exclusions. Record the eligible count and row hashes. Stop if either source has fewer than 4,096 rows. For each task sample 4,096 queries by seed. Repeat the C3 optimizer and seed rule. Cap each fit at ten minutes. A score-only [distillation study](https://arxiv.org/abs/2607.11465) motivates the scale control. These rows and the teacher differ from that study.
+
+* D1 uses the clean alignment loss on the new subset as a matched control.
+* D2 matches centered scores on the positive and 15 other training documents. For each query take the first labeled positive and the highest-scoring other documents under the teacher. Remove all other known positives. These alternatives can contain unjudged positives. This loss uses teacher scores alone.
+* D3 matches the direction of those centered scores. Dividing by the row norm tests whether high variance rows dominate.
+* D4 matches the teacher softmax distribution at temperature 0.03 on the same rows. This tests whether focusing on the top matters.
+* D5 uses binary relevance with one positive and one hard training negative at temperature 0.03. Use only explicitly irrelevant alternatives on shopping and another paragraph for questions. Select the highest-scoring negative under Nano.
+* D6 combines D5 with clean query alignment to limit drift. Add 0.05 times the label loss to cosine distance.
+* D7 uses the same formula but suppresses the label term when the teacher disagrees with the label. Test whether disagreements identify ambiguous training rows.
+* D8 tests the opposite mechanism. Train the label term only where the teacher ranks the negative at least as high. This asks whether correcting teacher mistakes beats imitation.
+
+Report disagreement rates, per-source changes and direct comparisons with Nano. Follow the C pilot rule and original three-fit stops. The A diagnostic is excluded from claims about D because matched rows can overlap. Use clean development gain alone for D triage.
