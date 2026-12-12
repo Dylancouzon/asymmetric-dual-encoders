@@ -132,3 +132,9 @@ Directions independently recomputed the four small timing comparisons, checked o
 ## B1 second batch, December 12, 2026
 
 The first Studio batch finished at 16:40:28 UTC. Its 19 complete corpora and two verified caches cover 4,316,260 of 33,860,495 rows. After an idle interval, schedule the remaining 29,544,235 documents in this order using the reviewed B1 worker. Use HotpotQA, MS MARCO, Climate-FEVER, FEVER, then DBpedia-entity. Keep the original PyTorch path, one low-priority worker, separate corpus checks, 12-hour limit per invocation, resource stops and verified restarts. The queue stops at the first failed command. The second log is work/m24/b1/batch2.log. No MLX, query files, judgments or scoring. The local access log records planned document-only work for the two applicable names.
+
+### Studio released at the owner's request
+
+On December 12 at 17:34:28 UTC I stopped the second batch after 22,528 HotpotQA rows. The SIGTERM in batch2.log was intentional. I verified all 22 shard checksums and offsets, confirmed both jobs exited and acquired the released worker lock. A pause marker remains in work/m24/b1. Keep this run stopped. The B1 directory occupied 4.9 GiB at the pause. Retain the 19 complete manifests, plus the verified local FiQA and NQ caches. The unfinished HotpotQA matrix cannot be scored. A different backend or host must start the corpus in a separate root.
+
+These inputs cover 10 complete BEIR tasks by roster, including CQADupStack as one task. They cannot yield BEIR-15 or a fresh confirmation. No scoring, MLX or external compute. Both Windows hosts showed offline at the time of the pause.

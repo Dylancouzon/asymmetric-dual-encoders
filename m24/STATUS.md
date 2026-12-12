@@ -6,7 +6,7 @@ The [private preview](CODEMAP.md#d25) reproduces U57 on this Mac. [Warm request 
 
 The [low-memory prototype](EDGE.md) added 44 MB of RSS after the development stream. It reproduced the original V2 vectors. Warm median top-10 latency rose 2.8% over V1. Cold reads remain a risk.
 
-[BEIR-15 document recovery](BEIR_RECOVERY.md#b1-second-batch-december-12-2026) has 19 completed corpora plus two verified caches. These cover 4,316,260 of 33,860,495 documents. The second queue started at 17:31:44 UTC with HotpotQA. It uses the original PyTorch worker. No paired scores yet.
+[BEIR-15 document recovery is paused](BEIR_RECOVERY.md#studio-released-at-the-owners-request). The Studio is free. We have 19 complete corpora and two verified caches covering 10 of 15 tasks. The second queue stopped at 22,528 HotpotQA rows. Keep the pause marker in place. No paired scores yet.
 
 Dylan accepts +0.015 for a future model with better generalization. [Disabling dedicated words](GENERALIZATION.md) left +0.00694 on development. Short identifier coverage improved, but longer codes without dedicated rows showed no net gain in literal hits.
 
