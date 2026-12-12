@@ -371,3 +371,7 @@ Use the FastEmbed environment for legacy_native.py --build, legacy_quality.py, l
 ## U54 and U55
 
 Use natural_input.py prepare in the FastEmbed environment. The preparation needs the pinned local SQuAD and ESCI sources. Use natural_input.py probe in the offline Mac teacher environment. The training question IDs and vectors stay local. Use the original rules.cpp compiler command in the U7 instructions. Run natural_fit.py, natural_scores.py, natural_support.py train, natural_support.py score and public_eval.py u54 u55 with FastEmbed. The controls reproduce the trim flags in u52.npz. The U55 refit also needs the U43 worker outputs and raw corrections. These separate branches use fresh screened training text. Do not feed these artifacts into title-only builds.
+
+## D15
+
+Run pair_budget.py collect locally in the offline Mac teacher environment after U54 and D8. Run pair_budget.py score with FastEmbed. Never use this diagnostic artifact in a model. It contains per-query sums from Stella calls on evaluation terms.

@@ -783,3 +783,7 @@ These calls use Stella on development terms. Retain only aggregate query sums an
 ### U54 review and holdout check
 
 The review found no essential defect. Reads were both CLAUDE files, instructions-m24.md, U54 sections here, research/m7-data-licensing.md, m24/{natural_input,natural_fit,natural_scores,public_eval,forms_scores,quad,public_encoder,dict_worker,overlap,judgments,prepare,public_words,rules}.py, m24/rules.cpp and m24/{u54,u52}.json. No other reads, execution, tests, edits, network or delegation. The reviewer could not check historical ID filtering within that list. I checked m7src/trainmix.py lines 65 to 69 and the source builders. M7 hashes the UTF-8 source name, colon and question ID with SHA-256 and holds out multiples of 50. U54 matches the SQuAD and US ESCI names, IDs and predicate. This verifies the ID rule only. It cannot establish the full historical exclusion inventory.
+
+### D15 outcome
+
+Stop interpolation. The original singleton restriction changed the trimmed model by −0.000727. With another 16,384 eligible terms it changed by −0.000986. Even unrestricted interpolation only gained +0.001979, with an interval crossing zero. On the same restricted edges, exact teacher effects gained +0.005660. The unrestricted teacher gained +0.010117. These two oracle results require Stella on actual development pairs and cannot be deployed. The largest coordinate difference between the repeated aggregate exact effect and D8 was 0.000046 or less. All 13 contrasts verified. No large pair dictionary will follow.
