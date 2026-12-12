@@ -7,3 +7,5 @@ The [timed U40 prototype](CODEMAP.md#u40) gained +0.01538 with 244.3 MB of files
 See [V2 findings](V2.md), [experiment log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md). Historical training screening remains unresolved. No development weights are approved for release. Keep full BEIR for reporting after selection. Freeze the artifact and protocol before fresh confirmation. Leave v1 and the paper unchanged.
 
 The [independent public-input rebuild](u42_replay.json) gained +0.00913. Its evaluation now reproduces without the earlier training artifacts. The grammar correction regressed. U43 and U45 test synthetic groups and compressed word interactions. Keep the D12 development probes out of every build.
+
+[The public U43 model](u43.json) gained +0.01335 versus v1 using title counts for protection. Both shuffles improved on U42. The public build is 0.00665 short. U46 will test matched deletion of a single word in a related context.
