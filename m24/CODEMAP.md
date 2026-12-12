@@ -242,3 +242,9 @@ Run wide.py prepare and wide_penalty.py in the FastEmbed environment. Transfer o
 ## U34
 
 Run vector_trees.py fit after U24. Run vector_trees.py score, then verify_changes.py u34. The check command tests a toy tree against direct splitting and a sparse leaf regression against a dense solve.
+
+## D10 and U35
+
+Run representative.py collect in the laptop teacher environment and representative.py score with FastEmbed. Keep these development-only probe aggregates separate from any training code. Verify with verify_changes.py d10.
+
+Run states_input.py in the FastEmbed environment. Transfer states_worker.py, states_job.json, states_input.npz and work/m24/syn/vocab.npz as states_vocab.npz to the isolated Studio, with dict_worker.py and the pinned teacher available. Run states_worker.py. Bring states_out.npz and states_receipt.json back to work/m24/states. Run states_scores.py with FastEmbed and verify_changes.py u35. Use the 128-query alignment check before accepting any scores.
