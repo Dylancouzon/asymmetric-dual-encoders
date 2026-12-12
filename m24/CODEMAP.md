@@ -221,3 +221,12 @@ Run local_check.py, local_speed.py, local_audit.py and local_process.py with the
 ## U30
 
 Run unseen.py and unseen_repeat.py in the FastEmbed environment after U29. The full and two half fits use the same frozen union table. The fallback applies only to eligible word groups that still split in context. The separate verification uses explicit counts, an independent raw pooling calculation and a control excluding covered spellings. Run verify_changes.py u30 u30_repeat.
+
+## U31 packed model
+
+Build after U30 with the commands below. These create local scratch assets and use the original v1 tokenizer. The packed native code accepts only verified local files. The four-bit setting applies to the additional word vectors. It preserves v1 and the fallback coefficients in int8. Use the FastEmbed environment for word_check.py and word_speed.py, then run verify_changes.py u31.
+
+```sh
+.venv/bin/python m24/word_native.py --build
+.venv/bin/python m24/word_native.py --bits 4 --query 'How does vector search work?'
+```
