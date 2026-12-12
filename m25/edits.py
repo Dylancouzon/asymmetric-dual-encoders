@@ -31,7 +31,7 @@ def main():
     start=time.monotonic()
     rng=np.random.default_rng(251212)
     tag=sys.argv[1] if len(sys.argv)>1 else "C4"
-    prefix={"C4":"","K2":"idf_"}[tag]
+    prefix={"C4":"","K2":"idf_","M6":"m6_"}[tag]
     proof=OUT/(prefix+"export.json")
     assert read(proof)["files"]=={f.name:sha(f) for f in (ROOT/tag).iterdir()}
     assert read("m25/baseline.json")["files"]=={f.name:sha(f) for f in BASE.iterdir()}

@@ -12,12 +12,12 @@ from development import TASKS,data,score
 from tokenizers import Tokenizer
 
 
-def build(path,table):
+def build(path,table,source=BASE):
     baseline=read("m25/baseline.json")
     assert package()==baseline["files"]
     assert table.shape==(30522,) and table.dtype==np.float32 and np.all(np.isfinite(table)&(table>0))
     assert table[101]==table[102]==1.
-    g=onnx.load(BASE/"model.onnx")
+    g=onnx.load(source/"model.onnx")
     graph=g.graph
     assert len(graph.output)==1 and graph.node[-1].output[0]==graph.output[0].name=="token_embeddings"
     assert graph.node[-1].op_type=="Add" and g.opset_import[0].version==17
@@ -37,12 +37,12 @@ def build(path,table):
                 bytes=sum((path/k).stat().st_size for k in baseline["files"]))
 
 
-def verify(path,table,smoke=False):
+def verify(path,table,smoke=False,source=BASE,tag="idf",arm="K2"):
     m=model(path)
     tok=Tokenizer.from_file(str(BASE/"tokenizer.json"))
     tok.no_padding()
     tok.enable_truncation(max_length=512)
-    ref=session()
+    ref=session(source)
     def expected(texts):
         rows=[x.ids for x in tok.encode_batch(texts)]
         width=max(map(len,rows))
@@ -73,9 +73,14 @@ def verify(path,table,smoke=False):
             assert meta==read(ROOT/f"{task}0.json")["inputs"]
             q,out[task]=check(texts,32)
             y,observed=score(q,docs,gold)
-            pilot=read("m25/idf.json")["tasks"][task]["variants"]["K2"]["25"]
-            with np.load(ROOT/"idf_delta.npz") as z,np.load(ROOT/f"{task}0.npz") as base:
-                assert np.allclose(y-base["y"],z[task+"_K2_25"],atol=1e-12,rtol=0)
+            report=read(f"m25/{tag}.json")
+            pilot=report["tasks"][task]["variants"][arm]["25"]
+            delta=ROOT/f"{tag}_delta.npz"
+            assert sha(delta)==report["paired"] and sha(ROOT/f"{task}0.npz")==read(ROOT/f"{task}0.json")["raw"]
+            with np.load(delta) as z,np.load(ROOT/f"{task}0.npz") as base:
+                diff=y-base["y"]-z[f"{task}_{arm}_25"]
+                out[task]["utility_changes"]=int((abs(diff)>1e-12).sum())
+                assert np.allclose(diff,0,atol=1e-12,rtol=0), (np.max(abs(diff)),out[task])
             out[task].update(observed=observed,pilot=pilot,same_top10=observed["ranking"]==pilot["ranking"])
             print(task,out[task],flush=True)
     return out

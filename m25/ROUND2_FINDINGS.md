@@ -76,3 +76,17 @@ All times below are milliseconds. The table gives medians of run statistics. The
 On main CPU, K2 encoding took 1.80 ms at p50 against 1.79 for Nano and 1.83 for BGE-small. Tokenization alone took 0.011 ms. The first vector in a new process took 65.79 ms including a 63.40 ms load. The client started at 135.3 MiB RSS. Loading added 208.2 MiB. The measured peak added 235.8 MiB for a total of 371.1 MiB. Server RSS was 604.5 MiB separately. The filesystem and compiled caches persisted. These measurements describe new processes with warm files.
 
 With Core ML requested on main, single requests ran on CPU. Four-client K2 p50 rose 16.2% and throughput fell 11.5% versus Nano. Both missed the proposed limits. The three within-block p50 ratios varied from 1.02 to 1.20. The comparison uses ratios of medians and does not isolate the cause of this variation. K2 batch 16 took 12.03 ms on the accelerated path and 15.96 ms on CPU. The release Core ML batch failure remains a blocker. The observed median top-ten overlap with exact search was 0.9375 for K2 on 16 requests. This is an approximate search check. Only exhaustive retrieval supplies the quality results.
+
+## What the training frequencies contributed
+
+[Source controls](sources.json) tested which frequencies work. Requiring both training domains to agree on common tokens gave -0.00038. A single table over all 131,072 training queries gave +0.00270. Assigning each boundary token the mean content weight gave +0.00246. Letting the rarest subword set its word's weight gave +0.00262. Counting documents in place of queries gave +0.00070. Neither more training coverage nor a different treatment of split words cleared the repeat criterion.
+
+The remaining model combines a clean ranking update with the original query frequency table. The update fits the encoder to the teacher vector, document score distribution, and positive versus negative ranking. Every query uses the same fitted network and table. The [three-fit test](m6.json) compared this combination directly against Nano. The [component comparisons](m6_decision.json) use the same queries and matched training samples.
+
+| Comparison | Questions | Shopping | Equal-task mean | Paired 95% interval |
+|---|---:|---:|---:|---:|
+| Combined model M6 vs Nano | +0.00487 | +0.00204 | +0.00346 | [+0.00110, +0.00588] |
+| M6 vs frequency weights alone | +0.00099 | +0.00084 | +0.00091 | [+0.00006, +0.00181] |
+| M6 vs ranking update alone | +0.00367 | +0.00164 | +0.00265 | [+0.00042, +0.00492] |
+
+The three means were +0.00316, +0.00340, and +0.00382. The seed standard deviation was 0.00033. The small marginal effect of the ranking update remains uncertain after many trials. We froze the first fit for a development repeat. Its [private ONNX export](m6_export.json) matched all 2,048 ordered top tens. The package has the same six assets, byte count and parameter count as K2. Maximum coordinate error was below 0.00000009 in the independent weighted mean checks.

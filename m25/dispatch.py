@@ -8,7 +8,7 @@ import sys
 
 def dispatch(build,provider,b,tag):
     path=ROOT/tag
-    r=read("m25/idf_export.json" if tag=="K2" else "m25/export.json")
+    r=read("m25/"+{"C4":"","K2":"idf_","M6":"m6_"}[tag]+"export.json")
     assert {p.name:sha(p) for p in path.iterdir()}==r["files"]
     ref=session(path)
     texts=(["hello world","red bicycle with basket","how does a heat pump work?","A short passage."]*4)[:b]
@@ -61,6 +61,6 @@ def dispatch(build,provider,b,tag):
 if __name__=="__main__":
     build=sys.argv[1]
     tag=sys.argv[2] if len(sys.argv)>2 else "C4"
-    prefix={"C4":"","K2":"idf_"}[tag]
+    prefix={"C4":"","K2":"idf_","M6":"m6_"}[tag]
     results=[dispatch(build,p,b,tag) for p in (CPU,CORE) for b in ((1,16,9) if p==CPU else (1,16))]
     save(ROOT/"r2"/f"{prefix}dispatch-{build}.json",results)
