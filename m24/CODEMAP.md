@@ -248,3 +248,7 @@ Run vector_trees.py fit after U24. Run vector_trees.py score, then verify_change
 Run representative.py collect in the laptop teacher environment and representative.py score with FastEmbed. Keep these development-only probe aggregates separate from any training code. Verify with verify_changes.py d10.
 
 Run states_input.py in the FastEmbed environment. Transfer states_worker.py, states_job.json, states_input.npz and work/m24/syn/vocab.npz as states_vocab.npz to the isolated Studio, with dict_worker.py and the pinned teacher available. Run states_worker.py. Bring states_out.npz and states_receipt.json back to work/m24/states. Run states_scores.py with FastEmbed and verify_changes.py u35. Use the 128-query alignment check before accepting any scores.
+
+## D11
+
+Run overlap_effect.py after D8, D10 and U32 in the FastEmbed environment. Check with verify_changes.py d11. The two combinations are diagnostics only.
