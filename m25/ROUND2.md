@@ -99,3 +99,18 @@ Use seed 25, AdamW, no weight decay, batch 64 and norm cap one. Require at least
 ## E5. Separate retained checkpoint diagnostic
 
 December 12, 2026. E4 failed its exact replay rule before export. Keep that failure. Test whether a newly fitted C4 recipe at seed 28 yields a verifiable export and a consistent response to the three E edits. Keep this checkpoint before measuring it. Match the serialized parameters to their in-memory digest after reloading and enforce E4 parity unchanged. Use the E panel, budget and stops. Do not pool its results with the earlier three fits. Treat all outcomes as diagnostics.
+
+## R2.9. Restore discrimination during denoising
+
+December 12, 2026. E5 found no retrieval gain from direct clean-target alignment. [Typo-robust contrastive retrieval](https://aclanthology.org/2023.acl-short.95/) suggests that aligning an edited question can still lose the distinction from nearby questions. [Multi-positive training](https://arxiv.org/abs/2403.10939) motivates simultaneous views. Both studies use different systems. Test whether the same issue appears with a fixed document tower.
+
+Use only the authenticated R2.4 bank. Each group has one clean row and two views. Create C4 character and C5 fragmentation variants from the corresponding U56 training row. Never use development negatives. Use batch 32 groups, one pass, AdamW at 0.000003, no decay and gradient clipping at one. Set temperature 0.03 on document pairs. Contrastive views use 0.07. Compare against Nano. Record clean alignment, mean positive and negative margin and exact nDCG on the two clean development tasks. Limit each fit to ten minutes. Use seed 25 first. Require +0.002 clean mean before refitting. Require the original rule for any advance. No robustness claim follows from a loss proxy.
+
+* I1 uses the average teacher alignment loss on the three views, controlling for the change of data and batch size.
+* I2 adds the D6 supervised loss on the original training pair for each view. Test whether explicit document pressure corrects the discrepancy.
+* I3 adds contrast among neighboring questions to I1. For each view, average the log probabilities of its two partners among the other 95 views. Weight this term by 0.02. Exclude groups with the same source and same positive document from negatives.
+* I4 combines I2 and I3 directly. Compare to both constituent models. Never add separate gains.
+* I5 trains on intact strings alone with two simultaneous teacher score losses. Combine the D4 distribution loss and the D6 label term with clean alignment, scaling the distribution loss by 0.1 and the pair loss by 0.05. This asks whether ranking objectives with opposite task tradeoffs can help when learned together.
+* I6 uses I5 with the edited views as well. This tests whether the teacher's top alternatives retain information the binary label misses.
+
+Inspect exact scores and per-task losses. Pin the first training step at two group sizes and check the independent scalar objective before extending. Keep any passing checkpoint private.
