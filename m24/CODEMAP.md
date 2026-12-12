@@ -442,3 +442,7 @@ Run `fastzero_timing.py verify` in the FastEmbed environment to replay the saved
 ### D22
 
 Use `deployment_limits.py verify` in the FastEmbed environment. Regeneration in a separate checkout needs the U54 token inventory and D19 assets. The panel uses nine nested prefix lengths per sample. Memory changes start after reconstructing the entire input panel in each process. The two memory experiments have different baselines.
+
+### D23
+
+Use `tiled.py verify` to replay the separate scratch implementation timing. To reproduce on Apple Silicon, use a separate checkout with D22 receipts. Run `tiled.py` in the same FastEmbed environment. It inserts tiled_dots.h into a temporary translation unit. The scratch binary is discarded after parity and deployment checks. D23 does not modify the pinned U57 files or release loader.
