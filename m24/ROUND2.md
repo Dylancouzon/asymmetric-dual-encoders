@@ -120,3 +120,48 @@ Remove the second-direction residual, projection and step arrays for extra words
 Require exact vector parity with the simulated single-row model on the original four tasks, both long panels, and edge cases, with rank parity on the original four tasks. Run a four-thread parity test. Report natural no-hit and hit subgroup differences versus V1 and U57, measured package size and three fresh RSS snapshots. Check the same two timing panels as G14 with an external whole-group deadline, including 4x oversampling and rescoring. No release claim. Stop if representation or concurrent replay differs. Cap local build and validation at three minutes and timing at 90 seconds.
 
 Papers checked G14 and G16 to G17. No essential issue. I verified the access list against the brief. It read the shared and repository guidance, instructions-m24.md, and m24/{ROUND2.md,sign_rows.py,sign_rows.json,shared_row.py,shared_row.json,generalize.py,term_native.cpp,wide_cost.py,wide_cost.json,wide_memory.json,public_eval.py,fastzero_timing.py}. It inspected only array metadata for wide_cost_long.npz and wide_cost_normal.npz. No project execution or raw data access.
+
+### G18 results
+
+The [private Mac package](compact_build.json) weighs 302,326,508 bytes versus [506,596,330](d19.json), a 40.3% reduction. The model retains all 514,460 extra terms. The build checked 406,011,590 feature comparisons. [Validation](compact_check.json) reproduced the simulated vectors and development flags. All 724 concurrent checks passed. After the stream, the median of three fresh processes added 40.83 MB of RSS (40.52 to 41.12 MB). The median total was 204.52 MB including Python, dependencies, and input strings. These are snapshots. They give no guarantee about cold reads, peak use or a deployment on a smaller machine.
+
+On queries without any extra term the compact and full models scored identically. The compact model gained 0.00733 over V1 on that subset, averaging the four task means. On queries with a hit it gained 0.04157. The subsets differ in content. The distinction is descriptive and cannot identify the effect of the extra terms alone.
+
+[Warm loopback timings](compact_speed.json) used G14's query order and graph configuration. Nano confirmed a quiet window on December 12. A process-group timeout enforced the end at 13:41:26 UTC. All 22,912 timings replayed. Each cell pools four shuffled passes. The server used native 4x oversampling and rescoring. These requests end at Qdrant's response. They exclude any application reranker.
+
+| Panel | Callers | Hits | V1 p50 / p95, ms | Compact p50 / p95, ms |
+| --- | ---: | ---: | ---: | ---: |
+| Standard | 1 | 10 | 0.707 / 0.778 | 0.749 / 0.870 |
+| Standard | 1 | 100 | 1.427 / 1.487 | 1.434 / 1.542 |
+| Standard | 4 | 10 | 1.434 / 2.645 | 1.454 / 2.376 |
+| Standard | 4 | 100 | 2.695 / 4.329 | 2.554 / 4.239 |
+| Long | 1 | 10 | 0.847 / 1.048 | 0.848 / 1.079 |
+| Long | 1 | 100 | 1.537 / 1.722 | 1.541 / 1.787 |
+| Long | 4 | 10 | 1.724 / 2.422 | 1.869 / 2.917 |
+| Long | 4 | 100 | 2.801 / 3.932 | 2.859 / 5.142 |
+
+Long queries with four callers had 20.4% and 30.8% higher p95 at 10 and 100 hits. Treat this as a risk to retest across processes. A single warm run cannot establish a stable penalty.
+
+Directions found no essential blocker for this private package. I verified the access list. It read shared and project guidance, instructions-m24.md and m24/{ROUND2.md,compact_zero.py,compact_build.json,compact_check.py,compact_check.json,shared_row.py,shared_row.json,term_native.cpp,term_native.py,row_io.py,row_slots.py,row_slots.h,fastzero.py,wide_cost.py}. No execution or raw inputs.
+
+## G19. Check compression on the three existing challenge panels
+
+Freeze the built G18 reader. Run unmodified inputs in G11 and both G13 panels with the same vectors and judgments. Require exact V1 and U57 rank flag reproduction. Compare the compact reader with both controls on each panel separately. Report exact nDCG@10 and pointwise percentile intervals using 5,000 paired query resamples with seed 20261212. No new selection, aggregation or confirmation. Cap one minute.
+
+### G19 results
+
+[Both controls replayed exactly](compact_panels.json). The changes are small compared with uncertainty on these selected development queries. Each task uses a reduced corpus. The shopping panel contains queries selected by G8's spelling rule. The model receives each original string.
+
+| Panel | Queries | V1 | U57 | Compact | Compact minus V1 (95%) | Compact minus U57 (95%) |
+| --- | ---: | ---: | ---: | ---: | --- | --- |
+| Shopping | 512 | 0.73687 | 0.74083 | 0.74082 | +0.00395 (−0.00208 to +0.00990) | −0.00001 (−0.00069 to +0.00070) |
+| Economics | 103 | 0.38218 | 0.37362 | 0.37362 | −0.00856 (−0.02747 to +0.00957) | 0 (0 to 0) |
+| Psychology | 101 | 0.42301 | 0.44468 | 0.44468 | +0.02167 (−0.00038 to +0.04431) | 0 (0 to 0) |
+
+Zero observed differences in paired scores give a zero-width empirical interval. This cannot establish population equivalence. These observations give no reason to promote a new candidate for generalization.
+
+Context independently recalculated the G18 request and encoder percentiles, pass data, throughput, permutations, and RSS. Both four-caller long p95 increases occurred in every pass. No essential finding. I checked the access list. It read shared and project guidance, instructions-m24.md and m24/{ROUND2.md,compact_check.py,compact_check.json,compact_speed.json,wide_cost.py,fastzero_timing.py,native_timing.py,row_test.py,compact_speed_long.npz,compact_speed_normal.npz}. Standalone NumPy only.
+
+## Decision
+
+Keep the 302 MB package as a private storage option. Keep V1 selected for release. Compression retained the vocabulary dependence and the 32-term cutoff. None of the tested interventions reliably improved generalization on unmodified inputs. Reconsider after a candidate improves ordinary retrieval on unseen words or long questions without the measured tradeoffs. Freeze it before new confirmation. Check cold starts, peak use on small devices, repeated concurrent tail latency, and all [release requirements](INPUTS.md) before shipping. The BEIR rebuild remains separate.

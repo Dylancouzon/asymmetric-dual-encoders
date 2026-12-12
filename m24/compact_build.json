@@ -1,0 +1,35 @@
+{
+  "source": "2b05fd7c9c0868daaa3f08137fc17c990dd14bd6269b6f55f8a1bb949c46ff76",
+  "compiler": {
+    "source": "e7f6b502b6b31d651c4d70408931a27d6ef1e54bc0d7c3e77bec15bd2c213b14",
+    "generated": "7980c4773fcd487c955291fbd41eb8086bc526662421d716a250f7947319eeb9",
+    "flags": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-dynamiclib"
+    ]
+  },
+  "parent": "1313169ff4b628cd982386a33ad4b0810b443b42a6a02a80003384d8de6ccec3",
+  "decisions": 406011590,
+  "files": {
+    "model.safetensors": {
+      "sha": "001edda9e48e1222beb945137f02567a14c8e976f93255ebe0f0d0f167db61f8",
+      "bytes": 301653596
+    },
+    "tokenizer.json": {
+      "sha": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "bytes": 619472
+    },
+    "single.dylib": {
+      "sha": "a6bec6c58cb218c34c7ba3e0c7da31f328f7963c5cc44cd8637e07e206f2b641",
+      "bytes": 53440
+    }
+  },
+  "bytes": 302326508,
+  "extra_rows": 514460
+}

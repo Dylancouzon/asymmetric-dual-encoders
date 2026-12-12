@@ -10,6 +10,8 @@ The [low-memory prototype](EDGE.md) added 44 MB of RSS after the development str
 
 Dylan accepts +0.015 for a future model with better generalization. [Disabling dedicated words](GENERALIZATION.md) left +0.00694 on development. Short identifier coverage improved, but longer codes without dedicated rows showed no net gain in literal hits.
 
-A future cycle should address the 32-term cutoff and [release checks](INPUTS.md). Require fresh evaluation data. Keep T1, enterprise and full BEIR out of selection.
+The [compact package](ROUND2.md#g18-results) retains all extra words at 302 MB and added 40.83 MB of RSS. It gained +0.02001 on development, 0.00078 below U57. Long queries with four callers raised p95 by 20% to 31% in one warm run.
+
+[The second round](ROUND2.md#decision) found no reliable generalization gain. Keep the 32-term limit for now. Complete [release checks](INPUTS.md) before shipping. Require fresh evaluation data. Keep T1, enterprise and full BEIR out of selection.
 
 See [findings](V2.md), [log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md).

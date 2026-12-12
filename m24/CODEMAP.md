@@ -476,3 +476,22 @@ In the U56 environment use `coupled.py check` for two dense controls and `couple
 ### D29
 
 Run `coupled_rank.py check` in the U56 environment for paired score replay and 12 parent checks. To reproduce in a fresh destination, first verify D28. Use `coupled_rank.py` without arguments. It recomputes all offsets, verifies the four D28 hashes and scores their effect in memory on development. It exports no model.
+
+### G7 to G19
+
+Use the M5 environment and FastEmbed main at 0873d9c029ba57d761dd18eaa768d20151a2260e. Put that checkout first on PYTHONPATH. From the root, replay the recorded comparisons with the existing development inputs and U57 parents.
+
+```sh
+export VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=4
+for script in long_input repair_input challenge leaf_rank shop_edits prefix_fit long_scores wide_cost query_geometry sign_rows shared_row compact_check compact_panels
+do
+  .venv/bin/python "m24/$script.py" verify || exit 1
+done
+```
+
+For regeneration, use a separate private checkout. Keep original receipts in the source checkout. Move each generated output aside in the regeneration checkout before its step, including compact_build.json before building. Use the scripts in that order without arguments except as follows. Keep the U57, D19, and S4 prerequisites. Check [the methods and caps](ROUND2.md) before execution.
+
+* For G11 run shop_edits.py with prepare, embed, then score. Use .venv-mac/bin/python for embed.
+* Before G13 run long_docs.py prepare, then use .venv-mac/bin/python with long_docs.py worker and a UTC deadline in YYYYMMDDHHMMSS format.
+* For G14 run wide_cost.py check then timing. Before G18 run compact_zero.py build, then compact_check.py check and timing. Run timing separately on a quiet host. Enforce the 90-second deadline on the process group. Keep the D19 disposable graph and client settings.
+* G18 needs trusted, immutable local assets and the private FastEmbed adapter on Apple silicon. Keep a single package per process. Use .venv/bin/python m24/compact_zero.py query 'example question' for a single vector. G19 uses this adapter on the three previous development panels.

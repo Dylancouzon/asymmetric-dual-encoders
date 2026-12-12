@@ -1063,3 +1063,7 @@ Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions
 ### Second round. December 12
 
 [G7 to G10](ROUND2.md) isolate the term cutoff, test conservative spelling repair, challenge the first synthetic results with different message layouts and edit positions, and stop a direct ranking refit. Keep the larger context and spelling ideas for replication. The best score on a single template failed on other layouts. No changes to the selection or the locked model.
+
+[G11 to G15](ROUND2.md#g11-unedited-queries-where-spelling-changes) stopped automatic spelling changes, character prediction, longer input rules, and a global projection. The largest synthetic gains failed on different layouts or unmodified questions.
+
+[G16 to G19](ROUND2.md#g16-reduce-precision-while-preserving-every-word) reduced the package by 40.3% while preserving coverage. The compact reader lost 0.00078 against U57 on development. Longer queries with four callers raised p95 in every pass. Keep the package private. No confirmation access.

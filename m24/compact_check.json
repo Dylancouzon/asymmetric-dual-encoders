@@ -1,0 +1,177 @@
+{
+  "sources": {
+    "wide_cost.py": "90289f4e3957bb7c323f18b48c2d746517905a351b3b00afeece5044fc37ea92",
+    "row_slots.json": "988fca1be1a3c50770f469fb79ad1cc849dd6f2a0edd654261d88924a157d1cb",
+    "row_io.py": "4dc0462357a42e7012a16da3e958bfe218660fd881066b8fa417725a83b79b01",
+    "row_test.py": "d3c4e8b78c508ae72513e8c4a1e25824059ae6c09e484b450b92adf7fa932a88",
+    "long_input.py": "ba7a7ec2f10d02f699d86026f385299fb3a05d648365db113647c1f8a81dc33e",
+    "long_docs.py": "b439de1e862ba47363f0580b5c8f83f9a68daaaf099b43cfa31d59a2ff51c183",
+    "fastzero_timing.py": "f5643590354c683cb70d265e624259eb781f439a81db808e6cfc74bd8e5f30b1",
+    "native_timing.py": "2b1aa6163f5c997ec879481143a00764ada7bdde9b0097bcd4fd9a37772576f4",
+    "u57_speed.json": "d50f2ab34ff1716a6e26e8d02d3fc0fa2e9594b453f3a5754a6428f0dd1364d6",
+    "d19.json": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+    "compact_check.py": "c8d4b1171ece9df6920d1161cee0e85613ad2ade44122e9df235b6fc8f41d337",
+    "compact_zero.py": "2b05fd7c9c0868daaa3f08137fc17c990dd14bd6269b6f55f8a1bb949c46ff76",
+    "compact_build.json": "e2ee647520810baf9ab34634952233529756cd08ed6a85e6dd30102e1919a1ee",
+    "shared_row.json": "1313169ff4b628cd982386a33ad4b0810b443b42a6a02a80003384d8de6ccec3",
+    "generalize.json": "768b4c3099e0b0563113ce2a9461be33fceafcb6a96028dbfef5c506cbcf4827",
+    "generalize.py": "d7cb0198b14e42dbfb852fad223707bb9d5a4ee3fe17060d2a0dc462f77bd578"
+  },
+  "cohorts": {
+    "squad": {
+      "hit": {
+        "n": 3394,
+        "full": 0.0003395019712883143,
+        "v1": 0.031610360599019664
+      },
+      "miss": {
+        "n": 7176,
+        "full": 0.0,
+        "v1": 0.007576915300866393
+      }
+    },
+    "esci": {
+      "hit": {
+        "n": 470,
+        "full": -0.003120277511893063,
+        "v1": 0.023504932911120838
+      },
+      "miss": {
+        "n": 554,
+        "full": 0.0,
+        "v1": 0.0017153059675137034
+      }
+    },
+    "physics": {
+      "hit": {
+        "n": 422,
+        "full": -0.001056495653571663,
+        "v1": 0.04970074266652717
+      },
+      "miss": {
+        "n": 617,
+        "full": 0.0,
+        "v1": 0.011144033693350219
+      }
+    },
+    "programmers": {
+      "hit": {
+        "n": 289,
+        "full": -0.004143743800170317,
+        "v1": 0.06146830308648962
+      },
+      "miss": {
+        "n": 587,
+        "full": 0.0,
+        "v1": 0.008899110652812157
+      }
+    }
+  },
+  "digests": {
+    "squad": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616",
+    "esci": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45",
+    "physics": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf",
+    "programmers": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44",
+    "long": "a53dfa53cb92846664f82a60c06b6133ac1d75b1eb5926e86686f7248f03dea8"
+  },
+  "memory": [
+    {
+      "name": "compact",
+      "before": {
+        "rss": 163397632,
+        "uss": 118226944,
+        "process_peak": 163397632
+      },
+      "first_ns": 195836542,
+      "loaded": {
+        "rss": 177913856,
+        "uss": 130383872,
+        "process_peak": 177913856
+      },
+      "panel": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745",
+      "warm": {
+        "rss": 199720960,
+        "uss": 142589952,
+        "process_peak": 199720960
+      },
+      "streams": {
+        "squad": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616",
+        "esci": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45",
+        "physics": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf",
+        "programmers": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44",
+        "long": "a53dfa53cb92846664f82a60c06b6133ac1d75b1eb5926e86686f7248f03dea8"
+      },
+      "end": {
+        "rss": 204521472,
+        "uss": 144228352,
+        "process_peak": 204521472
+      }
+    },
+    {
+      "name": "compact",
+      "before": {
+        "rss": 163430400,
+        "uss": 118259712,
+        "process_peak": 163430400
+      },
+      "first_ns": 118391625,
+      "loaded": {
+        "rss": 177979392,
+        "uss": 130449408,
+        "process_peak": 177979392
+      },
+      "panel": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745",
+      "warm": {
+        "rss": 199786496,
+        "uss": 142655488,
+        "process_peak": 199786496
+      },
+      "streams": {
+        "squad": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616",
+        "esci": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45",
+        "physics": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf",
+        "programmers": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44",
+        "long": "a53dfa53cb92846664f82a60c06b6133ac1d75b1eb5926e86686f7248f03dea8"
+      },
+      "end": {
+        "rss": 204259328,
+        "uss": 143966208,
+        "process_peak": 204259328
+      }
+    },
+    {
+      "name": "compact",
+      "before": {
+        "rss": 164364288,
+        "uss": 119193600,
+        "process_peak": 164364288
+      },
+      "first_ns": 118796167,
+      "loaded": {
+        "rss": 178520064,
+        "uss": 130990080,
+        "process_peak": 178520064
+      },
+      "panel": "0b29dd693d7e7c4fefc481978e7d2dde7b33a61f1475fe5237927e3379267745",
+      "warm": {
+        "rss": 200343552,
+        "uss": 143212544,
+        "process_peak": 200343552
+      },
+      "streams": {
+        "squad": "4ac29a57996bc410741b1d906734de4d57e536cd54a29bfe6877bc37c9b4f616",
+        "esci": "5d88f304db1d7547acad5e73047c088a01b347d73581b8950f7d514512ce9c45",
+        "physics": "e310dde15e64d1e426b82183a7a495a7605aa1c7390f6d24238772bcc09f1edf",
+        "programmers": "c46e3435e50b896f9906ea116ea61a3d0f630b24014b56026ff7ec25c1832e44",
+        "long": "a53dfa53cb92846664f82a60c06b6133ac1d75b1eb5926e86686f7248f03dea8"
+      },
+      "end": {
+        "rss": 204881920,
+        "uss": 144588800,
+        "process_peak": 204881920
+      }
+    }
+  ],
+  "concurrency": 724,
+  "seconds": 17.952444708003895
+}
