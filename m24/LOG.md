@@ -1079,3 +1079,7 @@ Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions
 [B3 external](B3_RESULTS.md#eight-additional-tests) finished with five positive changes and three losses. None met +0.015. Full-pool retrieval improved on NevIR but strict pair accuracy declined. WANDS label uncertainty changed the gain by less than 0.00001.
 
 [B5](B5.md#results) checked vocabulary dependence and all 40 perturbation comparisons. Shared rows alone beat V1 on three of eight panels. AILA regressed even with extra words disabled. Keep V1 selected. The compact reader saves disk relative to U57 but leaves the same risks.
+
+## December 12, 2026. Closed with V1 retained
+
+Dylan requested closure and a new architecture handoff. [The final record](HANDOFF.md) separates U57's locked miss, the failed T2 join, compact deployment costs, and the additional diagnostics. The [interactive comparison](COMPARISON.html) preserves all 13 pages. Do not restart the Studio queue, reopen closed evaluations, or publish either prototype. M26 belongs to standalone Nano. M27 continues Zero independently.
