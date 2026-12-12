@@ -90,3 +90,9 @@ The remaining model combines a clean ranking update with the original query freq
 | M6 vs ranking update alone | +0.00367 | +0.00164 | +0.00265 | [+0.00042, +0.00492] |
 
 The three means were +0.00316, +0.00340, and +0.00382. The seed standard deviation was 0.00033. The small marginal effect of the ranking update remains uncertain after many trials. We froze the first fit for a development repeat. Its [private ONNX export](m6_export.json) matched all 2,048 ordered top tens. The package has the same six assets, byte count and parameter count as K2. Maximum coordinate error was below 0.00000009 in the independent weighted mean checks.
+
+## Does M6 tolerate messy queries better?
+
+On the [fixed edited inputs](m6_edits.json), M6 beat Nano by +0.00607 after a letter substitution, +0.00693 after shortening, and +0.00735 after appending a polite request. The original strings on that panel gave +0.00654. Each panel used 256 rows per task. Only 44 shopping queries changed under the shortening rule.
+
+[Paired changes from the original strings](sensitivity.json) show why the overall gain needs care. Substitution cost Nano 0.07384 and M6 0.07432. The difference was -0.00047 with a 95% interval of [-0.00633, +0.00534]. On shopping alone, M6 lost 0.09952. The differential changes for shorter and longer requests were +0.00039 and +0.00081. Both intervals included zero. The tests provide no clear evidence of increased tolerance to edits. The edits can also change the intended answer. We retained the original labels for this diagnostic.
