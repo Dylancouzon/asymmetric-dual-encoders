@@ -114,3 +114,16 @@ Use only the authenticated R2.4 bank. Each group has one clean row and two views
 * I6 uses I5 with the edited views as well. This tests whether the teacher's top alternatives retain information the binary label misses.
 
 Inspect exact scores and per-task losses. Pin the first training step at two group sizes and check the independent scalar objective before extending. Keep any passing checkpoint private.
+
+## R2.10. Scale clean learning and change the training signal
+
+December 12, 2026. The [historical recipe](../m13/build_config.json) budgets 200 million examples. Eight thousand new rows may suffice to change behavior but fail to teach a transferable improvement. Test six distinct training signals at four times the C dose. Screen on the exact clean development tasks. Keep the A diagnostic rows completely out of fitting. Draw a fresh fixed 16,384 rows per source from the other U56 rows at seed 25. No test embeddings or judgments enter the bank. Use the verified U4 product and U5 passage matrices as training anchors only. They do not represent customer collections.
+
+* J1 scales C3. Repeat direct teacher alignment with one shuffled pass over the larger sample.
+* J2 tests retrieval pressure without labels. Use the top 16 teacher-scored training documents from the query's source. Add 0.1 times teacher softmax KL at 0.03 to alignment. This extends D4 to independent queries without forcing a known positive.
+* J3 tests disagreement sampling. Use the union of eight teacher and eight incumbent highest-scoring documents. Fill duplicates with the next distinct teacher choices. Use the same loss as J2. This asks whether explicitly demoting Nano's false positives helps.
+* J4 tests cross-domain transfer. Apply J2 on the opposite source. This removes nearly all direct matches while retaining topic and entity directions.
+* J5 tests an original correction to the anchor objective. Subtract the mean predicted score error over queries separately for each of 256 fixed anchors per source in each batch. Match centered document scores. Add 100 times this mean square error to cosine loss. This penalizes query-dependent distortions while ignoring a common document bias.
+* J6 tests gradient allocation to difficult examples. Weight each query's cosine distance by its initial cosine error divided by the training mean. Clip the multiplier to [0.5, 2]. Keep the same rows. This separates allocation from sampling.
+
+Use full-model AdamW at 0.000003, batch 64, no decay and norm cap one. Keep exact weights before evaluation. Independently verify the anchor construction, gradients at two batch sizes and resumed optimization. Cap each job at ten minutes and check resource guards throughout. Require two reviews of the complete executor before the extended sweep. Require a mean clean gain of 0.002 to repeat the exact recipe at seeds 26 and 27. Apply the original three-fit rule thereafter. Stop weak signals. Keep the clean improvement target unchanged.
