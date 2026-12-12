@@ -1,0 +1,85 @@
+{
+  "script": "9cd12244a61c67dbf18e4b32c13683bcb4978be4258d12b4a8172b0178ff093c",
+  "helper": "2ae2e383324db6759c4fb40f37422342674d460033c109c97a855150b74c94ea",
+  "source": "14f54bad0810d15d056b954bd62e05bdcf35cf9fbe9c91a6c5971b04de846d96",
+  "results": {
+    "cloud": {
+      "new": {
+        "n": 17,
+        "contribution": 0.024403941675604633
+      },
+      "lost": {
+        "n": 5,
+        "contribution": -0.005759492548812665
+      },
+      "both": {
+        "n": 95,
+        "contribution": 0.004807835863576036
+      },
+      "neither": {
+        "n": 71,
+        "contribution": 0.0
+      },
+      "fallback": {
+        "n": 2,
+        "contribution": 0.0
+      },
+      "active": {
+        "n": 186,
+        "contribution": 0.02345228499036801
+      }
+    },
+    "govt": {
+      "new": {
+        "n": 6,
+        "contribution": 0.006037612172096829
+      },
+      "lost": {
+        "n": 5,
+        "contribution": -0.005814735275427266
+      },
+      "both": {
+        "n": 127,
+        "contribution": -0.008923153626023769
+      },
+      "neither": {
+        "n": 63,
+        "contribution": 0.0
+      },
+      "fallback": {
+        "n": 3,
+        "contribution": 7.394662850927693e-05
+      },
+      "active": {
+        "n": 198,
+        "contribution": -0.008774223357863483
+      }
+    },
+    "guten": {
+      "new": {
+        "n": 117,
+        "contribution": 0.01942410438970569
+      },
+      "lost": {
+        "n": 20,
+        "contribution": -0.0021340537505715558
+      },
+      "both": {
+        "n": 1670,
+        "contribution": 0.026275483894483424
+      },
+      "neither": {
+        "n": 363,
+        "contribution": 0.0
+      },
+      "fallback": {
+        "n": 12,
+        "contribution": -2.882789551789986e-05
+      },
+      "active": {
+        "n": 2158,
+        "contribution": 0.043594362429135454
+      }
+    }
+  }
+}

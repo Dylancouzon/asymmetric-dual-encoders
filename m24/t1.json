@@ -1,0 +1,302 @@
+{
+  "lock": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+  "train": "32cbdc27d9932b8de5bf016f8a4002916339feebee5a4a42d57edac444255d9b",
+  "dev": "af25539d0bcda277704f6827bd5a5fc80ad19a711d8940cd3c720b22db19d063",
+  "sources": {
+    "WEB": "7101ebad4b893aefb965fcb7f067cc6a93f6d6a54cfb9e71e6e6854a3ac74773",
+    "cloud.zip": "a0c5427013c65556aeddfdc246dd6068f3a7fad08ce6ae7adddaa9e87aae246d",
+    "govt.zip": "09adcc5a1a8d11e362c66d7dbf0ef2ea338df4327d655102bf91ea8e258399f6",
+    "cloud.jsonl": "f999821b4179bd900a8c06fcf849a895f2a1eb56adb6ae10b5bc95bb468c6a4c",
+    "govt.jsonl": "d84cf9f1598875a5cd28616a6648155948072c27363a31c85a51050cf4078835",
+    "cloud.tsv": "925635635bf0e60b20d8ea0b18160cff878897acf8e0bf54e7096cc0ade8bd3b",
+    "govt.tsv": "46acb9b882297b6ff68978a56fd4ec57ea1c340cd604c62787a9ad69ac880d34",
+    "documents.jsonl": "d4af6aa140f022671865eb88975431a35ee3397da6738a99c5f19ea6d876d9d7",
+    "qrels.jsonl": "4b15c52b55eed0e91b53972e6e9bc693fbda1f73fedd848460ecec21098efd09",
+    "topics.jsonl": "5116ab2afa6f8153cb2e00698972606d9ce43adf93b5b2a77b557c3de6017df7"
+  },
+  "scripts": {
+    "transfer.py": "2ae2e383324db6759c4fb40f37422342674d460033c109c97a855150b74c94ea",
+    "transfer_data.py": "70c402f221391e135ce59174250b180b73454e7492d7860f9e5ebc2b17de84d9",
+    "transfer_docs.py": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+    "transfer_pins.json": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+    "TRANSFER.md": "e708bef55be11f9e87408fbac22c4b4b18cdf70e77f81ed6c68e3c1baa517119",
+    "public_words.py": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "seed": 20261212,
+  "draws": 10000,
+  "numpy": "2.5.2",
+  "tasks": {
+    "cloud": {
+      "stats": {
+        "duplicate_labels": 0,
+        "documents": 72442,
+        "blank": 3,
+        "duplicate_text": 9929,
+        "queries": 188,
+        "no_positive": 0,
+        "duplicate_query": 0,
+        "labels": 494
+      },
+      "doc_ids": "ee10b1ddc04213ed5ee9c8c496ac34529a30d83a45057557e4b892b259e64b5f",
+      "doc_text": "6a244cc818645d63d772034b95135e2696ec9564015ba99b40288705805dbf67",
+      "query_ids": "dff14d9d2690d53cd70ee36270dd1a7d468284eef371d6154a3debd159565502",
+      "questions": "dcce09e9fce8849cb837bd59d1d93897d037ddb0788bbc21340640fb83d4d740",
+      "grades": "f2f5ffbc34043ca28a7663c8d361c02843f9eba23c67267c501440fdfc85a461",
+      "levels": "591243bb5ca4d5f00c1f39286773d51b1c0176cc4116f4ede4fcfb3b042abba0",
+      "unit": "unclustered",
+      "worker": {
+        "spec": {
+          "name": "cloud",
+          "machine": "local",
+          "job": "21d903648559ceaf53a7faf757202242286b29e57e6f2a11da16314a6dece4ab",
+          "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+          "source": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+          "pins": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+          "step": 512,
+          "max_length": 512,
+          "batch_tokens": 4096,
+          "prefix": "",
+          "precision": "fp16 MPS, fp32 output"
+        },
+        "sha": "578189195ecf1fac61f2cef20720f46ad3bf5f538fa12f416feb88c279832118",
+        "machine": "local",
+        "agreement": 0.9999997615814209,
+        "torch": "2.8.0",
+        "transformers": "4.57.6",
+        "seconds": 3473.3001594170055
+      },
+      "unknown": 0,
+      "truncated": 0,
+      "fallback": 2,
+      "vectors": {
+        "v1": "98d734a73a37f243f3581909258f02aded9839426e5af95dc75579472ac87b77",
+        "terms2": "e7c0033819e3e9a7dad53f3b9d240ddb0039e69385c1984363430430694e2896"
+      }
+    },
+    "govt": {
+      "stats": {
+        "duplicate_labels": 0,
+        "documents": 49607,
+        "blank": 0,
+        "duplicate_text": 171,
+        "queries": 201,
+        "no_positive": 0,
+        "duplicate_query": 1,
+        "labels": 521
+      },
+      "doc_ids": "5f128819c8f4a2f205aa860523e688a6655193c136f83c32141542c7e627ab6d",
+      "doc_text": "8927276840bf645656a59468628386fa9ef13572308cd3d82c15722e5a911bf3",
+      "query_ids": "d4f20d5c33968c970b9db9d5cf0fa8201e2a16e7d19f1b4f8ae994f1f2bd9985",
+      "questions": "91d3bfb7798568c3cf2603e1e46339480d314243c39bfeb83321bb82342cef06",
+      "grades": "85579383da66a07d60eaff4f1537e32d1e3f583916191e2757f817d645600875",
+      "levels": "1444515dc4448285f5130f06b55719f62bf4d361802eb3e1306463c48c2df31c",
+      "unit": "unclustered",
+      "worker": {
+        "spec": {
+          "name": "govt",
+          "machine": "studio",
+          "job": "820c85029fcb6b2dd9dd2aeb5022af6a0768cdac90ca5efd79946088aa931c6f",
+          "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+          "source": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+          "pins": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+          "step": 512,
+          "max_length": 512,
+          "batch_tokens": 4096,
+          "prefix": "",
+          "precision": "fp16 MPS, fp32 output"
+        },
+        "sha": "7dc46bbf0f51d362418bf6b7f230aa5ca52070dbd500923b02ec05e660c69b51",
+        "machine": "studio",
+        "agreement": 0.9999996423721313,
+        "torch": "2.8.0",
+        "transformers": "4.57.6",
+        "seconds": 625.4329890410008
+      },
+      "unknown": 0,
+      "truncated": 0,
+      "fallback": 3,
+      "vectors": {
+        "v1": "f1e1e2cb16e7498050756e84a61a73167f5a964e144ee30198e878f45b55945c",
+        "terms2": "94b209fc42d0d0c5d892cfc1657a8a7e7e387cd9d786a433bde2e3b711aa4c43"
+      }
+    },
+    "guten": {
+      "stats": {
+        "unmatched_endpoints": 0,
+        "numbering_alias": 1,
+        "verses": 31103,
+        "unused": 24,
+        "repeated": 9,
+        "empty_verses": 5,
+        "duplicate_labels": 0,
+        "documents": 2813,
+        "blank": 0,
+        "duplicate_text": 0,
+        "queries": 2170,
+        "no_positive": 0,
+        "duplicate_query": 0,
+        "labels": 10753
+      },
+      "doc_ids": "9733ebf99f484ff5a1c4ac3d0ab33e299551bcad895fbc16c4f25f746944e776",
+      "doc_text": "c57b59b84dcb5f03a72ed2e406a2601eac25c442760ec49705defbc038ac39ac",
+      "query_ids": "7d8f4f5729adfd86bbffec9d688467da6745fb947adbab6c9d1df1513a55ea49",
+      "questions": "6da8a2950c734c6ecb3137677161cda69db03138de66f9cc68d005c519d43e73",
+      "grades": "485f90717c7ed00ac113313b0f49441b8bbd95e4c37a22b4a26039bb1a765683",
+      "levels": "95ba1ed3941adaa69361e6f85203b24cb66d6c96da1adfa56bb1370873ab1bd3",
+      "unit": "topic",
+      "worker": {
+        "spec": {
+          "name": "guten",
+          "machine": "local",
+          "job": "3dde77adbdbbee1ba5779bc80ec10629bc868f9c3c5249aea2acf5a20c4fb008",
+          "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+          "source": "c7b5cf43697959f810c58c7e705cc00c7166028fd7c021884e03eb165cdf0171",
+          "pins": "bdf8f413a0c9f1477ba6a41500f90ef21665bea7c82249fae3e968ac80275dc6",
+          "step": 512,
+          "max_length": 512,
+          "batch_tokens": 4096,
+          "prefix": "",
+          "precision": "fp16 MPS, fp32 output"
+        },
+        "sha": "619c2c49458deedd8735bdae8f8969a3b897f0cbd131a62c83f99085e5ac4ac1",
+        "machine": "local",
+        "agreement": 0.9999996423721313,
+        "torch": "2.8.0",
+        "transformers": "4.57.6",
+        "seconds": 51.16970933400444
+      },
+      "unknown": 0,
+      "truncated": 0,
+      "fallback": 12,
+      "vectors": {
+        "v1": "94d28b866dead73dc026463b61d72c00e21213284c5d9b65511678595bf41216",
+        "terms2": "5314bca115f000bafc83010c60058ea2eb8dcbe27aa9959557858e0fa8d283a6"
+      }
+    }
+  },
+  "paired": "5912c7035e5065295ee4ae2ecd8c45ee9f7548bd55ff861182446fc566121e36",
+  "seconds": 28.89801800000714,
+  "results": {
+    "v1": 0.3956955213099131,
+    "terms2": 0.4151347022414569,
+    "delta": 0.019439180931543787,
+    "disjoint_delta": 0.019445876111278477,
+    "interval": [
+      0.010715224897125869,
+      0.028258404990078142
+    ],
+    "tasks": {
+      "cloud": {
+        "n": 188,
+        "v1": 0.2757296687661857,
+        "terms2": 0.2991819537565537,
+        "delta": 0.02345228499036801,
+        "wins": 49,
+        "losses": 33,
+        "groups": 188,
+        "interval": [
+          0.004307225019556857,
+          0.042950972128832095
+        ],
+        "train_dev_overlap": [
+          0,
+          0
+        ],
+        "disjoint": {
+          "n": 188,
+          "v1": 0.2757296687661857,
+          "terms2": 0.2991819537565537,
+          "delta": 0.02345228499036801,
+          "wins": 49,
+          "losses": 33
+        }
+      },
+      "govt": {
+        "n": 201,
+        "v1": 0.3907015295044387,
+        "terms2": 0.38200125277508457,
+        "delta": -0.008700276729354205,
+        "wins": 40,
+        "losses": 53,
+        "groups": 201,
+        "interval": [
+          -0.026126125734108264,
+          0.008328703084679959
+        ],
+        "train_dev_overlap": [
+          0,
+          0
+        ],
+        "disjoint": {
+          "n": 201,
+          "v1": 0.3907015295044387,
+          "terms2": 0.38200125277508457,
+          "delta": -0.008700276729354205,
+          "wins": 40,
+          "losses": 53
+        }
+      },
+      "guten": {
+        "n": 2170,
+        "v1": 0.5206553656591147,
+        "terms2": 0.5642209001927323,
+        "delta": 0.043565534533617556,
+        "wins": 649,
+        "losses": 266,
+        "groups": 2170,
+        "interval": [
+          0.03705193374500545,
+          0.0501003620469109
+        ],
+        "train_dev_overlap": [
+          1,
+          0
+        ],
+        "disjoint": {
+          "n": 2169,
+          "v1": 0.5208954096266847,
+          "terms2": 0.5644810296995063,
+          "delta": 0.04358562007282162,
+          "wins": 649,
+          "losses": 266
+        },
+        "levels": {
+          "1": {
+            "n": 1446,
+            "v1": 0.6117975778350796,
+            "terms2": 0.6627986230517156,
+            "delta": 0.05100104521663597,
+            "wins": 406,
+            "losses": 133
+          },
+          "2": {
+            "n": 407,
+            "v1": 0.3743966982139888,
+            "terms2": 0.40281446150162775,
+            "delta": 0.0284177632876389,
+            "wins": 102,
+            "losses": 64
+          },
+          "3": {
+            "n": 214,
+            "v1": 0.31376163719362565,
+            "terms2": 0.3493503120193038,
+            "delta": 0.035588674825678235,
+            "wins": 100,
+            "losses": 39
+          },
+          "4": {
+            "n": 103,
+            "v1": 0.24891649901188836,
+            "terms2": 0.26452516390441566,
+            "delta": 0.015608664892527291,
+            "wins": 41,
+            "losses": 30
+          }
+        }
+      }
+    }
+  }
+}

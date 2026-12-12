@@ -430,3 +430,7 @@ Strict T2 failed at input validation. See [the separate exploratory treatment](B
 ### D20
 
 Run `lineage.py` with the pinned export, U42, U48, U54 and U57 assets in a separate checkout without a D20 receipt. It recreates the vocabulary and token inventory under a temporary directory. The [source notes](INPUTS.md) identify inputs, required notices and unresolved release checks.
+
+### D21
+
+`hit_accounting.py t1` reads the saved hit grades and term counts only. The separate `t2_bounds` mode uses the enterprise sensitivity results. For that mode, recover the term limit flags by verifying vector parity on the same queries. No new search. Use separate destinations for reproductions.
