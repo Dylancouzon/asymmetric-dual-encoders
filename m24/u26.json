@@ -1,0 +1,255 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "wp64_rules": 0.8392285709281249,
+        "small": 0.8379275357695547,
+        "all_pairs": 0.8391512128519667
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "wp64_rules": 0.7549804293926192,
+        "small": 0.7539317223684006,
+        "all_pairs": 0.7543173861077287
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "wp64_rules": 0.6074368051678587,
+        "small": 0.6086192332115791,
+        "all_pairs": 0.6083267389667574
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "wp64_rules": 0.5445371359255929,
+        "small": 0.5438834256522982,
+        "all_pairs": 0.5417438908228899
+      }
+    }
+  },
+  "dict_job": {
+    "parent": "fb51aec01a8f3a6dc88ace9b092a1ef475b8ae966641e21c41cb4f9aad55a9fb",
+    "script": "3dc65255ba118fa7644269cad7b9b2aa54c37ff0135e083b14b87f7ea5c4d1d1",
+    "keys": "b5af8df2186781e685e2b2ffaa25a0e2c823ef62c6491ab2b5c6f04e319b82fc",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "n": 779799,
+    "words": 95445,
+    "occurrences": 2935104,
+    "worker": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483"
+  },
+  "dict_worker": {
+    "job": "d71be8e74983c2bf35432fc30e91e8bc1d7a97ce3659984a42f406fbee4a6f03",
+    "torch": "2.8.0",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "parts": {
+      "single": "f4dfa69a216aa16cec724b1819333eef18f3830173dc71c23917d46557ecca25",
+      "part0": "24a38c95c59ef9117b196d466794af21035e21d76f93d23ae1e9637dd75264b9",
+      "part16384": "aaeb3e721de0b443d74b7a108afc39f9d1c80025298379ba093d895f9662a618",
+      "part32768": "491766bd470237648e6aadde1d07f7ded962ffb0ca4b710c8dc5f7d508f0cab8",
+      "part49152": "570fd2dbcff4f073b47b459fd1909e0a617f2d2386ccb04704e457ff832545db",
+      "part65536": "587bd1c00b4e4e882089da54df35a6b7886364ad9cec6a7741720d51da4be586",
+      "part81920": "afc673e8f5e9491999edd2637a0a71dda1cf039ed4b4e8d26182afd2476bfd1a",
+      "part98304": "7b41d00fb515f144bc63b4d066e4ae39a73e8d666f72bc9e80311f3db23314ee",
+      "part114688": "99e26cc4dcc25d2527fe75a938adf94b3217611d498a5ba9b7391e482c678bb3",
+      "part131072": "7042dca28b35bca54382da3c98aeb2f63e55373d42a57d26b473a1d1e4575735",
+      "part147456": "b44387a2e90f43a1182c83cb52433f97035d57a43fcc661d86e554fb7458fe7a",
+      "part163840": "28e9e956b7cc402d8bb0e8e2c27ce1c57d8c8b67a8e0106583cb696fd9c01778",
+      "part180224": "6a48e035e2c14d2867752a8192cb080b075f3b3c92fae7dd7b83f3aae3fc3c23",
+      "part196608": "3c4a83d1a4d6592007078e8f39fd560a23dc390b10cfc31ee7f86bb63d1a9e93",
+      "part212992": "8d02dbed6fb14595fcdc1e07e88f58fafb768d4a8bcbb58791862139e4b456d5",
+      "part229376": "9e79f43ffd83c98bc4b0773d80006b96487f967c60b15644f8e9243929816f4a",
+      "part245760": "194908cb1af2929f62fc97d416b26cd9094a2c0d316bc4015e8aeb0b0d7531ae",
+      "part262144": "c59c2694819c02715dda90f0d27571f278206960fa6d4917ad610b75004fc928",
+      "part278528": "bf4d3f5779e279c881dc108c36dfdada94d5c7f1c6304cbd17fb963fd5457c71",
+      "part294912": "5310f035128cfc061f3440bd93b82ce934fc1ab9ebf0a82af2eaa448eb0e5cad",
+      "part311296": "b3be40ed69bf6b2d69186f0c58109f57bc7edc0d8d6532ee74eb0af2179f7815",
+      "part327680": "ca48a84c85e0df9009eb06501275d2ed64aa57364daa5c3fd57a6c0c54acdf10",
+      "part344064": "c2885efd827862146b2276a4b7f749559ea29a9ef3a1b937fcce4d58b698535b",
+      "part360448": "798ad9228f5d102e28c13ed5cb3e1f730cc18b7d46fe219b020874df6795df0a",
+      "part376832": "450ad0fcd04254f9150a649c7013a02b1604c343f16e7b2713891d0086603eb4",
+      "part393216": "de5c56fd2b5bc56feec07cfc386baf966cf9569fa17b1e6626f4cedc1910d01a",
+      "part409600": "c6ad86946c638096490e5ed5f2a16158a4cdaf9f183758b99d3b7e71c993540f",
+      "part425984": "a732904470bcacc9b6743ecfad9a6e09a663f175f7aec441cd59d9e4277eb58f",
+      "part442368": "2754c9ed596f02c200bcf81cacf9af8911e0c2cbc7bc9fff7cf272772664d0c1",
+      "part458752": "78926c968e2db6f2dee0866e801c746f07e111c2886a5fe27d4b3cefc46d0c34",
+      "part475136": "a85dcd61ab3455675d0747189cfcd8a621a6cafe7f5896a2f7b3925adaca1434",
+      "part491520": "9499ecd40060106ddb64a967d68212b8d97e2e0e85e1a9ff84e5963bf56a3264",
+      "part507904": "d08f8b81e2ef54b42d6dae400370c096549a23d4aa12287b41afd74c3ee59730",
+      "part524288": "ead1048be3d453166f7e3e958d0cfc323065fe7236632800b97e3ef721a07a53",
+      "part540672": "5f191881bcc5d5547912f138c4986e975fb7543bd6195214e3a263cb5abff631",
+      "part557056": "37c78952ac068cb54727153f3296cf0ba4668f895df0b1315b8298a05c167295",
+      "part573440": "4550ff434720351fb66aed3775f10952d932bf0d079353e1d13cb1c118c40bb8",
+      "part589824": "c5bb26ad1ae05c7794bf90cff8ba0a727477941143655301668ba63d7da1fcfa",
+      "part606208": "67e40a10bd46a1ec06cd31de31b34c48ef65ba7174d3d169ab1534c28afefca3",
+      "part622592": "1deba759a59d0c4201c012ae41e7d7107a48ef268980f6b504cf9f0e3e844679",
+      "part638976": "9acea59a9057db381fcee788df9d807b429d9511cb64a6471aa4153218bf85cd",
+      "part655360": "46d4da8364bef77a44f60432dd0260e5ad64cc9c861826a7b4029b784167d74c",
+      "part671744": "631e5460ac2106e50cc58de87085ec22ee38919dfc1393e168ae3e67337e719b",
+      "part688128": "cc08dd08e680a7b8c1cd7f6cdbfb5e063aa4589ebdabfb816df3518ae4554232",
+      "part704512": "c33d32e09c9e3fde3c6f9c21aa04f7161c71e895551156b184f8a33ac3f81479",
+      "part720896": "519df3567bf659232c1bd2b9bd377eb930e47176c7967532e918d7dd2913d309",
+      "part737280": "ccc91bbf3b25703987a0e285bc89e56c823f062f003b575358e5f4f8beba9cf2",
+      "part753664": "dcbcbc1e68a81cfa7b6afddbf89eb3b0305a6318425c34c54cd5f02b35da89e3",
+      "part770048": "ae8a1809edcf1f74c47080888fad507256f73a339eb653a29e9128d0667a8b89"
+    },
+    "agreement": 0.9999998807907104,
+    "resume": true,
+    "seconds": 386.4459277919959,
+    "out": "4c20ff66c1fa4fb35782ff50ecfdab387540c74ac71fa3884a2a556818e91d52"
+  },
+  "reference": {
+    "script": "e1c8b544e5913401d5500b84665eedaaa2269bd99dbd6c80824cf1f4241ddbfd",
+    "job": "d71be8e74983c2bf35432fc30e91e8bc1d7a97ce3659984a42f406fbee4a6f03",
+    "output": "bcac1caeb3087c47f8edb6200bd4c1c9e4fc2b8e58c6f8b65d6c3d2ddfc87491",
+    "torch": "2.8.0",
+    "prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "n": 512
+  },
+  "min_cosine": 0.9999374151229858,
+  "max_relative": 0.011198291555047035,
+  "script": "77db7a37bd3254adc628d439ee1af761a3aac2c1c7247649f901d4d0b529d1b6",
+  "usage": {
+    "squad": {
+      "edges": 113039,
+      "small": 66836,
+      "all_pairs": 78941
+    },
+    "esci": {
+      "edges": 2711,
+      "small": 935,
+      "all_pairs": 1353
+    },
+    "physics": {
+      "edges": 9619,
+      "small": 4062,
+      "all_pairs": 5285
+    },
+    "programmers": {
+      "edges": 8696,
+      "small": 3702,
+      "all_pairs": 4843
+    }
+  },
+  "storage": {
+    "small": {
+      "n": 131072,
+      "values": 134742016,
+      "keys": 1048576,
+      "vocabulary": 1243228
+    },
+    "all_pairs": {
+      "n": 779799,
+      "values": 801633372,
+      "keys": 6238392,
+      "vocabulary": 1243228
+    }
+  },
+  "changes": {
+    "small minus wp64_rules": [
+      -0.00045525610309082756,
+      -0.002652943987062251,
+      0.0017728688898683061
+    ],
+    "small minus v1": [
+      0.008872166849946607,
+      0.005724005447510927,
+      0.012143936397735632
+    ],
+    "all_pairs minus wp64_rules": [
+      -0.0006609281662133006,
+      -0.002977696091976958,
+      0.0016696868614148673
+    ],
+    "all_pairs minus v1": [
+      0.008666494786824134,
+      0.005438527395926746,
+      0.011918083662594699
+    ],
+    "all_pairs minus small": [
+      -0.00020567206312247335,
+      -0.0016034994535536389,
+      0.0011569199457888758
+    ]
+  },
+  "paired": "27fde990a039f9e116e9ca5e2bfbcbe7843cd6c555ff736329946c1201830ded"
+}
