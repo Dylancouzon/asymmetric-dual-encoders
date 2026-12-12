@@ -353,3 +353,9 @@ Use the FastEmbed environment for native_quality.py and native_timing.py, then n
 ## U50
 
 Run legacy_transfer.py in the FastEmbed environment after U41 and U48. Verify with verify_changes.py u50. This branch consumes historical training artifacts. Never import it into a public build.
+
+## U51 and U52
+
+Run forms_groups.py prepare locally after U48. On the offline U43 worker, use an empty run directory for quad inputs and outputs. Copy forms_groups.py and its quad_inputs.npz and quad_job.json, then run forms_groups.py worker and extract. The wrapper binds the U51 seeds, number of passes and script hashes in this process only. Copy quad_receipt.json, forms_receipt.json, and both forms_out arrays back to work/m24/forms_groups. Run forms_context.py locally. Use extended_scores.py u51 with FastEmbed.
+
+Run tail_forms.py prepare, probe, and train on the laptop. Use the offline Mac teacher for probe and the project interpreter for the other two. The wrapper reuses the U48 probe and quantization code with a separate output directory and validated inputs. Run extended_scores.py u52 in the FastEmbed environment. Check both trim hit arrays for equality. Both runs exclude derivatives from the trimmed parent.
