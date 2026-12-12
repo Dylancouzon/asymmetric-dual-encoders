@@ -331,3 +331,7 @@ Run split_diagnostic.py with FastEmbed and the committed hit receipts. No new te
 ## U47
 
 After synthetic.py generate and U43, run geometry_input.py prepare locally, then geometry_input.py probe in the offline Mac teacher environment. Run geometry_fit.py check and train, then geometry_scores.py with FastEmbed. The probe shards use quad.py's checkpoint helper. geometry_scores.py computes word-local features from full-precision rows as a reference.
+
+## D14
+
+Diagnostic only. missing_limits.py collect in the offline Mac environment creates private query outputs from development terms. Run missing_limits.py score with FastEmbed. No file from this experiment may be used by a build.

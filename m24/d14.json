@@ -1,0 +1,166 @@
+{
+  "label": "Development only. No training use.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "weighted": 0.8408051153159753,
+        "alpha": 0.8432473180578692,
+        "all": 0.8445565850930891,
+        "context": 0.8459611513745364
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "weighted": 0.7536988294382738,
+        "alpha": 0.7587155831745453,
+        "all": 0.7611866606809345,
+        "context": 0.7605901287434191
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "weighted": 0.6182268078946956,
+        "alpha": 0.619240610447419,
+        "all": 0.6210795303479271,
+        "context": 0.6227216803232823
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "weighted": 0.5495623482556438,
+        "alpha": 0.5563550450418708,
+        "all": 0.5611714282279688,
+        "context": 0.56360837566899
+      }
+    }
+  },
+  "diagnostic": {
+    "label": "Development only. No training use.",
+    "script": "4031d97dc81a7069263a506c69ef0ca2d767db07d330de5014e87df91cfcf90e",
+    "model": "488f5ce83f2fe89262a85c8fa34bd3ca01fdf94b2e3d442d78081065bad68d3c",
+    "helpers": {
+      "dict_worker": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+      "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+      "public_table": "431acac076722ffa2d0270b0255b8267bc3cb031306b15bde2a53ad0ee120990",
+      "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+      "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+    },
+    "teacher": {
+      "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+      "_paths": "02907db427add704a3aea996fed6fc42700092329f8d310f3eb56d0f5592abbe",
+      "encoders": "e3c88e04cbcb62b12d9f0cad735d00b673f23cfa1628752d3804f0d3356be9d3"
+    },
+    "seed": 20261228,
+    "tasks": {
+      "squad": {
+        "order": "80adaa9ca9bffca27d16c63943112de4d2291cc4de030669260f6a32ad43b127",
+        "alpha": 1367,
+        "all": 1661,
+        "context": 1661,
+        "sha": "e2bb5ea2fae0ce59d191182f8a355d5cb0cb9ab450785452132e8ae1e5009f9a"
+      },
+      "esci": {
+        "order": "b5ea3f344d5fcfdb2799a6d1e9d18361dcc340460008721b5241d490817f18b1",
+        "alpha": 204,
+        "all": 284,
+        "context": 284,
+        "sha": "fc3fcdec44a13110edb1a114c4cf016e89e7e39c35cb15f6f3cfc03064da6fd8"
+      },
+      "physics": {
+        "order": "97b91b017a01f45c94a99d79f9b79710c72359b05d0f96c1a99316aa1ae3013f",
+        "alpha": 109,
+        "all": 140,
+        "context": 140,
+        "sha": "96e3e83fc07e31e871a47e44bfb181f9374b57377c572b4330bf3c6cc3b8e274"
+      },
+      "programmers": {
+        "order": "a4cab441cdca71b2d8fdf3e818ddf3755741f54059b8a051a389600b4aed0839",
+        "alpha": 109,
+        "all": 180,
+        "context": 180,
+        "sha": "da01ed0a84560f29cb66130b350e2c827970836905245d4664f4370b8d21f6ad"
+      }
+    },
+    "torch": "2.8.0",
+    "n": 1773,
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "scale": 0.8945984840393066,
+    "alpha": 1432,
+    "seconds": 206.98590662502102
+  },
+  "u43": "4c014e7ee31c6d349da6b053c7cfb62cacc064e40a778487aa2ad223f5cef79e",
+  "changes": {
+    "alpha minus weighted": [
+      0.003816363954278975,
+      0.0026214692747555533,
+      0.005124641129670038
+    ],
+    "alpha minus v1": [
+      0.01717132677991453,
+      0.013695796127958048,
+      0.02073756798304467
+    ],
+    "all minus weighted": [
+      0.006425275861332794,
+      0.00485804117274388,
+      0.00810092877444914
+    ],
+    "all minus v1": [
+      0.01978023868696835,
+      0.01626969830142346,
+      0.02343156244627676
+    ],
+    "context minus weighted": [
+      0.007647058801409847,
+      0.005629258800636232,
+      0.009672265874084244
+    ],
+    "context minus v1": [
+      0.021002021627045404,
+      0.01720438942827981,
+      0.024804846577017883
+    ],
+    "all minus alpha": [
+      0.0026089119070538186,
+      0.001620803815781434,
+      0.003701735297577504
+    ],
+    "context minus all": [
+      0.0012217829400770538,
+      -0.00010564160319887147,
+      0.0025103896091221564
+    ]
+  },
+  "paired": "fa9ba5e39fc207b4db360c91ca48e0782465d42e93abe51afbbabced2d21a68b"
+}
