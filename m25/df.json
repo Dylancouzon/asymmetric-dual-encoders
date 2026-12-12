@@ -1,0 +1,21 @@
+{
+  "source": "4e7e28c6466262bde82e5c16ff08f536fa5765408ba2c6440b038e1db5677a60",
+  "sets": {
+    "u5": {
+      "count": 2048,
+      "order": "e050740dcd41695a226e0f0efa4f876f68c6c0e530b77ef988069e7403694710",
+      "script": "4d36456ac62934ce6d321684587425c35b16fdb54d6c94718fd1b5dcb41508a0"
+    },
+    "u4": {
+      "count": 28669,
+      "order": "471a4e6bd1da372b9816479e2356d802469e4f07728433be6f7e1a9bb00f1b0f",
+      "script": "6252185607d4d02d6769f8f5cd12530c8646f6ac5135fc143174c77a126b20cb"
+    }
+  },
+  "filters": {
+    "physics": "0c4cca861b59641f5ecd95c6f893d5297de362ea8d24dee6b3a09868e9441ec8",
+    "programmers": "f7a07fdbc38e48a255f861edce266584e03baaa3660446c0e8d02602bd51cb5f"
+  },
+  "count": 30717,
+  "digest": "42ef3c070775e47b20b08d41f7aa88d21b29e5b21b3e3f12d7037a19c3c0f1d9"
+}
