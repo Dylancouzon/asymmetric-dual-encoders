@@ -252,3 +252,9 @@ Run states_input.py in the FastEmbed environment. Transfer states_worker.py, sta
 ## D11
 
 Run overlap_effect.py after D8, D10 and U32 in the FastEmbed environment. Check with verify_changes.py d11. The two combinations are diagnostics only.
+
+## U33 repeat and U36
+
+Run wide_repeat.py prepare locally. Transfer wide_repeat.py and the two new inputs from work/m24/wide_repeat to the Studio after archiving and removing the first run's private working files. Run wide_repeat.py worker with wide.py and dict_worker.py. Return wide_out.npy and wide_receipt.json to that repeat directory. Run wide_repeat.py score locally. Check with verify_changes.py u33_repeat.
+
+Run anchors.py check and anchors.py prepare locally. Transfer anchors.py and anchor_job.json to the isolated Studio. Run anchors.py worker with dict_worker.py and the same pinned teacher. Return anchor_receipt.json and anchor_out.npz to work/m24/anchors. Run anchor_scores.py with FastEmbed and verify_changes.py u36.
