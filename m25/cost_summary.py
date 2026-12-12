@@ -2,13 +2,14 @@
 from nano import ROOT,sha,save,read
 from providers import MAIN,CPU,CORE
 import numpy as np
+import sys
 
 
 def aggregate(candidate):
-    f=ROOT/"r2"/"both-timing"/"report.json"
+    f=ROOT/"r2"/("m6-timing" if candidate=="M6" else "both-timing")/"report.json"
     r=read(f)
     assert r["worker"]==sha("m25/serve.py") and r["source"]==sha("m25/retained_cost.py")
-    assert len(r["runs"])==42 and len({v["panel"] for v in r["runs"]})==1
+    assert len(r["runs"])==(30 if candidate=="M6" else 42) and len({v["panel"] for v in r["runs"]})==1
     report=dict(input=sha(f),source=sha(__file__),groups={})
     for version in ("0.9.1",MAIN):
         for provider in (CPU,CORE):
@@ -48,5 +49,5 @@ def aggregate(candidate):
 
 
 if __name__=="__main__":
-    for name in ("C4","K2"):
+    for name in (("M6",) if sys.argv[1:]==["M6"] else ("C4","K2")):
         aggregate(name)
