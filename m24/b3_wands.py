@@ -40,7 +40,7 @@ def table(root,name,n):
         raise ValueError(("WANDS row count",name,count))
 
 
-def load(root:Path):
+def load(root:Path, *, upper=False):
     root.mkdir(mode=0o700,parents=True,exist_ok=True)
     docs,queries,gold = {},{},{}
     for group,table_name,idkey,key,n in ((docs,"product","product_id","product_name",42994),
@@ -50,11 +50,21 @@ def load(root:Path):
             if not r[idkey].strip() or not r[key].strip() or i in group:
                 raise ValueError("WANDS missing or duplicate")
             group[i] = r[key]
+    conflicts = {}
     for r in table(root,"label",233448):
         q,d = "query:"+r["query_id"],"product:"+r["product_id"]
         grade = {"Exact":2,"Partial":1,"Irrelevant":0}[r["label"]]
-        if q not in queries or d not in docs or gold.setdefault(q,{}).setdefault(d,grade)!=grade:
-            raise ValueError("WANDS conflict or missing ID")
+        if q not in queries or d not in docs:
+            raise ValueError("WANDS missing ID")
+        prior = gold.setdefault(q,{}).setdefault(d,grade)
+        if prior!=grade:
+            conflicts.setdefault((q,d),set()).update((prior,grade))
+            gold[q][d] = (max if upper else min)(prior,grade)
+    if (len(conflicts)!=14 or len({q for q,d in conflicts})!=14
+            or sum(v=={1,2} for v in conflicts.values())!=9
+            or sum(v=={0,1} for v in conflicts.values())!=5
+            or sum(map(len,gold.values()))!=231873):
+        raise ValueError("WANDS label inventory")
     if set(gold)!=set(queries):
         raise ValueError("WANDS query coverage")
     return list(docs),list(docs.values()),list(queries),list(queries.values()),gold

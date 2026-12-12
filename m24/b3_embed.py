@@ -13,7 +13,7 @@ from b3_index import OUT,ROOT,check,sha,read
 import b3_external as data
 import b3_wands as wands
 
-check(sha(ROOT/"b3_wands.py")=="24dc021d7a639ec901bba983f6085a2c74efe2fdc0f69afd5392640444158bf0",
+check(sha(ROOT/"b3_wands.py")=="9294a58d1333ace1225f127aadb0c894a02b74026b7aa2638112c80b6eeb76a1",
       "shopping loader changed")
 
 PRIVATE = OUT/"extra"
@@ -117,7 +117,7 @@ def prepare(name,embed,torch):
     for n in (32,128):
         ref.append(embed(docs[:n]))
         guard(torch)
-        print(name,n,"smoke",round(time.monotonic()-start,2),flush=True)
+        print(name,len(ref[-1]),"smoke",round(time.monotonic()-start,2),flush=True)
     parts = []
     for lo in range(0,len(ids),1024):
         guard(torch)

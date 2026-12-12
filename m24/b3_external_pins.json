@@ -60,7 +60,7 @@
         "qrels/test.jsonl": {"size": 13237, "git_blob_sha1": "f67070429e60a1b426c35f13deea64243e6ad7a1"}
       },
       "format": "jsonl",
-      "expected_corpus_docs": 197,
+      "expected_corpus_docs": 82,
       "expected_test_queries": 50,
       "expected_test_qrels": null,
       "query_prefix": "q:aila:",
@@ -81,7 +81,7 @@
         "qrels/test.jsonl": {"size": 11895, "git_blob_sha1": "798771c77c38e3ea785c9fff5d0c875c3b17a66b"}
       },
       "format": "jsonl",
-      "expected_corpus_docs": null,
+      "expected_corpus_docs": 186,
       "expected_test_queries": 50,
       "expected_test_qrels": null,
       "query_prefix": "q:aila:",
@@ -143,7 +143,7 @@
         "test.jsonl": {"size": 2271154, "git_blob_sha1": "8ce8ee077833e6dca853be4e4c88c03c9939efb8"}
       },
       "format": "nevir_pairs_jsonl",
-      "expected_test_pairs": null,
+      "expected_test_pairs": 1383,
       "query_prefix": "q:nevir:",
       "document_prefix": "d:nevir:"
     }
