@@ -951,3 +951,13 @@ D23's isolated parity stage passed. Its first timing attempt failed the reused h
 D23 passed bitwise comparison on 41 fixtures, 1,152 stress cases and all 13,509 development queries. At 32 distinct terms median end-to-end time fell from 0.9631 to 0.9097 ms and p95 fell from 1.0765 to 0.9867 ms. Each of four passes showed a lower median. The kernel met its exploratory gate. No promotion or new model score. Time also varied in the bypass cases so treat differences there as noise. Stop CPU work here.
 
 Independent review reproduced the D23 timing arithmetic for 13,824 requests and found no essential issue. Its access was both CLAUDE files, instructions-m24.md, D23 here plus three incidental log lines, m24/{tiled,deployment_limits,fastzero,fastzero_timing,native_timing}.py, m24/tiled_dots.h, m24/term_native.cpp and m24/d23.{json,npz}. I checked the access report. Only the authorized inline timing calculation ran. No other tests, project execution, benchmark access, network, edits or delegation.
+
+### T2 sensitivity results and D21, December 12
+
+The Studio finished all 511,962 document rows in 8,314 seconds. The 512-token cap truncated 484,060. The worker ranked both frozen query matrices in 186 seconds. I verified the transferred index, ranking and top-ten hashes locally and replayed both encoders and the paired statistics. Strict T2 remains incomplete.
+
+All four [judgment interpretations](t2_bounds.json) on 470 eligible questions gave +0.016866 to +0.018437. Permitting the one affected question any difference from −1 to +1 gives +0.015524 to +0.019779. This bounds one data defect on fixed rankings. All descriptive sampling intervals cross +0.020. None of the new training or development token bags matched. No pooling or official benchmark claim.
+
+[D21](d21_t2_bounds.json) verified the query matrix again. Twenty questions gained a first hit and 14 lost their last hit under all readings. In total, 205 questions used lexical fallback. Their contribution was +0.001240 to the 470-question mean. The remaining 265 contributed +0.015626 to +0.017196. This partition describes different questions. It cannot attribute the difference to fallback.
+
+An independent review reproduced all four means, intervals, bounds and D21 partitions. No essential problem. I checked its access list. It used both CLAUDE files, instructions-m24.md, m24/{ENTERPRISE,BOUNDS}.md, m24/{enterprise,enterprise_index,enterprise_bounds,hit_accounting,transfer}.py, m24/{t2_bounds,d21_t2_bounds}.json, m24/t2_bounds.npz, and D21 and T2 sections here with shared transitions. Only inline NumPy and JSON replay and hash checks ran. No other paths, raw data, project execution, edits, network or delegation.
