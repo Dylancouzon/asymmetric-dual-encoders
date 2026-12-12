@@ -290,3 +290,14 @@ Use packed_speed.py with FastEmbed for timing. It starts and stops a disposable 
 ## U41
 
 Run signal_titles.py in the FastEmbed environment after U37 repeat and U38. Verify with verify_changes.py u41. The main combination is signal_both_title. Keep the mean_title control.
+
+## U42
+
+Use the v1 snapshot from [constella.json](constella.json) and the title export pinned in public_words.py. BASE names a local alias. The public checkpoint has identical table and tokenizer bytes. The export must be in work/m24/titles.
+
+1. Run public_words.py prepare with the project Python.
+2. Run public_words.py probe offline with .venv-mac and the pinned Stella snapshot.
+3. Run public_table.py check, then public_table.py train with the project Python.
+4. Run public_scores.py with the FastEmbed checkout. Run verify_changes.py u42.
+
+The build needs no prior M24 training run. The evaluator loads earlier controls. public_encoder.py is a Python reference implementation. Its file and memory costs differ from the packed prototype.
