@@ -47,3 +47,9 @@ I. [Exact retrieval](multiview.json) and the training margin both declined for e
 E6 preflight. Refreshed the public main ref. It still matched 0873d9c029ba57d761dd18eaa768d20151a2260e. Both [main](dispatch-main.json) and [0.9.1](dispatch-release.json) passed three CPU checks. Release Core ML supported 347 of 625 nodes across 99 partitions and failed prediction at batch 16. Main reported 433 of 434 nodes across two partitions for its fixed-length graph. With Core ML requested, a single query ran in the CPU session and one Core ML warmup ran. Batch 16 used the accelerated graph after warmup. The maximum coordinate difference on that batch was below 0.00000012. The new harness completed 16-query smoke runs on the same binary collection.
 
 J smoke. Each of the six paths ran at batch sizes 32 and 64 on the CPU and MPS. The largest output difference after restoring the optimizer was 8.95e-8 or less. These checks covered 192 training rows. No extended fit started during the review.
+
+E6 timing attempt one. Zero confirmed the M5 window. The 15 five-second checks ranged from 65.4% to 79.8% idle during background indexing. The 85% guard correctly refused to start the benchmark. Notified Zero. Keep this attempt separate from later measurements.
+
+J review. Both reviewers read only the named instructions, R2 executor and listed M24 source and manifest files. Neither reported a mining or training defect. Both flagged that the seed-25 scoring entry point could not enforce the J repeat rule. Added a separate decision command and requested focused checks before the sweep.
+
+The synthetic gate check used no real predictions. It accepted the exact 0.002 threshold, rejected 0.00199, refused one negative seed and one negative task, accepted a qualifying three-seed result, and rejected a changed prediction file.
