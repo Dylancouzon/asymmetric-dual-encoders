@@ -274,3 +274,15 @@ Run title_repeat.py after U33 repeat and U37, then verify_changes.py u37_repeat.
 ## U39
 
 Run carriers.py check, then carriers.py prepare in the FastEmbed environment. The script saves numeric training carriers, a separate list of training indices and two local raw sums. Transfer only carriers.py, carrier_inputs.npz and carrier_job.json to the isolated Studio worker. Run carriers.py worker there and bring carrier_receipt.json and carrier_out.npy back to work/m24/carriers.
+
+Use carrier_scores.py for the U39 comparison and verify_changes.py u39 for the hit and interval replay.
+
+## U40
+
+Use only trusted local assets. Run packed_rows.py --build in the FastEmbed environment after U31, U33, and U37. Then run packed_check.py and verify_changes.py u40. The native library is the CPU library from U31. This version gets the fallback length from the updated base rows. Test it with the following command.
+
+```sh
+.venv/bin/python m24/packed_rows.py --model titles --query "how do I combine multiple filters"
+```
+
+Use packed_speed.py with FastEmbed for timing. It starts and stops a disposable local copy as in U31. Use packed_speed.py verify for independent timestamp arithmetic. No writes to the original graph.
