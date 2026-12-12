@@ -53,3 +53,5 @@ E6 timing attempt one. Zero confirmed the M5 window. The 15 five-second checks r
 J review. Both reviewers read only the named instructions, R2 executor and listed M24 source and manifest files. Neither reported a mining or training defect. Both flagged that the seed-25 scoring entry point could not enforce the J repeat rule. Added a separate decision command and requested focused checks before the sweep.
 
 The synthetic gate check used no real predictions. It accepted the exact 0.002 threshold, rejected 0.00199, refused one negative seed and one negative task, accepted a qualifying three-seed result, and rejected a changed prediction file.
+
+J mining. Verified the source order independently with both U56 partitions and the frozen split. Recomputed top alternatives by full sorting for 128 sampled training rows. [All matched](mining_audit.json), including the student and teacher union. Mining took 31.63 seconds. No development queries or labels entered it.
