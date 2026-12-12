@@ -41,3 +41,5 @@ The original E4 replay failed exact weight identity. Never substitute replayed w
 Run m25/multiview.py smoke. Run I1 through I6 individually as the first argument, then score. Load m25/ranking.py before development.py adds the M24 path. This keeps the ranking module name unambiguous.
 
 J uses m25/scaled.py. It samples from U56 after removing all 20,480 rows used by the A probes. Run smoke J1 through smoke J6 separately. The smoke uses 192 training rows, tests resumed optimization, and compares gradients on two real batch sizes. After review run mine, then fit J1 through fit J6 as separate processes, then score. Each complete training run keeps its own checkpoint before evaluation. Never use the generic single-seed advance field. Evaluate a follow-up separately if the pilot threshold passes.
+
+For retained E5 profiling run m25/dispatch.py release, then main with PYTHONPATH set to work/m25/main. Use M15_INPUT and the original panel from round one. Set M25_STOP_UTC to the agreed window end as Unix seconds. Run m25/retained_cost.py smoke before the window. Run it with full only during the agreed window. It reuses the original serving worker and its graph checks.
