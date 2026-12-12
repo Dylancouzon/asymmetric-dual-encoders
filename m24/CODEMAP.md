@@ -416,3 +416,9 @@ assert query.shape == (1024,)
 ```
 
 The adapter rejects generic and passage embedding. Keep the original Stella encoder for documents. The registry belongs only to LocalTextEmbedding. The stock FastEmbed package cannot load this model on its own.
+
+### T2
+
+[Enterprise stress test](ENTERPRISE.md) uses separate inputs and receipts. Run `.venv/bin/python m24/enterprise.py check` for synthetic fixtures. Use `.venv/bin/python m24/enterprise.py verify` for saved score replay.
+
+For a separate reproduction use the two verified Parquet files under work/m24/enterprise on the laptop. Keep only the document file on the worker. Generate vectors.npy locally with `enterprise.py query` in the U57 scoring environment. Use `enterprise_index.py smoke`, then `enterprise_index.py run` on the Studio with the T1 offline environment and PyArrow. Verify the input hashes and copy the query matrix to the worker. Run `enterprise_index.py rank DIGEST` with the query matrix hash. Verify the returned hashes for index.json, ranking.json and top.npy. Run `enterprise.py finish` locally to reproduce vectors, verify alignment, score and replay.
