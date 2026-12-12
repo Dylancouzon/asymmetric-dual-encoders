@@ -202,3 +202,18 @@ Run dict_inputs.py in the FastEmbed environment after U24, then dict_worker.py j
 Run test_interaction.py in the FastEmbed environment for synthetic checks of U24 through U27. The tests do not read training examples, evaluation cases or result receipts. Imports currently require the U7 native library.
 
 Run missing_edges.py after U26 and D8. Its D9 outputs are diagnostics only. The training builders must never consume them.
+
+## U28
+
+Run orth_input.py locally. Transfer orth_rows.npz and orth_source.json under work/m24/random_queries, with dict_worker.py and orth_worker.py. Run orth_worker.py run on the isolated Studio with the pinned teacher. Return orth_out.npz and orth_receipt.json to that local input directory for orth_scores.py. Use orth_worker.py test for the synthetic projections.
+
+## U29 local prototype
+
+The prototype reads only the trusted experimental files at work/m24 and uses a locally built dynamic library. Build it after U16 and U20 on the Mac, with the repository as the working directory. Do not load weights or executable libraries from an untrusted source. No checkpoint or dynamic library is published. Output is one normalized vector for the existing Stella index.
+
+```sh
+.venv/bin/python m24/local_zero.py --build
+.venv/bin/python m24/local_zero.py --query 'How does vector search work?'
+```
+
+Run local_check.py, local_speed.py, local_audit.py and local_process.py with the FastEmbed environment. The latter three measure the local serving configuration and fresh-process memory. The one-tokenizer implementation uses the union table, original packed U7 rules and a frozen integer expansion for those rules. Its C++ uses 128-bit integers and targets Clang on this Mac. These are prototypes outside stock FastEmbed. Keep u29_speed and u29_process separate. They differ in process layout, retained client state and timing order.
