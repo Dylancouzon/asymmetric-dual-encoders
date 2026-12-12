@@ -59,3 +59,9 @@ J mining. Verified the source order independently with both U56 partitions and t
 Both focused J reviews approved the separate decision command. The access logs matched the explicit guidance and six-file executor allowlist plus the plan. Use scaled_decision.py for every J decision. The pilot will score all six serialized fits together.
 
 K smoke completed on CPU. The learned maps used 1,025 through 65,601 additional parameters. The word-vote arms also count 30,522 fixed flags. No additional document calls are needed. The conditional weights are research simulations until exported.
+
+J. All six larger runs finished and all [pilot decisions](scaled_stage.json) stopped. J4, the opposite-source anchor loss, gained 0.00046 on average. Weighting harder queries in J6 lost 0.00077. Recomputed all paired intervals independently. The earlier pilot tradeoff did not disappear simply by scaling to 32,768 rows.
+
+K. Only K2 passed the 0.002 learned pilot trigger. K3 gave +0.00125. Equal votes per word lost 0.01472 and K7 still lost 0.01235 after learning. Repeated K2 with separately sampled training banks. Counter-based counts yielded exactly the same table for seed 25. An independent weighted average agreed with every vector at tolerance 0.00001. The original seed 25 per-query deltas and both full ranking hashes matched. All three per-seed means were positive. Their mean was +0.00254 with paired interval [0.00032, 0.00482] and seed SD 0.00027. The question and shopping gains were +0.00388 and +0.00121. Each task interval includes zero. These are descriptive results on adaptive data. K2 stopped before disjoint selection.
+
+The E5 reviewer reported no essential issue. The review accessed only guidance, the continuation plan and findings, the export and edit executors, shared training, baseline and scoring code, and the two permitted receipts.

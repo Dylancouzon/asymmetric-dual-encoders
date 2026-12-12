@@ -49,3 +49,5 @@ For retained E5 profiling run m25/dispatch.py release, then main with PYTHONPATH
 Use m25/window.py with M25_START_UTC and M25_STOP_UTC in seconds. This calls the full timing run only after five seconds at 85% idle or better. Check the log and remaining budget. Use m25/cost_summary.py on a complete 30-run report. The output uses medians of three run statistics. The BGE ratio compares single-client CPU encoding only.
 
 Run m25/pooling.py smoke, fit, and score. The first command checks groups of 32 and 64 from the authenticated bank. The fit keeps the contextual token vectors in memory only. The third command reproduces the released output before checking alternatives. K1 and K3 are deterministic. Treat K2 and K4 through K8 as single pilots.
+
+Run m25/compare_r2.py after all 38 unique B through K clean student variants. This summary replaces the original C pilots with refits where applicable. It identifies pilot refits separately from disjoint repeats. For K2 run m25/preferences.py with 26 and 27, then m25/idf.py. Use m25/combine.py only after positive effects across the three K2 fits. Run m25/paired.py with the completed report names to verify paired arithmetic.
