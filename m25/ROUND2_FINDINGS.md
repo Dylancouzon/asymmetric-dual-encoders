@@ -59,3 +59,20 @@ This adds 122,259 package bytes. The complete package occupies 138,869,570 bytes
 The [known stress diagnostic](idf_edits.json) uses 256 further positions within each original development sample. Each edited query keeps its original labels. The seed 25 change was +0.00394 on the unedited panel, +0.00481 on substitutions, +0.00417 on brief inputs and +0.00540 on polite suffixes. Both tasks moved positively on each edit. The substitution interval ran from -0.00003 to +0.01010. Some edits left inputs unchanged. Only 44 shopping queries changed under the brief rule. No inference about real traffic or unrelated domains follows.
 
 [FastEmbed main](idf_dispatch-main.json) passed the CPU and Core ML checks. One query used CPU while the fixed graph warmed up. Core ML supported 435 of 436 graph nodes in two partitions for the fixed length of 64. The 16-query batch used that graph with a maximum coordinate error below 0.00000015. [Version 0.9.1](idf_dispatch-release.json) supported 349 of 627 nodes over 99 partitions. Its Core ML batch of 16 failed. This is a private local artifact using the stock Nano model entry. FastEmbed has no separate public K2 entry.
+
+## Serving on the M5 Pro
+
+We compared [42 randomized trials](round2_timing.json) in three blocks. The same stock Qdrant 1.19.1 collection held 57,638 FiQA points. Each request used HNSW ef 256, binary quantization, fourfold oversampling and rescoring. The panel had 128 queries with a median of nine tokens and a maximum of 28. [Idle samples](timing_idle.json) stopped two attempts. The third started at 88.9% idle. We measured short requests on a plugged-in Mac. We did not measure energy use or sustained low-power behavior.
+
+All times below are milliseconds. The table gives medians of run statistics. The last column measures K2 throughput at four clients. The [K2 summaries](K2_cost_summary.json) include tokenization, encoding, batch size 16, throughput, cold starts, memory, page faults and paired ratios. The [C4 summaries](C4_cost_summary.json) cover the independent spelling checkpoint.
+
+| FastEmbed and requested provider | Nano one client p50 / p95 | K2 one client p50 / p95 | Nano four clients p50 / p95 | K2 four clients p50 / p95 | K2 queries/s |
+|---|---:|---:|---:|---:|---:|
+| 0.9.1 CPU | 2.43 / 2.99 | 2.36 / 2.80 | 4.13 / 5.49 | 4.02 / 5.33 | 938 |
+| 0.9.1 Core ML | 14.84 / 17.03 | 14.44 / 16.47 | 23.41 / 26.95 | 23.19 / 25.62 | 172 |
+| Main CPU | 2.38 / 2.80 | 2.37 / 2.78 | 4.49 / 5.86 | 4.59 / 6.02 | 843 |
+| Main Core ML | 2.40 / 2.81 | 2.46 / 3.04 | 4.52 / 5.84 | 5.25 / 5.97 | 752 |
+
+On main CPU, K2 encoding took 1.80 ms at p50 against 1.79 for Nano and 1.83 for BGE-small. Tokenization alone took 0.011 ms. The first vector in a new process took 65.79 ms including a 63.40 ms load. The client started at 135.3 MiB RSS. Loading added 208.2 MiB. The measured peak added 235.8 MiB for a total of 371.1 MiB. Server RSS was 604.5 MiB separately. The filesystem and compiled caches persisted. These measurements describe new processes with warm files.
+
+With Core ML requested on main, single requests ran on CPU. Four-client K2 p50 rose 16.2% and throughput fell 11.5% versus Nano. Both missed the proposed limits. The three within-block p50 ratios varied from 1.02 to 1.20. The comparison uses ratios of medians and does not isolate the cause of this variation. K2 batch 16 took 12.03 ms on the accelerated path and 15.96 ms on CPU. The release Core ML batch failure remains a blocker. The observed median top-ten overlap with exact search was 0.9375 for K2 on 16 requests. This is an approximate search check. Only exhaustive retrieval supplies the quality results.
