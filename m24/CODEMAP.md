@@ -401,3 +401,18 @@ Run `cross_terms.py train` with the U56 environment and inputs, then `cross_term
 [Transfer registration](TRANSFER.md) governs the complete comparison. Run `.venv/bin/python m24/transfer_check.py` for synthetic tests. Use `.venv/bin/python m24/transfer.py verify` to replay the paired scores and intervals without opening source data. The latter requires the saved T1 receipts.
 
 To reproduce separately, use the original pinned translation and an empty destination. Use the same FastEmbed and MPS environments described above. Run `transfer_data.py prepare` once to check the nine blobs and export ordered documents. It prints each job hash. Run `transfer_docs.py TASK HASH MACHINE smoke` and then `transfer_docs.py TASK HASH MACHINE run` for each task. Use the MPS interpreter. MACHINE is local or studio. The Studio only needs the Govt document job, the pinned teacher and its three modules, transfer_docs.py and transfer_pins.json. Verify output hashes before moving its matrix and metadata back. The scoring command is `transfer.py run` in the U57 scoring environment. It requires the checked U54 question inventory, four development sources for overlap, and both encoders. Only the replay command is needed for existing receipts.
+
+### D19
+
+Use the U57 environment with FastEmbed main at 523b86d first on PYTHONPATH. The one-time `fastzero_pack.py` conversion reads trusted U57 files into work/m24/fastzero. Run `fastzero_test.py` in a separate checkout without an existing D19 receipt to verify parity. The local adapter uses FastEmbed's query interface and safetensors reader. It pins the library in work/m24/term_native separately from the weights. The trusted Mac build and the local files must exist. Do not distribute this internal runtime.
+
+```python
+# With m24 and the pinned FastEmbed checkout on PYTHONPATH, from the repository root.
+from fastzero import LocalTextEmbedding
+
+encoder = LocalTextEmbedding()
+query = next(encoder.query_embed("how does a heat pump work?"))
+assert query.shape == (1024,)
+```
+
+The adapter rejects generic and passage embedding. Keep the original Stella encoder for documents. The registry belongs only to LocalTextEmbedding. The stock FastEmbed package cannot load this model on its own.
