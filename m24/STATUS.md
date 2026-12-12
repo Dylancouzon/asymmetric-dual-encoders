@@ -6,7 +6,7 @@ The [private preview](CODEMAP.md#d25) reproduces U57 on this Mac. [Warm request 
 
 The [low-memory prototype](EDGE.md) added 44 MB of RSS after the development stream. It reproduced the original V2 vectors. Warm median top-10 latency rose 2.8% over V1. Cold reads remain a risk.
 
-[BEIR-15 document recovery is paused](BEIR_RECOVERY.md#studio-released-at-the-owners-request). The Studio is free. We have 19 complete corpora and two verified caches covering 10 of 15 tasks. The second queue stopped at 22,528 HotpotQA rows. Keep the pause marker in place. No paired scores yet.
+[BEIR-15 document recovery is paused](BEIR_RECOVERY.md#studio-released-at-the-owners-request). The Studio is free. We have 19 complete corpora and two verified caches covering 10 of 15 tasks. The second queue stopped at 22,528 HotpotQA rows. Keep the pause marker in place. The [local comparison](B3_RESULTS.md) covers 30,373 queries. Compact V2 improved eight of 10 tasks. Touché regressed and Natural Questions was nearly flat.
 
 Dylan accepts +0.015 for a future model with better generalization. [Disabling dedicated words](GENERALIZATION.md) left +0.00694 on development. Short identifier coverage improved, but longer codes without dedicated rows showed no net gain in literal hits.
 

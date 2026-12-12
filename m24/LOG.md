@@ -1071,3 +1071,5 @@ Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions
 [G20](ROUND2.md#g20-results) benchmarked the compact reader on all six G9 perturbations. Swaps and deletions kept the advantage over V1. Missing spaces reduced it, and the technical signature erased most of it. The [BEIR plan](RELEASE.md#b1-addendum-for-the-compact-model-december-12-2026) now includes the compact package. No label access or new external result.
 
 [B2](BEIR_RECOVERY.md#full-block-results-and-decision) compared MLX and MPS on the Studio. Strict MLX reduced encoding time by 17% to 19% on two full blocks. Default MLX missed the numerical threshold. Keep all pilot outputs outside B1.
+
+[B3](B3_RESULTS.md) completed the exact local comparison on all 10 available BEIR tasks. All 21 physical corpora passed integrity checks. The independent metric check matched all scores. Retain the five unreachable sole positives in ArguAna as zero. Keep the five unavailable datasets explicit. Do not compute a partial average or use these tasks for selection.
