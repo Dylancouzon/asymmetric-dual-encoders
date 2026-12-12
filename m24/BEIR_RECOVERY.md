@@ -65,3 +65,66 @@ Keep 8,192 tokens. Neither alternative met the throughput rule. The test sorted 
 Run .venv-mac/bin/python -B m24/beir_reuse.py verify for receipt and manifest identity. For full verification use the same command without verify in a fresh checkout with the original cache files. Allow four BLAS threads. The original launch used an external 300-second subprocess timeout. The Studio test used an external 180-second timeout. The FiQA access log identifies the audit writer.
 
 Context reviewed the cache verification method. Directions reviewed the method, final receipt and throughput test. Both found no essential blocker. I verified their read lists. Both read shared and repository guidance, instructions-m24.md, m24/{BEIR_RECOVERY.md,RELEASE.md,beir_reuse.py,beir_docs.py,beir_order.py,beir_order.json,beir_documents.json,transfer_pins.json} and work/m15/hub_vectors/manifest.json. Context also read m15src/{talk_package_vectors.py,talk_encode_nq.py}. Directions also read m24/{beir_rate.py,beir_rate.jsonl,beir_reuse.json} and m7src/teacher.py. Neither executed project code or accessed raw data.
+
+## B2. MLX feasibility, December 12, 2026
+
+Dylan requested a quick speed test on the Studio. Keep the existing B1 queue and checkpoints intact. Pause at the next corpus boundary, run exclusively under the B1 lock, and resume unchanged. Limit GPU testing to six minutes, including troubleshooting. Use an isolated MLX target, pinned Stella weights, the B1 tokenizer, the same length buckets, 8,192 tokens per batch and the same normalize-after-projection order. Read only nonreserved document prefixes from WordPress and SciDocs. No query, relevance or index writes.
+
+Time float32 PyTorch MPS against float32 MLX, including both tokenization passes and materializing normalized float32 outputs. Add a separate MLX half-precision backbone diagnostic with float32 pooling and projection. Half precision is ineligible for B1. Warm each path on 64 rows. Test 256 and 512 documents twice per panel, reversing the order. Use total documents divided by total measured time. Require at least 20% speedup on each panel and size, minimum cosine above 0.999999 and worst coordinate error below 0.00002 versus paired float32 MPS on every sample before investing in a wider trial. Compare stored float16 rows and repeatability separately. Record all failures. This is a feasibility screen. No switch to a different backend without separate review.
+
+### Precision follow-up before the second run
+
+The first WordPress outputs with MLX float32 arrays differed more than those with half-precision weights. The Studio wheel exposes MLX_ENABLE_TF32. An [MLX report](https://github.com/ml-explore/mlx/issues/3860) describes reduced arithmetic precision on M5. Keep the default run and rerun the same script with MLX_ENABLE_TF32=0 set before import. Keep the B2 cutoffs. Check actual numerical differences and throughput, not just the tensor datatype. The original run had the variable unset. Retain both receipts. Keep the six-minute deadline from 14:58:15 UTC.
+
+### Reproduction
+
+Use the isolated Studio Python 3.12.12 environment and B1 variables. Install mlx 0.32.5 and mlx-metal 0.32.5 into a private target directory named .mlx-pilot/pkg using a disposable virtual environment. The teacher environment stays unchanged. Set PYTHONPATH to that target only. Run nice -n 12 .teacher/bin/python -Bu m24/beir_mlx.py in a separate process per setting. Capture stdout to a fresh JSONL file. Limit cumulative test time with an external timeout. Wait until the document worker has reached its pause marker. The verifier runs locally with .venv/bin/python m24/beir_mlx_check.py on the two saved receipts.
+
+The original macOS 27 arm64 packages had these SHA-256 values.
+
+| File in the MLX package | SHA-256 |
+| --- | --- |
+| core.cpython-312-darwin.so | f84ca1700de756a3abf3b5f8587915b47ae205beaf7ee36c8153782c784afbe1 |
+| lib/libmlx.dylib | 0b8158bf29ecac60049f9163dda9537aab10d6fd8aa3d7614c646c3e6f810750 |
+| lib/mlx.metallib | 5871f53317992c3c325c9079cecb9554bf4fe25c8060b1aa42ca847ddd8b747e |
+
+The pilot reads the same safetensors and implements the 24 Stella layers directly in MLX. It uses the pinned tokenizer, identical prefix and truncation, and the same greedy token budget. Both paths return materialized CPU arrays. Timings exclude startup, loading, output checks and file writes. Each trial clears its device allocation cache after timing. Model parameters stay loaded. Each 256-document set is a prefix of its 512-document set. Repetitions on these prefixes test reproducibility and cannot estimate variability across a whole corpus.
+
+### Conditional B2 production-size check
+
+Only if strict MLX passes all B2 cells, use the second 1,024-document block of each corpus. These documents were outside the timed prefixes. Use one warm comparison per corpus, reversing order across corpora. Check whether fresh MPS reproduces the exact stored B1 shard. Compare MLX against both, including changed float16 coordinates, and report both timings. Use the same numerical and speed cutoffs. No production changes. Keep the original deadline.
+
+### Process settings and observations
+
+The first two receipts identify their script and device but omit the precision environment variable. The launch record below binds each setting to the SHA-256 of the exact JSONL copied from the Studio. The second process checked the environment before spawning the worker. The full-block program checks and records this variable itself. All runs used the private MLX directory, the original B1 seat on the Studio, and a subprocess deadline.
+
+| Command after the B1 environment setup | Receipt SHA-256 |
+| --- | --- |
+| `env -u MLX_ENABLE_TF32 nice -n 12 .teacher/bin/python -Bu m24/beir_mlx.py` (variable absent in the original shell) | 45fd0409e87ff0de61366fdf676121143abfb45a7cb9179dd1cb3d456372d9f4 |
+| `MLX_ENABLE_TF32=0 nice -n 12 .teacher/bin/python -Bu m24/beir_mlx.py` | 53c918e3e69bcef7772e979977ca9ab281781238d6c0dc065a6ad3f754c37bcb |
+
+The [default run](beir_mlx_default.jsonl) gained 2.45× to 2.62× throughput for float32 tensors. It failed the precision test with a worst coordinate difference of 0.0008154 and minimum cosine of 0.9999713. The half-precision diagnostic was faster still, but also failed the numerical test. Exclude both.
+
+The [strict run](beir_mlx_strict.jsonl) passed all four preliminary comparisons. The worst absolute error was 0.000001222. Minimum cosine was 0.999999999937. Reference hashes matched across processes, and repeated outputs for each method matched within each process. All rates measure documents per second. The speed ratios use the PyTorch control from the same process.
+
+| Corpus | Rows | MPS | Strict MLX | Speed ratio |
+| --- | ---: | ---: | ---: | ---: |
+| WordPress | 256 | 69.14 | 85.36 | 1.235 |
+| WordPress | 512 | 72.42 | 89.11 | 1.230 |
+| SciDocs | 256 | 71.72 | 87.54 | 1.221 |
+| SciDocs | 512 | 75.85 | 91.54 | 1.207 |
+
+### Full-block results and decision
+
+Run `MLX_ENABLE_TF32=0 nice -n 12 .teacher/bin/python -Bu m24/beir_mlx_block.py` with the same setup. The [receipt](beir_mlx_block.jsonl) matched the Studio file hash 519e4a1f33e5b91e3ecf32c31ae9651c3dc9ad55c59c61f7e02049b9eb4a595c. The fresh MPS encodes matched both stored B1 blocks byte for byte. Strict MLX passed both throughput and numerical screens on these separate documents.
+
+| Second block, 1,024 rows | MPS docs/s | MLX docs/s | Time saved | Worst absolute difference | Changed float16 coordinates |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| WordPress | 71.72 | 88.75 | 19.2% | 0.000001848 | 6,710 of 1,048,576 |
+| SciDocs | 80.75 | 97.68 | 17.3% | 0.000000656 | 5,881 of 1,048,576 |
+
+The minimum cosine across the full blocks was 0.999999999827. After float16 storage, 1,020 WordPress rows and 1,016 SciDocs rows had at least one changed value. Small changes can affect near ties. This trial tested no rankings or relevance judgments. One timed pair per full block cannot predict end-to-end speed across BEIR.
+
+Keep the B1 worker and existing index unchanged. The queue resumed at Quora at 15:02:20 UTC. The next decision is whether a new backend merits a separate controlled run. First compare top-10 rankings and nDCG@10 with all three frozen query models on separate development corpora. Verify checkpoint and resume behavior, review the worker independently, and keep a separate index identity. Do not mix MLX blocks into a partially completed corpus.
+
+Directions independently recomputed the four small timing comparisons, checked output hashes and reviewed the full-block method. No essential issues. The reviewer flagged that the first two headers omit the launch flag. The settings and hashes above preserve this distinction. I checked its read list. It read shared and repository guidance, instructions-m24.md, m24/{BEIR_RECOVERY.md,beir_mlx.py,beir_mlx_check.py,beir_mlx_default.jsonl,beir_mlx_strict.jsonl,beir_mlx_block.py,beir_docs.py,transfer_pins.json} and m7src/{teacher.py,encoders.py}. No project execution or raw inputs. The full-block receipt arrived after review. The main verifier checked its arithmetic and hashes.
