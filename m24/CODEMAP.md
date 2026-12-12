@@ -258,3 +258,7 @@ Run overlap_effect.py after D8, D10 and U32 in the FastEmbed environment. Check 
 Run wide_repeat.py prepare locally. Transfer wide_repeat.py and the two new inputs from work/m24/wide_repeat to the Studio after archiving and removing the first run's private working files. Run wide_repeat.py worker with wide.py and dict_worker.py. Return wide_out.npy and wide_receipt.json to that repeat directory. Run wide_repeat.py score locally. Check with verify_changes.py u33_repeat.
 
 Run anchors.py check and anchors.py prepare locally. Transfer anchors.py and anchor_job.json to the isolated Studio. Run anchors.py worker with dict_worker.py and the same pinned teacher. Return anchor_receipt.json and anchor_out.npz to work/m24/anchors. Run anchor_scores.py with FastEmbed and verify_changes.py u36.
+
+## U37
+
+Use the exact English Wikipedia title dump URL and hash in title_input.py, stored in work/m24/titles. Run title_input.py with FastEmbed. Run title_worker.py in the local teacher environment. Then run title_scores.py with FastEmbed and verify_changes.py u37. Keep the source attribution in the log and the receipt. The additional table contains raw piece IDs matched in order and int8 rows. Its reported byte count excludes base assets.

@@ -489,3 +489,15 @@ Independent U33 review found no essential issue. Access covered the two CLAUDE f
 ### U35 outcome
 
 The 128 prompted controls matched the existing teacher cache with minimum cosine 0.9999992. Natural word states lost 0.00300 versus the compact model with rules. Subtracting context lost 0.00310. Isolated states gained 0.00033, with an interval spanning zero. Shuffling lost 0.00377. All 15 contrasts verified. Stop. Verified the returned hashes before removing all six temporary data and checkpoint files on the Studio.
+
+### U37 before accessing English Wikipedia titles
+
+Use the existing [M7 authorization for Wikipedia as a seed](../research/m7-data-licensing.md) to generate single-word probes. Source attribution goes to English Wikipedia contributors. Use the [December 1, 2026 export](https://dumps.wikimedia.org/enwiki/20261201/) of main-namespace titles under [Wikimedia's terms](https://dumps.wikimedia.org/legal.html) and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). No articles, descriptions or multiword phrases enter the probes. Do not publish. The owner-approved attribution policy still applies to any later release. Do not treat these experiments as independent of Wikipedia.
+
+Estimate the practical return on more vocabulary after U30's fallback. Split title strings at non-alphanumeric characters and underscores. Count lowercase ASCII alphabetic words 4 through 32 characters long. Skip single-token words, unknown tokens, words that fail an original tokenizer round trip and words already in U16. Select the first 131,072 by decreasing frequency, breaking ties alphabetically. Never check words against development, public test, protected or other confirmation data to include them. Keep the frequency, source hashes and numeric WordPiece IDs. Transfer only the numeric word list for teacher probes. Apply U14's original half correction. Compare the resulting model with both U30 and U33, keeping the same fallback on the remaining split words, U7 and all other rows unchanged. Report each controlled effect, exact gain over v1, and remaining affected-query counts. Stop at one inventory size. No usage of D6 inputs. Cap 20 minutes on the Studio and 20 minutes on the laptop.
+
+### U36 result and U37 host assignment
+
+U36 finished all 16 shards with 256,976,278 bytes of packed data. Each approximation regressed versus U30. Changes ranged from −0.00545 for one anchor to −0.00109 when extending eight anchors to pieces. All 11 contrasts verified. Stop. Verified and removed 35 private temporary files on the Studio.
+
+The dated Wikipedia dump matched the source SHA-1. I counted 19,399,828 titles with 2,507,055 distinct candidate words absent from U16. The cutoff for the predetermined inventory was 12 occurrences. Run the title probes on the laptop while the Studio repeats U33. No data transfer. Use the same pinned teacher. Keep the 20-minute local limit. The title rows use the U14 formula and original v1 pieces even on the U33 parent. Use the existing tokenization to identify the remaining groups. Substitute each new row once per occurrence and apply the same square root pooling before the fallback, then U7.
