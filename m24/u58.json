@@ -1,0 +1,133 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "terms2": 0.8445501430261532,
+        "direct": 0.8380724270965921,
+        "even": 0.8459552780970953,
+        "odd": 0.8460066612884891,
+        "full": 0.8455168714827914
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "terms2": 0.7602599382429769,
+        "direct": 0.7594345418604881,
+        "even": 0.7596849257422391,
+        "odd": 0.7591176034189544,
+        "full": 0.7596906846950251
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "terms2": 0.6268929918289577,
+        "direct": 0.62016597418545,
+        "even": 0.6238132805519692,
+        "odd": 0.6232517549648562,
+        "full": 0.6229431099816027
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "terms2": 0.5603462434592635,
+        "direct": 0.5532643235728443,
+        "even": 0.5600593661889162,
+        "odd": 0.5598676350066486,
+        "full": 0.5613639616197205
+      }
+    }
+  },
+  "fit": {
+    "script": "41a6fa45c636ccc7daca1260a4fbad535f4007585ebd245b9a569f1c1d649801",
+    "terms": "1a9b6d8b37147e9979e72be4e2aa9adbb99f3a36d04cecd767b76e9bc5273cd7",
+    "natural": "202e019f1e73393c0f1f04a053384c56d3584b81a046648bb17ded404e8fcaca",
+    "inference": "eeb3e43c6a945db34315e1a47d60e9d32cb792e54d6ce3ca41d23f6746f5ddd0",
+    "files": {
+      "even": "6f1ee313eacd38f974c08b4a03dbde4df6a8a3ce6f7a19a3af8f656ccd3fa1cc",
+      "odd": "874f6edf91f0e74bc416e42cd679a415637304b86dd3ac69bd96d7f06f8dadd2",
+      "full": "bf6f024443f256031c9bb9b95272cb3005a59d56993e8a7daa6459bae1de7943"
+    },
+    "seconds": 77.96391758299433
+  },
+  "baseline": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+  "direct": "f33dbddcde9ba359e8bb7888b9efa5f1902eef23d5202110e04cd18b9747f9df",
+  "changes": {
+    "even minus terms2": [
+      -0.000634116494282943,
+      -0.0025274014141190002,
+      0.0012282417743080273
+    ],
+    "even minus v1": [
+      0.02015990024454336,
+      0.01642477181037829,
+      0.023933519178236825
+    ],
+    "odd minus terms2": [
+      -0.0009514154696007827,
+      -0.0027069851175289357,
+      0.0008579324513532423
+    ],
+    "odd minus v1": [
+      0.019842601269225532,
+      0.016085292628413884,
+      0.02364517906991642
+    ],
+    "full minus terms2": [
+      -0.0006336721945529231,
+      -0.002415132662571094,
+      0.001161468130451063
+    ],
+    "full minus v1": [
+      0.020160344544273387,
+      0.016452380255186274,
+      0.02392184828689749
+    ],
+    "direct minus terms2": [
+      -0.005278012460494207,
+      -0.007449289894083029,
+      -0.0030740326452338472
+    ],
+    "direct minus v1": [
+      0.015516004278332093,
+      0.011577164914335714,
+      0.01955344835746037
+    ],
+    "full minus direct": [
+      0.004644340265941287,
+      0.003028348172292545,
+      0.0062736685229130935
+    ]
+  },
+  "paired": "d2b6829dc415983c4748371750860315cb2d2ed6183c725cacf2bb9ab611a53f"
+}

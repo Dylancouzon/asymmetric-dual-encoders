@@ -391,3 +391,7 @@ Build U49 and U56 first. Run term_build.py and term_quality.py with the U56 envi
 ```
 
 The wrapper uses NumPy and tokenizers. It shares the structure layout in native_public.py. The C++ code includes native_public.cpp. No Stella teacher, training data, or server changes are required for encoding. Pass the resulting single normalized 1,024-dimensional vector to the original dense search.
+
+### U58
+
+Run `cross_terms.py train` with the U56 environment and inputs, then `cross_terms.py score` in the scoring environment. The training stage checks the U54 inputs and U56 features. It predicts each half with the other half's trees. The scoring stage compares with the native terms2 package and verifies its hit flags. Use `public_eval.py u58` to replay the saved contrasts.
