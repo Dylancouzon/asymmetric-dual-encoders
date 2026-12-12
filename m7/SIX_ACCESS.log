@@ -652,3 +652,4 @@
 {"ts": "2026-12-12T07:37:22-05:00", "dataset": "arguana", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
 {"ts": "2026-12-12T07:37:22-05:00", "dataset": "scidocs", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
 {"ts": "2026-12-12T07:37:22-05:00", "dataset": "trec-covid", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
+{"ts": "2026-12-12T09:49:09-05:00", "dataset": "fiqa", "argv": ["m24/beir_reuse.py", "B1 cached document vectors and corpus verification only, no queries or labels"], "pid": 79636}
