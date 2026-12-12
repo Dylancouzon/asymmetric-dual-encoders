@@ -55,3 +55,5 @@ Run m25/compare_r2.py after all 38 unique B through K clean student variants. Th
 Run m25/export_idf.py smoke and full after the K2 refits. Copy the small verified export receipt into m25/idf_export.json before provider checks. Run m25/dispatch.py with release K2, then main K2 using the pinned source path. Run m25/edits.py K2. Both private exports must be available before the paired timing worker starts. The first C4-only timer is preserved in commit 72d0e48.
 
 For M5 only, install safetensors 0.6.2 in ignored work/m25/r2/source_deps. Add that directory to PYTHONPATH for m25/docfreq.py. It needs the two manifest-pinned nonreserved M7 development inputs used by the existing U4 and U5 exclusion functions, plus the original approved training snapshots. Keep all document counts private. The [receipt](df.json) has only checksums and sizes.
+
+For M, run m25/specificity.py smoke then full after the private counts and refit banks are ready. Use m25/paired.py sources for an independent check. The M6 pilot reuses the stored I5 network and the fixed training table.
