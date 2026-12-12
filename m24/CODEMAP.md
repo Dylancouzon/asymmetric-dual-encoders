@@ -301,3 +301,7 @@ Use the v1 snapshot from [constella.json](constella.json) and the title export p
 4. Run public_scores.py with the FastEmbed checkout. Run verify_changes.py u42.
 
 The build needs no prior M24 training run. The evaluator loads earlier controls. public_encoder.py is a Python reference implementation. Its file and memory costs differ from the packed prototype.
+
+## U43
+
+Run quad.py check and prepare after U42 training. Copy quad.py, wide.py, public_words.py, dict_worker.py, quad_inputs.npz and quad_job.json to the isolated teacher environment with the pinned m7src modules. Run quad.py worker there. Return quad_receipt.json and both quad_out arrays to work/m24/quad. Run quad_table.py in the project environment. Use quad_scores.py in the FastEmbed environment after U42 scoring. Verify with verify_changes.py u43. Checkpoint recovery requires the same job and recorded hashes.
