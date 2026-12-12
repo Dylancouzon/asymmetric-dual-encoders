@@ -260,8 +260,26 @@ def assemble():
                                                              for n in names])),
                      "towers_improved": int(sum(table[n][f"{v}4"] > table[n]["table4"] for n in names))}
                  for v in ("table_qcenter50", "table_qcenter", "table_bothcenter")}
+    gain = np.array([table[n]["table_qcenter4"] - table[n]["table4"] for n in names])
+    boot = np.random.default_rng(0).choice(gain, size=(10_000, len(gain))).mean(1)
+    centering["table_qcenter"].update({
+        "median": float(np.median(gain)), "min": float(gain.min()), "max": float(gain.max()),
+        "tower_bootstrap95": [float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))],
+        "spearman_gain_vs_query_mean_sq_norm": spearman(col("query_mean_sq_norm"), gain),
+        "teacher_qcenter_mean_delta": float(np.mean([table[n]["teacher_qcenter4"] - table[n]["teacher4"] for n in names]))})
+    gap = {n: table[n]["table4"] - table[n]["table4_published"] for n in names}
+    vs_pub = np.array([table[n]["table_qcenter4"] - table[n]["table4_published"] for n in names])
+    centering["table_qcenter"]["vs_published_table"] = {
+        "mean": float(vs_pub.mean()), "towers_above": int((vs_pub > 0).sum()),
+        "min": float(vs_pub.min()), "max": float(vs_pub.max())}
+    centering["table_qcenter"]["spearman_teacher_vs_table"] = {
+        "uncentered": spearman(col("teacher4"), col("table4")),
+        "centered": spearman(col("teacher4"), col("table_qcenter4"))}
+    repro = {"max_abs_table_gap": float(max(map(abs, gap.values()))),
+             "towers_off_by_more_than_0.01": {n: round(g, 4) for n, g in gap.items() if abs(g) > 0.01}}
     blob = {"status": "EXPLORATORY", "milestone": "M15.1", "sets": list(SETS), "n_towers": len(names),
-            "towers": table, "spearman_vs_outcome": corr, "centering_effect": centering,
+            "towers": table, "spearman_vs_outcome": corr, "centering_effect": centering, "reproduction": repro,
+            "fit_manifest": json.loads((OUT / "fit_manifest.json").read_text()),
             "receipts": {n: str((OUT / f"{n}.json").relative_to(REPO)) for n in names}}
     RESULT.write_text(json.dumps(blob, indent=2))
     print(json.dumps({"n": len(names), "spearman": corr, "centering": centering}, indent=1))

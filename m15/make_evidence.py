@@ -838,26 +838,33 @@ def anisotropy_centering():
         return ""
     d = R("m15_1_isotropy.json")
     t = sorted(d["towers"].items(), key=lambda kv: kv[1]["query_mean_sq_norm"])
-    rows = [[n, f"{r['query_mean_sq_norm']:.2f}", f4(r["teacher4"]), f4(r["table4"]), f4(r["table4_published"]),
+    rows = [[n, f"{r['query_mean_sq_norm']:.2f}", f4(r["teacher4"]), f4(r["table4_published"]), f4(r["table4"]),
              f4(r["table_qcenter4"]), f"{r['table_qcenter4'] - r['table4']:+.4f}", f"{r['teacher_qcenter4'] - r['teacher4']:+.4f}",
              f"{r['eval_raw_cos4']:.3f}", f"{r['eval_centered_cos4']:.3f}"] for n, r in t]
     sp = d["spearman_vs_outcome"]
     st = [[k, f"{sp[k]['table4']:+.2f}", f"{sp[k]['retention4']:+.2f}"] for k in
           ("teacher4", "query_mean_sq_norm", "eval_raw_cos4", "eval_centered_cos4", "fit_centered_r2", "score_corr4", "hub_share_table4")]
     c = d["centering_effect"]["table_qcenter"]
-    return card("C34. Teacher anisotropy and query centering", "exploratory (E26 / M15.1, pre-specified 2026-12-11; stopped at 8 of 26 towers by owner)",
-                f"Subtracting the teacher's mean query vector from a fitted table's query vector, then renormalizing, raised the "
-                f"table on all {c['towers_improved']} towers (mean +{c['mean_delta_vs_table4']:.3f} nDCG@10); the gain grows with "
-                "the mean's size. Centering the teacher itself lowered every teacher. Centered fidelity tracks table quality; raw cosine runs the other way.",
-                table(["tower", "mean sq. norm", "teacher", "table", "published table", "centered table", "table change",
+    vp, rk, rp = c["vs_published_table"], c["spearman_teacher_vs_table"], d["reproduction"]
+    z = R("m15_1_released_zero.json")["mean4"] if (REPO / "results" / "m15_1_released_zero.json").exists() else None
+    zero = (f" Released Zero v1 (trained, not fitted): {f4(z['zero'])} uncentered, {f4(z['zero_qcenter'])} centered "
+            "(`results/m15_1_released_zero.json`)." if z else "")
+    return card("C34. Teacher anisotropy and query centering", "exploratory (E26 / M15.1, pre-specified 2026-12-11)",
+                f"Subtracting the teacher's mean query vector from a fitted table's query vector, then renormalizing, raised "
+                f"{c['towers_improved']} of {d['n_towers']} tables (mean {c['mean_delta_vs_table4']:+.3f} nDCG@10, tower bootstrap "
+                f"[{c['tower_bootstrap95'][0]:+.3f}, {c['tower_bootstrap95'][1]:+.3f}]); against the published E8/E8x tables the centered "
+                f"tables score {vp['mean']:+.3f} on average, above on {vp['towers_above']} of {d['n_towers']}. Centering the teacher lowered it "
+                f"({c['teacher_qcenter_mean_delta']:+.3f}). Teacher-to-table rank agreement rose from {rk['uncentered']:+.2f} to {rk['centered']:+.2f}. "
+                "Centered fidelity tracks table retention; raw cosine does not.",
+                table(["tower", "mean sq. norm", "teacher", "published table", "refit table", "centered table", "table change",
                        "teacher change", "raw cos", "centered cos"], rows)
                 + "\n\n" + table(["predictor", "Spearman vs table", "vs retention"], st)
                 + "\n\nFour sets (SciFact, NFCorpus, ArguAna, SCIDOCS), exact search. Fit list: M7's superset screened against the six and dev, "
-                  "not the registered list. Teachers reproduce E8/E8x to 5e-4; tables reproduce for five towers, but e5-base-v2, e5-base-v1 "
-                  "and gte-base fit 0.027-0.049 below their published tables (cause open).",
+                  f"not the registered list. Teachers reproduce E8/E8x to 5e-4; {len(rp['towers_off_by_more_than_0.01'])} refit tables fall "
+                  f"0.02-0.05 below their published values ({', '.join(rp['towers_off_by_more_than_0.01'])}; cause open)." + zero,
                 "`results/m15_1_isotropy.json`, receipts `work/m15_1/`",
-                "Eight towers, none above 768 dimensions, Stella not included; Spearman over eight points; three towers do not reproduce; "
-                "four of the six sets; serve-time centering on unit vectors is one extra vector operation, not an exact table edit.")
+                "Four of the six sets; Spearman over 26 related checkpoints; a refit stand-in for eight tables; serve-time centering "
+                "on unit vectors is one extra vector operation, not an exact table edit; correlation, not a controlled cause.")
 
 
 if __name__ == "__main__":
