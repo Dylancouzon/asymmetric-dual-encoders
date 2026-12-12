@@ -180,3 +180,9 @@ PYTHONPATH="m24:$PYTHONPATH" .venv/bin/python -m unittest test_breadth test_capa
 ```
 
 The binary hit verifier recomputes the scores from flags using an independent discount expression. It uses the original article grouping and resampling function for the paired intervals. Use the independent NumPy traversal in check_combined.py to verify the U14 combination from the fitted files.
+
+## D7, U22, and U23
+
+Run gap.py with the compact_rule and teacher_check receipts to reproduce the score decomposition. Run rank_loss.py in the FastEmbed environment for U22. It uses the three strict U5 banks.
+
+For U23 run lex_synthetic.py prepare in the same environment. In the private Studio environment, place the script beside the generated syn_job.json and vocab.npz and run lex_synthetic.py worker. Return syn_receipt.json and syn_out.npz to work/m24/syn. Use lex_scores.py locally, then verify_changes.py u22 u23. All scripts expect new output paths.
