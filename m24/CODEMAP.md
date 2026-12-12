@@ -450,3 +450,13 @@ Use `tiled.py verify` to replay the separate scratch implementation timing. To r
 ### D24
 
 Run `m24/fidelity.py verify` in the same FastEmbed environment as D19. To reproduce on a separate checkout, use D19's prerequisites and run without arguments. Each key in the paired arrays concatenates the setting and request limit. Arrays contain v1 then U57. Exact search requests 101 IDs to detect ties at ranks ten and 100. Keep neighbor overlap separate from label-based exact nDCG.
+
+### D25
+
+The private preview uses the existing Python environment and FastEmbed checkout on this Mac. It runs from any working directory using the absolute path to its command. From the repository root, try the following.
+
+```sh
+work/m24/zero-preview/query "how does a heat pump work?"
+```
+
+It emits one JSON array of 1,024 numbers per argument. For repeated requests use the [D19 Python interface](#d19) to keep the encoder warm. Check the preview with `m24/preview.py verify` in the D19 environment. To build it once on a separate checkout, use the same script without arguments after D19. The command refers to absolute paths for Python and FastEmbed. It assumes trusted code and dependencies. Keep the preview private.

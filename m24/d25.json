@@ -1,0 +1,17 @@
+{
+  "script": "910c1efa451093da35027402c08dcca3d6e194927352d9ef19df1732021249c2",
+  "entry": "d5f23d8dbe5a6e034407138e6076e84502cbf90a14059441b87bb4d1cde0b942",
+  "d19": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+  "assets": {
+    "m24/fastzero.py": "d7a99fb2d617294a9c8147850f2efdf957692a82abe2c391c11c67b52dcc8ec0",
+    "m24/term_native.py": "a5e33bfddf79da4fad8a7d7c593851d846fa428a8f71fc0dd6deabd4cdd2aa2f",
+    "m24/native_public.py": "dbfde075972e8194c470924ad076cce3326afc133216e14d2abcb28ce55b9f10",
+    "m24/public_words.py": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "work/m24/fastzero/model.safetensors": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb",
+    "work/m24/fastzero/tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "work/m24/term_native/terms.dylib": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2"
+  },
+  "fixtures": 10,
+  "vectors": "8e5aa87206a1db9051fe6df33c6294d95ca855b466595b04c5170ff2b69bd2a6",
+  "altered_tokenizer_rejected": true
+}
