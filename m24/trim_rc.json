@@ -1,0 +1,273 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u57": 0.8445501430261532,
+        "trim160": 0.8423601188528738,
+        "trim260": 0.8437014926214714,
+        "trim360": 0.8440262534546321
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u57": 0.7602599382429769,
+        "trim160": 0.7583429105935002,
+        "trim260": 0.7589974645729487,
+        "trim360": 0.7589448259142492
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u57": 0.6268929918289577,
+        "trim160": 0.6236644636467877,
+        "trim260": 0.6253394642223303,
+        "trim360": 0.6269741730112615
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u57": 0.5603462434592635,
+        "trim160": 0.5535520556186414,
+        "trim260": 0.55610284772524,
+        "trim360": 0.5580115672847015
+      }
+    }
+  },
+  "script": "af20e17ec07fa432e2411d8cb1e2b477eb61ae3a232b39fd7165a92d856523de",
+  "method": "0f7de2b5376c1eadbfaf756afd2f8dc955421f224acd4c68926509e7cd936d25",
+  "parent": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+  "d19": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+  "training": "32cbdc27d9932b8de5bf016f8a4002916339feebee5a4a42d57edac444255d9b",
+  "title_export": "c35cbf711e062693ca31aa3a7802b0dac4a8b68d9865ca78cb069307ae141faf",
+  "packages": {
+    "trim160": {
+      "rows": 160000,
+      "model": "dcfe72b61c53fc63206e9e65429b3fd40cdb01abd4f3183137a2c318d192a9f8",
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "library": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2",
+      "bytes": 236973198,
+      "retained": "649dbf402497f5d86ca8dda511fb4000fbb021bb5f4233d3590d5a451391b6e4",
+      "priority": 81066,
+      "seen_training": 20612,
+      "training_occurrences": 60942,
+      "title_occurrences": 9142254
+    },
+    "trim260": {
+      "rows": 260000,
+      "model": "3e459229e32fce017f3f12ef10f6b1efb287c532053777da22e541a9ed521e9d",
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "library": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2",
+      "bytes": 312981690,
+      "retained": "2905205b017fe88c4ab38f481c13dc9a16cac283fecfdea95c0df23fd1400ee8",
+      "priority": 81066,
+      "seen_training": 20612,
+      "training_occurrences": 60942,
+      "title_occurrences": 11113799
+    },
+    "trim360": {
+      "rows": 360000,
+      "model": "c2d3607ff80e9ba285d53e15c9d476b0b9ad9a964973b710f67f88d6b07b992a",
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "library": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2",
+      "bytes": 389036894,
+      "retained": "9b50f82a7291c8c3973810c44aa18250fd0823dda7287be9f02d02a1e4eab934",
+      "priority": 81066,
+      "seen_training": 20612,
+      "training_occurrences": 60942,
+      "title_occurrences": 12090005
+    }
+  },
+  "validation": {
+    "fixtures": {
+      "trim160": {
+        "total": 386,
+        "affected": 258,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim260": {
+        "total": 386,
+        "affected": 187,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim360": {
+        "total": 386,
+        "affected": 114,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      }
+    },
+    "squad": {
+      "trim160": {
+        "total": 10570,
+        "affected": 956,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim260": {
+        "total": 10570,
+        "affected": 442,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim360": {
+        "total": 10570,
+        "affected": 199,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      }
+    },
+    "esci": {
+      "trim160": {
+        "total": 1024,
+        "affected": 38,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim260": {
+        "total": 1024,
+        "affected": 19,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim360": {
+        "total": 1024,
+        "affected": 14,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      }
+    },
+    "physics": {
+      "trim160": {
+        "total": 1039,
+        "affected": 112,
+        "fallback": 1,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim260": {
+        "total": 1039,
+        "affected": 41,
+        "fallback": 1,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim360": {
+        "total": 1039,
+        "affected": 14,
+        "fallback": 1,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      }
+    },
+    "programmers": {
+      "trim160": {
+        "total": 876,
+        "affected": 81,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim260": {
+        "total": 876,
+        "affected": 40,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      },
+      "trim360": {
+        "total": 876,
+        "affected": 18,
+        "fallback": 0,
+        "added_fallback": 0,
+        "removed_fallback": 0
+      }
+    }
+  },
+  "parent_bytes": 506596330,
+  "selection": {
+    "priority": 81066,
+    "training_types": 20612,
+    "training_occurrences": 60942,
+    "title_occurrences": 12913761
+  },
+  "changes": {
+    "trim160 minus u57": [
+      -0.0035324419613870814,
+      -0.0048934104092540785,
+      -0.0023213345786022603
+    ],
+    "trim160 minus v1": [
+      0.017261574777439233,
+      0.014036757940799248,
+      0.020580850030649675
+    ],
+    "trim260 minus u57": [
+      -0.001977011853840228,
+      -0.0029387056129798047,
+      -0.00109510219846516
+    ],
+    "trim260 minus v1": [
+      0.018817004884986086,
+      0.015470547367793805,
+      0.02231195707506617
+    ],
+    "trim360 minus u57": [
+      -0.0010231242231267938,
+      -0.0016477985366664851,
+      -0.0004930097618921961
+    ],
+    "trim360 minus v1": [
+      0.019770892515699523,
+      0.016316486271042464,
+      0.02330521742989584
+    ],
+    "u57 minus v1": [
+      0.020794016738826318,
+      0.017270316026256782,
+      0.024365428484839757
+    ]
+  },
+  "paired": "fa4bf61b3ab8f7c85975054f97a83dbcb8a59f169f566bcb46f8debe46693ec9"
+}
