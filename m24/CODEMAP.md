@@ -327,3 +327,7 @@ Run deletion.py prepare locally with U43 available. Send deletion.py, del_inputs
 ## D13
 
 Run split_diagnostic.py with FastEmbed and the committed hit receipts. No new teacher evaluation. Values are contributions to the original equal-task mean.
+
+## U47
+
+After synthetic.py generate and U43, run geometry_input.py prepare locally, then geometry_input.py probe in the offline Mac teacher environment. Run geometry_fit.py check and train, then geometry_scores.py with FastEmbed. The probe shards use quad.py's checkpoint helper. geometry_scores.py computes word-local features from full-precision rows as a reference.

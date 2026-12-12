@@ -1,0 +1,212 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "weighted": 0.8408051153159753,
+        "full": 0.8425951449323058,
+        "first": 0.8422865096110955,
+        "second": 0.8420850024346904,
+        "global": 0.8404353483776118
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "weighted": 0.7536988294382738,
+        "full": 0.7537703643103891,
+        "first": 0.7535686088803945,
+        "second": 0.7527632865792178,
+        "global": 0.7541206512312684
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "weighted": 0.6182268078946956,
+        "full": 0.6190137407164944,
+        "first": 0.6180670331208828,
+        "second": 0.6183899832253881,
+        "global": 0.6173502489974009
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "weighted": 0.5495623482556438,
+        "full": 0.5488855419089786,
+        "first": 0.5478971270233745,
+        "second": 0.5493733923073087,
+        "global": 0.5462645326452126
+      }
+    }
+  },
+  "script": "7ff341969e40d61255cb8514ab3d0462dc9546c5f731ad1abd88d4b44100ecf9",
+  "fit": {
+    "job": {
+      "script": "8a32b064dceec9af391f2b969d7436cbe5b18068a887352a922edbdce046df0e",
+      "pairs": "e5b6bff47234984f5c381fbe3a0572fc8c8081d78f72061f74e0e63f2c60857d",
+      "inputs": {
+        "script": "5c8c3913a1a38f597a04c41155df2924cb1a6f087dc688a96237a2b6126124e0",
+        "table": "0ecbc53b8d2c1694e4fb1ac41eb1d322d2d244c3b24d97c315cedc9b85fdcbde",
+        "seeds": [
+          20261221,
+          20261222
+        ],
+        "data": "da1c5384466fb9fb1f573d9c4d17984f8bf228b3df87cb643e8fa0d317cfe2c6",
+        "n": 65536,
+        "numpy": "2.5.2",
+        "elapsed": 15.368978084006812,
+        "totals": [
+          32799,
+          43834
+        ],
+        "eligible": 282505
+      },
+      "seeds": [
+        20261226,
+        20261227
+      ],
+      "size": 65536,
+      "source": "5c8c3913a1a38f597a04c41155df2924cb1a6f087dc688a96237a2b6126124e0",
+      "table": "0ecbc53b8d2c1694e4fb1ac41eb1d322d2d244c3b24d97c315cedc9b85fdcbde",
+      "models": "488f5ce83f2fe89262a85c8fa34bd3ca01fdf94b2e3d442d78081065bad68d3c",
+      "worker": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+      "teacher": {
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "_paths": "02907db427add704a3aea996fed6fc42700092329f8d310f3eb56d0f5592abbe",
+        "encoders": "e3c88e04cbcb62b12d9f0cad735d00b673f23cfa1628752d3804f0d3356be9d3"
+      },
+      "pools": [
+        221458,
+        222282
+      ],
+      "distinct": 111346
+    },
+    "probe": {
+      "job": "6d0ade5cf20b21eca0b01948b758c831a8490d20a04556e83ec4c0aa87da5882",
+      "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+      "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+      "torch": "2.8.0",
+      "parts": [
+        "36083f94f4674d1758f3bdcc7ca868f9dd576f06076cb9a4bc1b85a9ee8f84b0",
+        "6b59fbd44dd4d53681afefb3bbde823cdca459379495282d695c662df0472dbe",
+        "36aa1c6dbfdcdcadd6194967ceb9ce87d9e5e86b9ebc59ab8c0e0ace643ee63c",
+        "ef9dbe2d6a5bef61c749eff9830f19ca68aa81fb7a6e933578efad8ef0d33abb",
+        "83a8ec5014feb186c9ef403e47815eb274cfa34d1f052840af165c1bde151d45",
+        "7460c1190d069c2dbab874cf5c3342e17ed095c42c94fb6794531202338e93da",
+        "19b3334fcea6dcf584752cb526796ef4454c851db2716ac4ddedaf678efab74e",
+        "5ea3bf5ab15b392ce5be9afa6aebaae4ba3e42e3be9c019b1dd1cc875d84e1d2",
+        "5aa478826f249332abb10617406b9e7e032959926997e60042121eae56779c32",
+        "192f04184114b8aafca39f6dc6604ea5a67835350419a806f87dd8de2321f25a",
+        "28f323a198fb81523419df4bc27133f5d9eaf4ebadb661a158c3a2c958e9e03a",
+        "520c4f2ab09350a0e855070947183605e4ae61d40cbee8da9ffb2988d211da35",
+        "57fa3dd5bd4d08edd668c030a1791bff876491ef17f22200aecb241a3833e464",
+        "cb075ac5b1e037eb94a6fc5afabe279fc6dc355e5b2ef24df4f2f7d7c185321d",
+        "401cae60645580c2fa723130a9057adec8097e144fda9d9175e87fefb749ecc7",
+        "176cfc55da3343adec1a10e77e00619b82460387a76b665d75d46981c99554bf"
+      ],
+      "agreement": 0.9999998211860657,
+      "seconds": 293.2235122080019
+    },
+    "script": "90fea9c7457844493d301d6a6d58611855f6ed752bfa3bfc2ccd325893db5212",
+    "helper": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "trees": {
+      "full": {
+        "splits": 204,
+        "rows": 131072
+      },
+      "first": {
+        "splits": 179,
+        "rows": 65536
+      },
+      "second": {
+        "splits": 182,
+        "rows": 65536
+      }
+    },
+    "penalty": 0.01,
+    "minimum": 128,
+    "depth": 8,
+    "numpy": "2.5.2",
+    "file": "fb665e68b6c1a5f75c86258860355032464f28008af97eee5a29f8502354130c",
+    "bytes": 74966,
+    "seconds": 6.73315016599372
+  },
+  "u43": "4c014e7ee31c6d349da6b053c7cfb62cacc064e40a778487aa2ad223f5cef79e",
+  "changes": {
+    "full minus weighted": [
+      0.0004929227408948733,
+      -0.0012151428663653373,
+      0.002230398870911137
+    ],
+    "full minus v1": [
+      0.013847885566530427,
+      0.010332384913836456,
+      0.01742317925297725
+    ],
+    "first minus weighted": [
+      -0.00011845556721026433,
+      -0.0018607443335153196,
+      0.001675501389970987
+    ],
+    "first minus v1": [
+      0.013236507258425293,
+      0.009740775272601844,
+      0.016776661624570092
+    ],
+    "second minus weighted": [
+      7.964091050414291e-05,
+      -0.0016456937805680199,
+      0.0018330625791305802
+    ],
+    "second minus v1": [
+      0.013434603736139694,
+      0.00994420231581963,
+      0.01696176197548582
+    ],
+    "global minus weighted": [
+      -0.0010305799132737344,
+      -0.0025274489796426824,
+      0.0004929654128119465
+    ],
+    "global minus v1": [
+      0.012324382912361827,
+      0.00887916385798044,
+      0.015796049495760453
+    ],
+    "full minus global": [
+      0.0015235026541686068,
+      0.00013233693781756112,
+      0.002914560697676169
+    ]
+  },
+  "paired": "0d048696de3841d57b0659bd1e19df7c4ad81e0a4edfab332778f98bbf286ab7"
+}
