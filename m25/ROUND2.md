@@ -127,3 +127,7 @@ December 12, 2026. The [historical recipe](../m13/build_config.json) budgets 200
 * J6 tests gradient allocation to difficult examples. Weight each query's cosine distance by its initial cosine error divided by the training mean. Clip the multiplier to [0.5, 2]. Keep the same rows. This separates allocation from sampling.
 
 Use full-model AdamW at 0.000003, batch 64, no decay and norm cap one. Keep exact weights before evaluation. Independently verify the anchor construction, gradients at two batch sizes and resumed optimization. Cap each job at ten minutes and check resource guards throughout. Require two reviews of the complete executor before the extended sweep. Require a mean clean gain of 0.002 to repeat the exact recipe at seeds 26 and 27. Apply the original three-fit rule thereafter. Stop weak signals. Keep the clean improvement target unchanged.
+
+## E6. Retained checkpoint deployment diagnostic
+
+December 12, 2026. Check whether learned values in the unchanged graph preserve the measured dispatch and cost profile. Reuse the first-round fixed panel and Qdrant snapshot. Compare the retained seed 28 diagnostic against Nano in FastEmbed 0.9.1 and the pinned main build with matching provider requests. Recheck BGE CPU encoding in each build. Profile provider execution separately. Use the same 128 queries for three randomized blocks. Report Core ML failures separately. Use the original proposed cost criteria. Stop at the end of the agreed M5 window. This measurement has no role in quality selection.
