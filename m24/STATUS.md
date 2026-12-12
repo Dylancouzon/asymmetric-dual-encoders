@@ -1,7 +1,9 @@
 # M24. Constella Zero v2
 
-**Keep v1 selected.** The frozen candidate gained **+0.01944** across [three external tasks](t1.json), missing +0.020. Govt lost 0.00870. Development gained [0.02079](u57.json). Both intervals cross the goal. Never tune on these external results. The [strict enterprise test](ENTERPRISE.md) failed on conflicting IDs. A separate [sensitivity analysis](t2_bounds.json) found +0.01687 to +0.01844. Keep it separate from the three-task test.
+**Keep v1 selected.** The [frozen candidate](V2.md#december-12-decision) gained +0.01944 across [three external tasks](t1.json), short of +0.020. Govt lost 0.00870. The gain on [development](u57.json) was +0.02079. Both intervals cross the target. The [enterprise test](ENTERPRISE.md) stopped on conflicting IDs. A separate [diagnostic](t2_bounds.json) found +0.01687 to +0.01844.
 
-[Mapped FastEmbed prototype](CODEMAP.md#d19) for trusted local assets. The [matched request test](d19_speed.json) measured 0.761 ms versus 0.753 ms median including 4× oversampling and native rescoring. The candidate uses 507 MB of files.
+The [private preview](CODEMAP.md#d25) reproduces U57 on this Mac. [Warm request medians](d19_speed.json) were 0.761 ms versus 0.753 ms with 4× oversampling and native rescoring. Files total 507 MB. We did not release a model or change the paper.
 
-See [findings](V2.md), [source and release checks](INPUTS.md), [log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md). Keep full BEIR out of selection. Leave the paper unchanged.
+A future cycle should address the 32-term cutoff and [release checks](INPUTS.md). Require fresh evaluation data. Keep T1, enterprise and full BEIR out of selection.
+
+See [findings](V2.md), [log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md).
