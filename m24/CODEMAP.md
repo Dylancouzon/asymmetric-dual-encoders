@@ -349,3 +349,7 @@ After U48 run native_build.py check and build with the project Python. The build
 ```
 
 Use the FastEmbed environment for native_quality.py and native_timing.py, then native_timing.py verify. The latter timing script owns a temporary copy of the same U40 graph. It checks every timing against the stored raw arrays and includes the hash of the local binary. The request panel and parameter configuration match U40. The standalone serving path here is a prototype. No upstream FastEmbed change was made.
+
+## U50
+
+Run legacy_transfer.py in the FastEmbed environment after U41 and U48. Verify with verify_changes.py u50. This branch consumes historical training artifacts. Never import it into a public build.
