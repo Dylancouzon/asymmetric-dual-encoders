@@ -472,3 +472,7 @@ Use `public_eval.py d27` and `sum_gap.py check` in the U56 environment to replay
 ### D28
 
 In the U56 environment use `coupled.py check` for two dense controls and `coupled.py verify` to replay the training error summaries. Run without arguments to regenerate the diagnostic separately. Each array uses the named training half and records its errors on the opposite half. Rows correspond to 32,768 SQuAD and 32,768 shopping questions in that order. Columns contain the original predictions, the independent refit and the joint refit. The final axis separates squared vector error from the sum of squared coefficient errors.
+
+### D29
+
+Run `coupled_rank.py check` in the U56 environment for paired score replay and 12 parent checks. To reproduce in a fresh destination, first verify D28. Use `coupled_rank.py` without arguments. It recomputes all offsets, verifies the four D28 hashes and scores their effect in memory on development. It exports no model.

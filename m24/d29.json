@@ -1,0 +1,197 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "even_unchanged": 0.8455556880216836,
+        "even_independent": 0.8460072493043126,
+        "even_coupled": 0.8460728898069582,
+        "odd_unchanged": 0.8455295719876823,
+        "odd_independent": 0.8463463735905121,
+        "odd_coupled": 0.8459606654775129,
+        "full_unchanged": 0.8454831473319906,
+        "full_independent": 0.8448718824694214,
+        "full_coupled": 0.84525142669982
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "even_unchanged": 0.7592492136831447,
+        "even_independent": 0.761054085728956,
+        "even_coupled": 0.7618304850505742,
+        "odd_unchanged": 0.7605963854245321,
+        "odd_independent": 0.7604692842398971,
+        "odd_coupled": 0.7606613441894445,
+        "full_unchanged": 0.7610108167256677,
+        "full_independent": 0.7612447460068866,
+        "full_coupled": 0.7616391600432915
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "even_unchanged": 0.6270502118050546,
+        "even_independent": 0.6282026818796661,
+        "even_coupled": 0.6268455236004471,
+        "odd_unchanged": 0.6272339368922478,
+        "odd_independent": 0.6292754041425962,
+        "odd_coupled": 0.6275762711280053,
+        "full_unchanged": 0.6274867753344134,
+        "full_independent": 0.6281264218468985,
+        "full_coupled": 0.6273062103670571
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "even_unchanged": 0.5601005250112745,
+        "even_independent": 0.5610619934258588,
+        "even_coupled": 0.5602662400635848,
+        "odd_unchanged": 0.5597946182993312,
+        "odd_independent": 0.558888692677392,
+        "odd_coupled": 0.5579214337487132,
+        "full_unchanged": 0.561452384563181,
+        "full_independent": 0.560928899057283,
+        "full_coupled": 0.5605000609348396
+      }
+    }
+  },
+  "script": "13b59eb306802f89d2f7fe735923c11e8f3814101b7724731413b1e01137d5ab",
+  "d28": "39b0df335139f8312b11e5fb5ff6ccda27a20fa9fa05b632c926c3f9101fd211",
+  "solves": {
+    "even": {
+      "independent": {
+        "steps": 70,
+        "relative": 7.688656569952475e-07,
+        "flag": 0,
+        "digest": "ab29088cb3258503ff4f15e1fa4acc1d11823e6beb713e4b345ebc52c4856e67"
+      },
+      "coupled": {
+        "steps": 83,
+        "relative": 8.844515713999128e-07,
+        "flag": 0,
+        "digest": "93d307be5ed13f8dee83cb5d534e4178f962c48ed06a0481965705e929c12c2f"
+      }
+    },
+    "odd": {
+      "independent": {
+        "steps": 69,
+        "relative": 9.46946395453634e-07,
+        "flag": 0,
+        "digest": "b12b7f433377c5547a915dc87c6fd861b9c57adeab4c31f98648f50a7c12fa8e"
+      },
+      "coupled": {
+        "steps": 82,
+        "relative": 9.604458171151584e-07,
+        "flag": 0,
+        "digest": "dd5a46eaf8fb8d1b1836c990e01846aa0df12b0f09decf753a5f5a7189dfd038"
+      }
+    },
+    "full": {
+      "independent": {
+        "steps": 70,
+        "relative": 7.28778220295843e-07,
+        "flag": 0,
+        "digest": "5f9aad9bb4bc7482673fb9d8778c75560cd1425bc546d7b52fcb48eb32cd3e91"
+      },
+      "coupled": {
+        "steps": 84,
+        "relative": 7.182405243331849e-07,
+        "flag": 0,
+        "digest": "50544edfe99ef60f98d38059dd173caab49c7c791c2728d577a777efff33c9e3"
+      }
+    }
+  },
+  "diagnostic": "Uncompressed research reference. No replacement of locked U57.",
+  "changes": {
+    "even_coupled minus even_unchanged": [
+      0.0007648750001017476,
+      -0.0005252758030537251,
+      0.0020225787188950114
+    ],
+    "even_independent minus even_unchanged": [
+      0.0010925929544090855,
+      -0.0002788411826637952,
+      0.002425306224275087
+    ],
+    "even_coupled minus even_independent": [
+      -0.00032771795430733763,
+      -0.0011579810602017201,
+      0.0005231536922020256
+    ],
+    "odd_coupled minus odd_unchanged": [
+      -0.0002586995150293722,
+      -0.0013979643183349428,
+      0.0008974018766525744
+    ],
+    "odd_independent minus odd_unchanged": [
+      0.0004563105116510136,
+      -0.0007404719523393531,
+      0.001696282384269256
+    ],
+    "odd_coupled minus odd_independent": [
+      -0.0007150100266803858,
+      -0.0014475079280201553,
+      8.337851827920599e-06
+    ],
+    "full_coupled minus full_unchanged": [
+      -0.00018406647756120145,
+      -0.001465691285394763,
+      0.0010812575472753036
+    ],
+    "full_independent minus full_unchanged": [
+      -6.529364369082757e-05,
+      -0.00130614096374268,
+      0.0011327937398705548
+    ],
+    "full_coupled minus full_independent": [
+      -0.00011877283387037387,
+      -0.0008547270282581749,
+      0.0005567585399861034
+    ],
+    "full_unchanged minus v1": [
+      0.02163996858830168,
+      0.018072598732212918,
+      0.025295498526155983
+    ],
+    "full_independent minus v1": [
+      0.021574674944610843,
+      0.017917136649392536,
+      0.025343328995095307
+    ],
+    "full_coupled minus v1": [
+      0.021455902110740468,
+      0.01783891183278133,
+      0.02517678585495325
+    ]
+  },
+  "paired": "f74183dd64a329667e46f9b1a672f365050c45b07d028a8b91ec3fb9ca904f2a"
+}
