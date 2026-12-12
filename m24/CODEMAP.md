@@ -464,3 +464,7 @@ It emits one JSON array of 1,024 numbers per argument. For repeated requests use
 ### D26
 
 Use `refit.py` in a separate checkout with the U56 thread limits and environment, cached training inputs, lexical parents, original metadata and pinned FastEmbed. It refuses an existing d26.json. The temporary directory contains the new arrays. After checking metadata equality apart from elapsed time, the script links the original metadata for downstream hash checks. The repeat times in [d26.json](d26.json) allow reconstruction of the new metadata hashes from u56.json, u57.json and d19.json.
+
+### D27
+
+Use `public_eval.py d27` and `sum_gap.py check` in the U56 environment to replay paired statistics and verify both parents. To regenerate on a separate checkout use `sum_gap.py` without arguments. It needs the development query teacher vectors. Keep its outputs out of model fitting.
