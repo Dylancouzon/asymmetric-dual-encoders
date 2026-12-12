@@ -286,3 +286,7 @@ Use only trusted local assets. Run packed_rows.py --build in the FastEmbed envir
 ```
 
 Use packed_speed.py with FastEmbed for timing. It starts and stops a disposable local copy as in U31. Use packed_speed.py verify for independent timestamp arithmetic. No writes to the original graph.
+
+## U41
+
+Run signal_titles.py in the FastEmbed environment after U37 repeat and U38. Verify with verify_changes.py u41. The main combination is signal_both_title. Keep the mean_title control.

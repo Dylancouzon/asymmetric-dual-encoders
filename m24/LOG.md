@@ -531,3 +531,27 @@ U37 independent review found no result-changing error. Its access matched the tw
 ### Validation before U40
 
 The first screen test command omitted the FastEmbed source path and failed to import fastembed.text.static_embedding. With the pinned FastEmbed source on PYTHONPATH, all three screen tests and seven interaction tests passed. Recomputed all 94 contrasts for U31 through U37 and D10 through D11 from the packed relevance flags. The 86,780 nonzero diagonal entries matched independent occurrence counting on natural training bags within 0.000219 maximum relative error.
+
+### Repeat results
+
+Both reruns passed external hit reconstruction for five comparisons each. U33 gained +0.01412 in the second seed versus +0.01401 in the first. U37 gained +0.01549 versus +0.01547. The title increment over the repeated U33 fit was +0.00137 with pointwise interval +0.00082 to +0.00197. The title effects share one vocabulary and teacher extraction. Only the balanced synthetic query permutations changed. No independent test questions entered these repeats. Verified and removed 68 private U33 repeat files on the Studio.
+
+### U38 outcome and U41 plan
+
+Each single-fit estimate used the same four attenuation estimates from both fits. These arms cannot serve as independent repeats. The larger step gave +0.01467 and +0.01651 versus v1. Using both fits gave +0.01572. It gained +0.00147 over the matching mean with U33 scaling, with a pointwise interval from −0.00004 to +0.00297. Its increments came mostly from the two forums. All 13 contrasts verified. Do not select a seed or adjust the scale further.
+
+U41 tests title addition exactly once to all three U38 signal variants and the matching mean at U33 scale. Use the title_repeat.py path. Compare against each immediate parent, v1 and the U37 first-seed title reference. Compare the two mean models with titles directly. Retain all four task means and uncertainty. No activation of new benchmarks. Cap five minutes locally.
+
+### U40 outcome
+
+The title model uses 244,280,426 bytes of local data. The two updated models passed 27,018 development and 338 synthetic vector checks. Added-word misses produced identical outputs with or without the title file. U40 gained +0.01538 versus v1. The title increment was +0.00146. All five contrasts and 24,576 request timings verified. The warmed private memory increase was 252.3 MB for the title build, 173.8 MB for the smaller one and 45.8 MB for v1. Timing used AC power. No other local fit ran during the measurement. No new public result.
+
+### U38 and U40 reviews
+
+U33 repeat and U38 review found no essential issue. Its reads were both CLAUDE files, instructions-m24.md, U33 and U38 sections of this log, m24/{wide,wide_repeat,wide_scores,wide_penalty,reliable_rows,probe_scores,rank_loss,word_check}.py and m24/{u33,u33_repeat,u38}.json. No other reads, tests, edits, network or project execution. The reliability formula assumes uncorrelated shuffle errors conditional on the fixed teacher and vocabulary. The larger step moves about 2.2 times as far. The comparison does not isolate differential weighting.
+
+U40 review found no essential issue. It read both CLAUDE files, instructions-m24.md, U37, U40 and associated validation sections of this log, m24/{packed_rows,packed_check,packed_speed,word_native,title_repeat,local_audit,native_search,word_check,probe_scores}.py, m24/{word_native,masks}.cpp and m24/{u37,u40,u40_speed}.json only. No execution, tests, edits, network or other reads. Both native versions agreed on all 12,619 no-match inputs including empty input. The difference versus U37 includes tokenizer and fallback-length differences.
+
+### U41 outcome
+
+The two-seed estimator with titles reached +0.01715 against v1. The separate fits reached +0.01643 and +0.01785. The main combination improved on U37 by +0.00168, but relative to the same two-seed mean with inherited scaling it added +0.00142 with a pointwise interval from −0.00011 to +0.00291. Physics accounts for most of the positive movement. Small regressions remain on the two training-adjacent tasks versus that matched control. Treat this as exploratory. Do not promote the strongest individual fit. All 13 contrasts verified.
