@@ -1,6 +1,8 @@
 # M24. Constella Zero v2
 
-**Keep v1 selected.** The [frozen candidate](V2.md#december-12-decision) gained +0.01944 across [three external tasks](t1.json), short of +0.020. Govt lost 0.00870. The gain on [development](u57.json) was +0.02079. Both intervals cross the target. The [enterprise test](ENTERPRISE.md) stopped on conflicting IDs. A separate [diagnostic](t2_bounds.json) found +0.01687 to +0.01844.
+**Keep V1 selected.** The [eight additional tests](B3_RESULTS.md#eight-additional-tests) produced five gains and three losses. None reached +0.015. [Disabling extra words](B5.md#results) left gains on only three panels. The legal regressions persisted. No further Studio work is running.
+
+The [frozen candidate](V2.md#december-12-decision) gained +0.01944 across [three external tasks](t1.json), short of +0.020. Govt lost 0.00870. The gain on [development](u57.json) was +0.02079. Both intervals cross the target. The [enterprise test](ENTERPRISE.md) stopped on conflicting IDs. A separate [diagnostic](t2_bounds.json) found +0.01687 to +0.01844.
 
 The [private preview](CODEMAP.md#d25) reproduces U57 on this Mac. [Warm request medians](d19_speed.json) were 0.761 ms versus 0.753 ms with 4× oversampling and native rescoring. Files total 507 MB. We did not release a model or change the paper.
 

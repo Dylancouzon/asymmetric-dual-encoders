@@ -47,3 +47,32 @@ See the [aggregate receipt](b3_known_scores.json) for all paired changes, subset
 | Unix | 1,072 | 0.30581 | 0.32638 | 0.32559 | +0.01978 | +0.01153 to +0.02821 | -0.00079 |
 | Webmasters | 506 | 0.33822 | 0.35799 | 0.35634 | +0.01812 | +0.00793 to +0.02868 | -0.00165 |
 | WordPress | 541 | 0.28642 | 0.30458 | 0.30489 | +0.01848 | +0.00712 to +0.03034 | +0.00031 |
+
+## Eight additional tests
+
+**None reached +0.015.** Five point estimates favored compact V2 and three favored V1. Finance improved. Both small AILA tests fell on the same questions. Across all eight, the largest absolute difference between full and compact V2 was 0.00083. The larger package would leave the main weaknesses intact.
+
+We evaluated 5,258 query instances on seven document collections containing 137,927 rows. The two revision panels share one matrix. The two legal panels from AILA share 50 questions. We report no pooled score. These are exploratory checks on frozen encoders. Any future model selection needs a separate test.
+
+| Panel | Docs | Queries | V1 | Full | Compact | Change | 95% interval |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| WANDS | 42,994 | 480 | 0.73947 | 0.74220 | 0.74190 | +0.00243 | -0.00420 to +0.00865 |
+| FinQA | 380 | 1,138 | 0.49553 | 0.50880 | 0.50809 | +0.01257 | +0.00587 to +0.01945 |
+| HumanEval | 158 | 158 | 0.57627 | 0.58154 | 0.58237 | +0.00610 | -0.01540 to +0.02865 |
+| NevIR | 2,766 | 2,766 | 0.55497 | 0.56392 | 0.56393 | +0.00896 | Paired queries |
+| AILA statutes | 82 | 50 | 0.28383 | 0.23424 | 0.23424 | -0.04959 | -0.08112 to -0.01846 |
+| AILA cases | 186 | 50 | 0.24316 | 0.21061 | 0.21061 | -0.03255 | -0.07542 to +0.00558 |
+| ReCaRe rationale | 91,361 | 113 | 0.10059 | 0.10320 | 0.10320 | +0.00261 | -0.00743 to +0.01216 |
+| ReCaRe revision | 91,361 | 503 | 0.11690 | 0.11354 | 0.11351 | -0.00339 | -0.00751 to +0.00069 |
+
+### What generalizes
+
+**Product search.** [Wayfair WANDS](https://github.com/wayfair/WANDS/tree/3b74dcf4ba29ab8ff3e6a50b5b09fc627cb882b5/dataset) uses original queries against product names alone. Fourteen queries have one conflicting product grade each. The table uses the lower grade and includes one query without a positive. All 16,384 assignments yield a compact gain between +0.002426 and +0.002436. The 466 unambiguous queries give +0.00216. A separate comparison removes 16 training matches and one development match by token bag. It leaves +0.00244 on 463 queries. The small gain remains inconclusive.
+
+**Negation.** Full-pool nDCG improved by 0.00896 on [NevIR](https://huggingface.co/datasets/orionweller/NevIR). For a stricter test, each of two questions must prefer its corresponding document over the other. V1 succeeded on 203 of 1,383 pairs (14.68%). Full V2 succeeded on 185 (13.38%) and compact V2 on 184 (13.30%). No comparisons tied. General topic retrieval can improve while both answers become harder to distinguish. We report point estimates only. We do not infer a reliable difference in pair accuracy.
+
+**Long legal questions.** All 50 AILA questions exceeded 32 distinct terms and skipped the [context adjustment](term_native.cpp). Full and compact V2 returned identical rankings. Both lost heavily on statutes and cases. The scores alone cannot establish whether that cutoff caused the loss. The small MTEB [statutes](https://huggingface.co/datasets/mteb/AILA_statutes) and [case documents](https://huggingface.co/datasets/mteb/AILA_casedocs) panels use just 82 and 186 candidates. The two [ReCaRe](https://huggingface.co/datasets/kasys/ReCaRe) panels use automatically derived revision links. Neither showed a clear gain.
+
+**Small pools.** [FinQA](https://huggingface.co/datasets/mteb/FinQARetrieval) and [HumanEval](https://huggingface.co/datasets/mteb/HumanEvalRetrieval) use 380 and 158 documents respectively. The finance interval excludes zero. The code interval includes both gains and losses. Neither experiment establishes performance against a large collection.
+
+The [source pins](b3_external_pins.json), [aggregate scores](b3_panels.json), and [sensitivity checks](b3_sensitivity.json) preserve the evidence. The independent scorer reproduced all scores. An independent scan verified another 72 top tens. The [input stress tests](B5.md) and [deployment repeats](B4.md) address vocabulary dependence, edited text, and service cost.

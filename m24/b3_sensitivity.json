@@ -1,0 +1,98 @@
+{
+  "script": "85edc404d1c58d453f239076ecb22ee74b11b1f481eaeec11e16cf8c59502d81",
+  "report": "5a95ff3b45ce3cd6eb9e74ac8904f169fbb7bf35193851927ad8ffbbb5e3f66f",
+  "wands": {
+    "paired": "f2ffaa64258f76eb41b00919e0b247607e15c51daed8004bc7c7a0c50d05c8a1",
+    "unambiguous": {
+      "means": {
+        "v1": 0.7408809695652219,
+        "full": 0.7433560718646991,
+        "compact": 0.7430415232841836
+      },
+      "compact_minus_v1": [
+        0.002160553718961733
+      ],
+      "full_minus_v1": [
+        0.0024751022994772276
+      ],
+      "compact_minus_full": [
+        -0.0003145485805154946
+      ]
+    },
+    "upper": {
+      "means": {
+        "v1": 0.739799673633223,
+        "full": 0.7425364431856565,
+        "compact": 0.7422310689387391
+      },
+      "compact_minus_v1": [
+        0.0024313953055161708
+      ],
+      "full_minus_v1": [
+        0.0027367695524335156
+      ],
+      "compact_minus_full": [
+        -0.0003053742469173448
+      ]
+    },
+    "reference": {
+      "means": {
+        "v1": 0.7394650815591846,
+        "full": 0.7422009514476569,
+        "compact": 0.7418955772007397
+      },
+      "compact_minus_v1": [
+        0.002430495641555175
+      ],
+      "full_minus_v1": [
+        0.0027358698884722976
+      ],
+      "compact_minus_full": [
+        -0.0003053742469171228
+      ]
+    },
+    "bounds": {
+      "compact_minus_v1": [
+        0.002426151194183701,
+        0.002435739752887756
+      ],
+      "full_minus_v1": [
+        0.0027315254411009165,
+        0.002741113999804971
+      ],
+      "compact_minus_full": [
+        -0.0003053742469172152,
+        -0.0003053742469172152
+      ]
+    }
+  },
+  "nevir": {
+    "paired": "7a90628106a4504ab2035b2295dae98687a61f1620d1bcdb8e78f526e459b652",
+    "models": {
+      "v1": {
+        "both": 203,
+        "pairs": 1383,
+        "accuracy": 0.1467823571945047,
+        "one": 1117,
+        "tied_comparisons": 0,
+        "distinct_queries": 1359
+      },
+      "full": {
+        "both": 185,
+        "pairs": 1383,
+        "accuracy": 0.13376717281272596,
+        "one": 1143,
+        "tied_comparisons": 0,
+        "distinct_queries": 1382
+      },
+      "compact": {
+        "both": 184,
+        "pairs": 1383,
+        "accuracy": 0.13304410701373826,
+        "one": 1145,
+        "tied_comparisons": 0,
+        "distinct_queries": 1382
+      }
+    }
+  }
+}

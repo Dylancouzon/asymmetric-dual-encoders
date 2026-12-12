@@ -1075,3 +1075,7 @@ Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions
 [B3](B3_RESULTS.md) completed the exact local comparison on all 10 available BEIR tasks. All 21 physical corpora passed integrity checks. The independent metric check matched all scores. Retain the five unreachable sole positives in ArguAna as zero. Keep the five unavailable datasets explicit. Do not compute a partial average or use these tasks for selection.
 
 [B4](B4.md#results-on-the-local-m5-pro) repeated the warm deployment comparison three times. Compact G18 saved 7 MB of resident memory but increased first-query time. With four simultaneous long queries, p95 increased in all three runs. Keep the storage stress separate from service timing.
+
+[B3 external](B3_RESULTS.md#eight-additional-tests) finished with five positive changes and three losses. None met +0.015. Full-pool retrieval improved on NevIR but strict pair accuracy declined. WANDS label uncertainty changed the gain by less than 0.00001.
+
+[B5](B5.md#results) checked vocabulary dependence and all 40 perturbation comparisons. Shared rows alone beat V1 on three of eight panels. AILA regressed even with extra words disabled. Keep V1 selected. The compact reader saves disk relative to U57 but leaves the same risks.
