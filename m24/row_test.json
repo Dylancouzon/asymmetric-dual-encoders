@@ -1,0 +1,788 @@
+{
+  "source": "d3c4e8b78c508ae72513e8c4a1e25824059ae6c09e484b450b92adf7fa932a88",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "compilation": {
+    "row_io.h": "29af5f92661595e19a13a307cf412389791ddead6f49a22ffeee9ed7af0615c8",
+    "row_io.py": "4dc0462357a42e7012a16da3e958bfe218660fd881066b8fa417725a83b79b01",
+    "term_native.cpp": "bfea5fa8e988ee89d7ee7e4c03a8e49c874c173a6223942ca4e9b3da72e0d713",
+    "native_public.cpp": "8a0a8b8d20c2fcbe23a5f7033b34239d80b5d7e5d6113d980f0ec86e0dceebd1",
+    "generated": "37afdfd3d89754d38f465d6258960572c710da73f8ab29e0ecfa9f28b39994ac",
+    "lib": "b0d47f4dff3ea1e8bf10227767171e70d292c0e7b52971962284fed1810969c2",
+    "flags": [
+      "clang++",
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ffp-contract=off",
+      "-dynamiclib"
+    ]
+  },
+  "sources": {
+    "d19.json": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+    "d19_speed.json": "da0beaf80de03c48ad192022d5c191da383742b9eb6a87187130d9ecde590a98",
+    "trim_rc.py": "af20e17ec07fa432e2411d8cb1e2b477eb61ae3a232b39fd7165a92d856523de",
+    "trim_rc.json": "f6742806be8fca0230d0eb41f4d7f2f65aa156523ac2a7b75bf14e4c4890f50a",
+    "fastzero_timing.py": "f5643590354c683cb70d265e624259eb781f439a81db808e6cfc74bd8e5f30b1",
+    "row_io.py": "4dc0462357a42e7012a16da3e958bfe218660fd881066b8fa417725a83b79b01",
+    "row_io.h": "29af5f92661595e19a13a307cf412389791ddead6f49a22ffeee9ed7af0615c8",
+    "native_public.cpp": "8a0a8b8d20c2fcbe23a5f7033b34239d80b5d7e5d6113d980f0ec86e0dceebd1",
+    "term_native.cpp": "bfea5fa8e988ee89d7ee7e4c03a8e49c874c173a6223942ca4e9b3da72e0d713"
+  },
+  "panel": "a725f9a8058a3031d4cf43f2c0a4dde171232f770d19a84807f48bb1da122d62",
+  "concurrent": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+  "counts": {
+    "squad": 10570,
+    "esci": 1024,
+    "physics": 1039,
+    "programmers": 876
+  },
+  "runs": [
+    {
+      "name": "trim360",
+      "before": {
+        "rss": 162856960,
+        "uss": 117686272,
+        "process_peak": 162856960
+      },
+      "first_ns": 276984833,
+      "loaded": {
+        "rss": 291438592,
+        "uss": 148946944,
+        "process_peak": 291602432
+      },
+      "panel": "ee5c2a82a71c8fe91d6f0c033fdf8600dac41fa543a716170f10f391e18f9dbe",
+      "warm": {
+        "rss": 332677120,
+        "uss": 149110784,
+        "process_peak": 332677120
+      },
+      "streams": {
+        "squad": "461d839032afe07a4ba98ac5b4d0e40bde895f0c82c672823afcba956595fdb5",
+        "esci": "26a841c7094dd3bd132cad73a804c32804f9656a66b88d5aa514b000ce65597e",
+        "physics": "bd6e9195ed27f8a87adb9a3a4b5c1756a701d6b0cced8cad6326218d5c68d71f",
+        "programmers": "0e4d9f3896fd7271997b7544cbb7a7a582533851ff6a423f1f586abc9961b2b2"
+      },
+      "end": {
+        "rss": 441417728,
+        "uss": 149110784,
+        "process_peak": 441417728
+      }
+    },
+    {
+      "name": "mapped_v1",
+      "before": {
+        "rss": 162807808,
+        "uss": 117637120,
+        "process_peak": 162807808
+      },
+      "first_ns": 23503125,
+      "loaded": {
+        "rss": 178241536,
+        "uss": 130760704,
+        "process_peak": 178438144
+      },
+      "panel": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359",
+      "warm": {
+        "rss": 193773568,
+        "uss": 131022848,
+        "process_peak": 193773568
+      },
+      "streams": {
+        "squad": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e",
+        "esci": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76",
+        "physics": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46",
+        "programmers": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+      },
+      "end": {
+        "rss": 206831616,
+        "uss": 131170304,
+        "process_peak": 206831616
+      }
+    },
+    {
+      "name": "rows",
+      "before": {
+        "rss": 162775040,
+        "uss": 117604352,
+        "process_peak": 162775040
+      },
+      "first_ns": 292453042,
+      "loaded": {
+        "rss": 176766976,
+        "uss": 129220608,
+        "process_peak": 176865280
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 187629568,
+        "uss": 129269760,
+        "process_peak": 187629568
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 191447040,
+        "uss": 129302528,
+        "process_peak": 191447040
+      }
+    },
+    {
+      "name": "demand",
+      "before": {
+        "rss": 163053568,
+        "uss": 117882880,
+        "process_peak": 163053568
+      },
+      "first_ns": 293082250,
+      "loaded": {
+        "rss": 177913856,
+        "uss": 129499136,
+        "process_peak": 177913856
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 242696192,
+        "uss": 129646592,
+        "process_peak": 242696192
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 407502848,
+        "uss": 130039808,
+        "process_peak": 407502848
+      }
+    },
+    {
+      "name": "trim260",
+      "before": {
+        "rss": 162807808,
+        "uss": 117637120,
+        "process_peak": 162807808
+      },
+      "first_ns": 201674291,
+      "loaded": {
+        "rss": 262717440,
+        "uss": 145014784,
+        "process_peak": 262897664
+      },
+      "panel": "d49b8ab670a6fbfdcf03980f3a1ecb65d64c4e9b652bacd270c7c97fa7ae3b9c",
+      "warm": {
+        "rss": 304496640,
+        "uss": 145096704,
+        "process_peak": 304496640
+      },
+      "streams": {
+        "squad": "2b5458f54cadda1f0322e3970b515261f83c0580cdf51482b771f4674127d1af",
+        "esci": "101c6d999ce797397603580d3aefe82997283ba2fd8895d4c00907bca5454bd3",
+        "physics": "2f068628fb66b3976261039c38cbb0ab3f523ba4f194fa33c5e7bc756a16ad95",
+        "programmers": "dd32f820d032c642551cd5e51f34952d9a449e0e83e4baef77d04db4c7bab863"
+      },
+      "end": {
+        "rss": 407388160,
+        "uss": 145555456,
+        "process_peak": 407388160
+      }
+    },
+    {
+      "name": "v1",
+      "before": {
+        "rss": 163020800,
+        "uss": 117850112,
+        "process_peak": 163020800
+      },
+      "first_ns": 24097584,
+      "loaded": {
+        "rss": 209289216,
+        "uss": 162136064,
+        "process_peak": 209829888
+      },
+      "panel": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359",
+      "warm": {
+        "rss": 209403904,
+        "uss": 162201600,
+        "process_peak": 209829888
+      },
+      "streams": {
+        "squad": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e",
+        "esci": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76",
+        "physics": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46",
+        "programmers": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+      },
+      "end": {
+        "rss": 209469440,
+        "uss": 162250752,
+        "process_peak": 209829888
+      }
+    },
+    {
+      "name": "adapter",
+      "before": {
+        "rss": 163069952,
+        "uss": 117899264,
+        "process_peak": 163069952
+      },
+      "first_ns": 308819125,
+      "loaded": {
+        "rss": 336969728,
+        "uss": 156221440,
+        "process_peak": 337199104
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 377880576,
+        "uss": 156286976,
+        "process_peak": 377880576
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 492879872,
+        "uss": 156352512,
+        "process_peak": 492879872
+      }
+    },
+    {
+      "name": "trim160",
+      "before": {
+        "rss": 163086336,
+        "uss": 117915648,
+        "process_peak": 163086336
+      },
+      "first_ns": 169178292,
+      "loaded": {
+        "rss": 234291200,
+        "uss": 141328384,
+        "process_peak": 234504192
+      },
+      "panel": "c4c9d4d61707b3ce6b06ee68a4c4a39bbce205d04a6e14c6f9a71071110eea2d",
+      "warm": {
+        "rss": 275939328,
+        "uss": 141492224,
+        "process_peak": 275939328
+      },
+      "streams": {
+        "squad": "0f14808a213150dbbd884cd45a2f912c252ab55d98da6837587263ec50c6c101",
+        "esci": "d40b34f2712e72bbe20ed492db1aaf0a79221d27432089ea83a5e18d1bb79f26",
+        "physics": "a2ceb4c4e7b4c4aa05481049b0846d513a79605a38d454fb631ab8ace4f464a3",
+        "programmers": "bde062585f72ddb5cb317f6444baf04e6b0d27bd3f00c8d0127127a30d89c1ba"
+      },
+      "end": {
+        "rss": 365297664,
+        "uss": 141541376,
+        "process_peak": 365297664
+      }
+    },
+    {
+      "name": "trim260",
+      "before": {
+        "rss": 162643968,
+        "uss": 117473280,
+        "process_peak": 162643968
+      },
+      "first_ns": 197055167,
+      "loaded": {
+        "rss": 262569984,
+        "uss": 144867328,
+        "process_peak": 262766592
+      },
+      "panel": "d49b8ab670a6fbfdcf03980f3a1ecb65d64c4e9b652bacd270c7c97fa7ae3b9c",
+      "warm": {
+        "rss": 304365568,
+        "uss": 144965632,
+        "process_peak": 304365568
+      },
+      "streams": {
+        "squad": "2b5458f54cadda1f0322e3970b515261f83c0580cdf51482b771f4674127d1af",
+        "esci": "101c6d999ce797397603580d3aefe82997283ba2fd8895d4c00907bca5454bd3",
+        "physics": "2f068628fb66b3976261039c38cbb0ab3f523ba4f194fa33c5e7bc756a16ad95",
+        "programmers": "dd32f820d032c642551cd5e51f34952d9a449e0e83e4baef77d04db4c7bab863"
+      },
+      "end": {
+        "rss": 406863872,
+        "uss": 145031168,
+        "process_peak": 406863872
+      }
+    },
+    {
+      "name": "rows",
+      "before": {
+        "rss": 162889728,
+        "uss": 117719040,
+        "process_peak": 162889728
+      },
+      "first_ns": 296705417,
+      "loaded": {
+        "rss": 176914432,
+        "uss": 129368064,
+        "process_peak": 176996352
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 187875328,
+        "uss": 129515520,
+        "process_peak": 187875328
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 191791104,
+        "uss": 129646592,
+        "process_peak": 191791104
+      }
+    },
+    {
+      "name": "mapped_v1",
+      "before": {
+        "rss": 162840576,
+        "uss": 117669888,
+        "process_peak": 162840576
+      },
+      "first_ns": 22994375,
+      "loaded": {
+        "rss": 178307072,
+        "uss": 130826240,
+        "process_peak": 178503680
+      },
+      "panel": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359",
+      "warm": {
+        "rss": 193757184,
+        "uss": 131006464,
+        "process_peak": 193757184
+      },
+      "streams": {
+        "squad": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e",
+        "esci": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76",
+        "physics": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46",
+        "programmers": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+      },
+      "end": {
+        "rss": 206733312,
+        "uss": 131072000,
+        "process_peak": 206733312
+      }
+    },
+    {
+      "name": "adapter",
+      "before": {
+        "rss": 162906112,
+        "uss": 117735424,
+        "process_peak": 162906112
+      },
+      "first_ns": 310592583,
+      "loaded": {
+        "rss": 335953920,
+        "uss": 155205632,
+        "process_peak": 336166912
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 376930304,
+        "uss": 155336704,
+        "process_peak": 376930304
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 491929600,
+        "uss": 155402240,
+        "process_peak": 491929600
+      }
+    },
+    {
+      "name": "v1",
+      "before": {
+        "rss": 162889728,
+        "uss": 117719040,
+        "process_peak": 162889728
+      },
+      "first_ns": 24665708,
+      "loaded": {
+        "rss": 209108992,
+        "uss": 161955840,
+        "process_peak": 209682432
+      },
+      "panel": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359",
+      "warm": {
+        "rss": 209256448,
+        "uss": 162054144,
+        "process_peak": 209682432
+      },
+      "streams": {
+        "squad": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e",
+        "esci": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76",
+        "physics": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46",
+        "programmers": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+      },
+      "end": {
+        "rss": 209436672,
+        "uss": 162217984,
+        "process_peak": 209682432
+      }
+    },
+    {
+      "name": "trim160",
+      "before": {
+        "rss": 163856384,
+        "uss": 118685696,
+        "process_peak": 163856384
+      },
+      "first_ns": 147979042,
+      "loaded": {
+        "rss": 235143168,
+        "uss": 142180352,
+        "process_peak": 235372544
+      },
+      "panel": "c4c9d4d61707b3ce6b06ee68a4c4a39bbce205d04a6e14c6f9a71071110eea2d",
+      "warm": {
+        "rss": 276905984,
+        "uss": 142458880,
+        "process_peak": 276905984
+      },
+      "streams": {
+        "squad": "0f14808a213150dbbd884cd45a2f912c252ab55d98da6837587263ec50c6c101",
+        "esci": "d40b34f2712e72bbe20ed492db1aaf0a79221d27432089ea83a5e18d1bb79f26",
+        "physics": "a2ceb4c4e7b4c4aa05481049b0846d513a79605a38d454fb631ab8ace4f464a3",
+        "programmers": "bde062585f72ddb5cb317f6444baf04e6b0d27bd3f00c8d0127127a30d89c1ba"
+      },
+      "end": {
+        "rss": 366329856,
+        "uss": 142573568,
+        "process_peak": 366329856
+      }
+    },
+    {
+      "name": "demand",
+      "before": {
+        "rss": 163921920,
+        "uss": 118751232,
+        "process_peak": 163921920
+      },
+      "first_ns": 277541291,
+      "loaded": {
+        "rss": 179699712,
+        "uss": 131284992,
+        "process_peak": 179699712
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 244416512,
+        "uss": 131366912,
+        "process_peak": 244416512
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 408911872,
+        "uss": 131448832,
+        "process_peak": 408911872
+      }
+    },
+    {
+      "name": "trim360",
+      "before": {
+        "rss": 163020800,
+        "uss": 117850112,
+        "process_peak": 163020800
+      },
+      "first_ns": 239868250,
+      "loaded": {
+        "rss": 291618816,
+        "uss": 149127168,
+        "process_peak": 291782656
+      },
+      "panel": "ee5c2a82a71c8fe91d6f0c033fdf8600dac41fa543a716170f10f391e18f9dbe",
+      "warm": {
+        "rss": 332742656,
+        "uss": 149176320,
+        "process_peak": 332742656
+      },
+      "streams": {
+        "squad": "461d839032afe07a4ba98ac5b4d0e40bde895f0c82c672823afcba956595fdb5",
+        "esci": "26a841c7094dd3bd132cad73a804c32804f9656a66b88d5aa514b000ce65597e",
+        "physics": "bd6e9195ed27f8a87adb9a3a4b5c1756a701d6b0cced8cad6326218d5c68d71f",
+        "programmers": "0e4d9f3896fd7271997b7544cbb7a7a582533851ff6a423f1f586abc9961b2b2"
+      },
+      "end": {
+        "rss": 441548800,
+        "uss": 149241856,
+        "process_peak": 441548800
+      }
+    },
+    {
+      "name": "mapped_v1",
+      "before": {
+        "rss": 162873344,
+        "uss": 117702656,
+        "process_peak": 162873344
+      },
+      "first_ns": 26646792,
+      "loaded": {
+        "rss": 178274304,
+        "uss": 130793472,
+        "process_peak": 178438144
+      },
+      "panel": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359",
+      "warm": {
+        "rss": 193757184,
+        "uss": 131006464,
+        "process_peak": 193757184
+      },
+      "streams": {
+        "squad": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e",
+        "esci": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76",
+        "physics": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46",
+        "programmers": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+      },
+      "end": {
+        "rss": 207339520,
+        "uss": 131678208,
+        "process_peak": 207339520
+      }
+    },
+    {
+      "name": "trim160",
+      "before": {
+        "rss": 162906112,
+        "uss": 117735424,
+        "process_peak": 162906112
+      },
+      "first_ns": 151212416,
+      "loaded": {
+        "rss": 234192896,
+        "uss": 141230080,
+        "process_peak": 234422272
+      },
+      "panel": "c4c9d4d61707b3ce6b06ee68a4c4a39bbce205d04a6e14c6f9a71071110eea2d",
+      "warm": {
+        "rss": 275742720,
+        "uss": 141295616,
+        "process_peak": 275742720
+      },
+      "streams": {
+        "squad": "0f14808a213150dbbd884cd45a2f912c252ab55d98da6837587263ec50c6c101",
+        "esci": "d40b34f2712e72bbe20ed492db1aaf0a79221d27432089ea83a5e18d1bb79f26",
+        "physics": "a2ceb4c4e7b4c4aa05481049b0846d513a79605a38d454fb631ab8ace4f464a3",
+        "programmers": "bde062585f72ddb5cb317f6444baf04e6b0d27bd3f00c8d0127127a30d89c1ba"
+      },
+      "end": {
+        "rss": 365068288,
+        "uss": 141312000,
+        "process_peak": 365068288
+      }
+    },
+    {
+      "name": "adapter",
+      "before": {
+        "rss": 162676736,
+        "uss": 117506048,
+        "process_peak": 162676736
+      },
+      "first_ns": 297829458,
+      "loaded": {
+        "rss": 335724544,
+        "uss": 154976256,
+        "process_peak": 335921152
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 376619008,
+        "uss": 155025408,
+        "process_peak": 376619008
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 491634688,
+        "uss": 155107328,
+        "process_peak": 491634688
+      }
+    },
+    {
+      "name": "rows",
+      "before": {
+        "rss": 162856960,
+        "uss": 117686272,
+        "process_peak": 162856960
+      },
+      "first_ns": 276082958,
+      "loaded": {
+        "rss": 176930816,
+        "uss": 129384448,
+        "process_peak": 177012736
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 187858944,
+        "uss": 129499136,
+        "process_peak": 187858944
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 191856640,
+        "uss": 129712128,
+        "process_peak": 191856640
+      }
+    },
+    {
+      "name": "v1",
+      "before": {
+        "rss": 162840576,
+        "uss": 117669888,
+        "process_peak": 162840576
+      },
+      "first_ns": 22341291,
+      "loaded": {
+        "rss": 209010688,
+        "uss": 161857536,
+        "process_peak": 209567744
+      },
+      "panel": "da44524b16e3b2f6db275e08cbedb8c1cb2f51942f44a92b10b39c51e7328359",
+      "warm": {
+        "rss": 209289216,
+        "uss": 162086912,
+        "process_peak": 209567744
+      },
+      "streams": {
+        "squad": "7fac5185d0b1fc1dedef5d9c9dbb9a02b6f6d9b480f330ade6c3ff9abc93c59e",
+        "esci": "82d43d8361467507fd2577beb489a46f3d7e5eda4cec7712f3212d344d86ea76",
+        "physics": "c7006d4f41dbab1a48c36a78c635a72c339713bc0b477b4548cbc67fa0d9ba46",
+        "programmers": "dea62184f06b5878c06985d887359ce13a6c965bb199d4625e18892fc382c191"
+      },
+      "end": {
+        "rss": 209879040,
+        "uss": 162660352,
+        "process_peak": 209879040
+      }
+    },
+    {
+      "name": "demand",
+      "before": {
+        "rss": 163020800,
+        "uss": 117850112,
+        "process_peak": 163020800
+      },
+      "first_ns": 388092750,
+      "loaded": {
+        "rss": 177897472,
+        "uss": 129482752,
+        "process_peak": 177897472
+      },
+      "panel": "1fda7ad9dbf8bc266b847dd5b5993e2f2c5f645f3857a0b337b78cd947a0bbf9",
+      "warm": {
+        "rss": 242647040,
+        "uss": 129597440,
+        "process_peak": 242647040
+      },
+      "streams": {
+        "squad": "e340e25cb17a23b9030a613c613f5b7dbef58a091e20832b7adaa0234c48ccad",
+        "esci": "e0aa4e8bbc60ea1212362ad11eeca0b059964f9cbd5139fcb2494237d5f0b741",
+        "physics": "57edf744179c3c07933d4f4714e7396f931963eafab68c1efb3f05ef7784d65a",
+        "programmers": "e8131875a1be4fcad97bc174fd0db07cc9c98d1693f770c0f4fb2604bbe3144e"
+      },
+      "end": {
+        "rss": 407486464,
+        "uss": 130023424,
+        "process_peak": 407486464
+      }
+    },
+    {
+      "name": "trim360",
+      "before": {
+        "rss": 163020800,
+        "uss": 117850112,
+        "process_peak": 163020800
+      },
+      "first_ns": 231557000,
+      "loaded": {
+        "rss": 291667968,
+        "uss": 149176320,
+        "process_peak": 291799040
+      },
+      "panel": "ee5c2a82a71c8fe91d6f0c033fdf8600dac41fa543a716170f10f391e18f9dbe",
+      "warm": {
+        "rss": 332808192,
+        "uss": 149241856,
+        "process_peak": 332808192
+      },
+      "streams": {
+        "squad": "461d839032afe07a4ba98ac5b4d0e40bde895f0c82c672823afcba956595fdb5",
+        "esci": "26a841c7094dd3bd132cad73a804c32804f9656a66b88d5aa514b000ce65597e",
+        "physics": "bd6e9195ed27f8a87adb9a3a4b5c1756a701d6b0cced8cad6326218d5c68d71f",
+        "programmers": "0e4d9f3896fd7271997b7544cbb7a7a582533851ff6a423f1f586abc9961b2b2"
+      },
+      "end": {
+        "rss": 441663488,
+        "uss": 149356544,
+        "process_peak": 441663488
+      }
+    },
+    {
+      "name": "trim260",
+      "before": {
+        "rss": 162938880,
+        "uss": 117768192,
+        "process_peak": 162938880
+      },
+      "first_ns": 193308708,
+      "loaded": {
+        "rss": 262897664,
+        "uss": 145195008,
+        "process_peak": 263061504
+      },
+      "panel": "d49b8ab670a6fbfdcf03980f3a1ecb65d64c4e9b652bacd270c7c97fa7ae3b9c",
+      "warm": {
+        "rss": 304693248,
+        "uss": 145293312,
+        "process_peak": 304693248
+      },
+      "streams": {
+        "squad": "2b5458f54cadda1f0322e3970b515261f83c0580cdf51482b771f4674127d1af",
+        "esci": "101c6d999ce797397603580d3aefe82997283ba2fd8895d4c00907bca5454bd3",
+        "physics": "2f068628fb66b3976261039c38cbb0ab3f523ba4f194fa33c5e7bc756a16ad95",
+        "programmers": "dd32f820d032c642551cd5e51f34952d9a449e0e83e4baef77d04db4c7bab863"
+      },
+      "end": {
+        "rss": 407175168,
+        "uss": 145342464,
+        "process_peak": 407175168
+      }
+    }
+  ],
+  "seconds": 63.00835016698693
+}

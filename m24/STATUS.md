@@ -4,6 +4,8 @@
 
 The [private preview](CODEMAP.md#d25) reproduces U57 on this Mac. [Warm request medians](d19_speed.json) were 0.761 ms versus 0.753 ms with 4× oversampling and native rescoring. Files total 507 MB. We did not release a model or change the paper.
 
+The [low-memory prototype](EDGE.md) added 44 MB of RSS after the development stream. It reproduced the original V2 vectors. Warm median top-10 latency rose 2.8% over V1. Cold reads remain a risk.
+
 A future cycle should address the 32-term cutoff and [release checks](INPUTS.md). Require fresh evaluation data. Keep T1, enterprise and full BEIR out of selection.
 
 See [findings](V2.md), [log](LOG.md), [code map](CODEMAP.md), and [instructions](../instructions-m24.md).
