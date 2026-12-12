@@ -1,9 +1,9 @@
 # M15.1 status
 
-**State:** closed 2026-12-11 (owner stopped at eight of 26 towers; the effect was consistent and the goal was the learning).
+**State:** complete 2026-12-11 (all 26 towers plus released Zero v1).
 
-**Outcome:** serve-time query centering raised all eight fitted tables (mean +0.042 nDCG@10 on SciFact, NFCorpus, ArguAna, SCIDOCS); the gain grows with teacher anisotropy. Centering the teacher lowers it. Centered fidelity predicts table quality; raw cosine does not. Fit-time centering is a no-op for this ridge. Card C34, LEARNINGS L49, `results/m15_1_isotropy.json`.
+**Outcome:** serve-time query centering raised 24 of 26 fitted tables (mean +0.053 nDCG@10 on SciFact, NFCorpus, ArguAna, SCIDOCS; +0.042 against the published tables). Teacher centering lowers the teacher. Centered fidelity predicts retention; raw cosine does not. Teacher-to-table rank agreement rises from +0.20 to +0.50. Released Zero v1 (trained) does not gain. Card C34, LEARNINGS L49, `results/m15_1_isotropy.json`, `results/m15_1_released_zero.json`.
 
-**Open, not scheduled:** Stella and released Zero v1 untested; larger towers untested; e5-base-v2, e5-base-v1 and gte-base tables fit 0.027-0.049 below E8x (teachers match; cause open, likely the stand-in fit list).
+**Open, not scheduled:** eight refit tables fall 0.02-0.05 below E8/E8x (teachers match; likely the stand-in fit list).
 
-**Reopen with:** `M7_ENCODER=<tower> .venv-mac/bin/python m15src/m15_1_isotropy.py one <tower>` (needs `fitlist` first; the watermark env vars from `work/m15_1/run_all.sh`).
+**Reopen with:** `.venv-mac/bin/python m15src/m15_1_isotropy.py fitlist`, then `work/m15_1/run_all.sh`.

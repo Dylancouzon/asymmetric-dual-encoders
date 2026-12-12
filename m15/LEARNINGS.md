@@ -460,11 +460,11 @@ L04/L05/L08/L09 offer a construction-focused alternative paper. L21 offers a nar
 
 ### L49. A fitted table inherits the teacher's mean query vector in full but shrinks the rest; centering at serve time recovers part of the loss
 
-- **Observation:** On eight towers, subtracting the teacher's mean query vector from each table query vector and renormalizing raised four-set nDCG@10 on all eight (mean +0.042; +0.002 on isotropic minilm-l6, +0.056 to +0.072 on the most anisotropic). Centering the teacher lowered every teacher. Table rankings gave about twice the teacher's share of top-10 slots to the most frequent 1% of documents. Centered cosine fidelity tracked table quality (Spearman +0.86); raw cosine ran the other way (-0.62), which explains why the paper's raw-similarity predictor failed.
-- **Decision:** Owner stopped the sweep at eight of 26 towers (2026-12-11): the effect is consistent and the goal was the learning. Fit-time centering is a no-op for this ridge (algebra, 1e-14 check), so only serve-time centering matters.
-- **Evidence:** C34, MEASUREMENTS E26, `results/m15_1_isotropy.json`.
-- **Strength/reach:** Exploratory, eight towers up to 768 dimensions, four of six sets; Stella and released Zero untested; three towers' tables did not reproduce E8x (0.027-0.049 low, cause open), though their centered scores still exceed the published tables.
-- **Use:** Paper Section 2 can name a mechanism for "teacher quality does not predict table quality" and state centering as a cheap serve-time fix, labelled exploratory.
+- **Observation:** Over 26 towers, subtracting the teacher's mean query vector from each fitted-table query vector and renormalizing raised four-set nDCG@10 on 24 (mean +0.053, tower bootstrap [+0.039, +0.067]); the two misses are near-isotropic minilm variants (-0.002, -0.000). Against the paper's published tables the centered tables score +0.042 on average. Centering the teacher lowered it (-0.010). Teacher-to-table rank agreement rose from +0.20 to +0.50. Centered cosine fidelity tracks retention (Spearman +0.81); raw cosine does not (-0.13), which is why the paper's raw-similarity predictor failed. Stella's table still ranks first after centering (+0.014). The released Zero v1, a trained table, did not gain (0.4205 to 0.4175).
+- **Decision:** Fit-time centering is a no-op for this ridge (algebra, 1e-14 check), so only serve-time centering matters. A trained table can learn the offset itself, as Zero shows; the fix is for closed-form fits. Paper Section 2 gets corrections and one exploratory paragraph (owner, 2026-12-11).
+- **Evidence:** C34, MEASUREMENTS E26, `results/m15_1_isotropy.json`, `results/m15_1_released_zero.json`.
+- **Strength/reach:** Exploratory, four of six sets, related checkpoints; eight refit tables fall 0.02-0.05 below the published ones (stand-in fit list), though the gain holds on the 18 that reproduce (+0.041, 16 of 18). Correlation across towers, not a controlled cause.
+- **Use:** Paper Section 2.
 
 ## Work that could materially strengthen a claim
 
