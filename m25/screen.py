@@ -30,7 +30,7 @@ def fits():
     return inputs,state
 
 
-def variants(z,state):
+def variants(z,state,texts):
     x = z["x"].astype(float)
     for power in [.85,1.15]:
         yield f"power{power}",0,norm(np.sign(x)*np.abs(x)**power)
@@ -60,11 +60,10 @@ def estimate(point,draws):
     return [float(point),*np.percentile(draws,[2.5,97.5]).tolist()]
 
 
-def main():
-    inputs,state = fits()
+def evaluate(tag,inputs,state,generate):
     rng = np.random.default_rng(251212)
     start = time.monotonic()
-    result = dict(scope="adaptive development only",source=sha(__file__),training=sha("m24/u56.json"),
+    result = dict(scope="adaptive development only",source=sha(__file__),training=sha("m24/u56.json") if tag=="screen" else inputs["source"],
                   inputs=inputs,draws=10000,seed=251212,tasks={},arms={})
     boot,points,records = [],[],{}
     for task in TASKS:
@@ -77,7 +76,7 @@ def main():
         assert rec["ranking"]==base["ranking"] and np.array_equal(original,z["y"])
         table = dict(baseline=base,variants={})
         delta = {}
-        for name,seed,q in variants(z,state):
+        for name,seed,q in generate(z,state,texts):
             if time.monotonic()-start>600:
                 raise RuntimeError("screen cap")
             y,record = score(q,d,gold)
@@ -102,11 +101,12 @@ def main():
         arm["seed_sd"]=float(np.std(means,ddof=1)) if len(means)>1 else None
         arm["advance"]=bool(arm["macro"][0]>=.003 and min(arm[t][0] for t in TASKS)>=0 and min(means)>0)
         print(name,arm["macro"],arm["advance"],flush=True)
-    with (ROOT/"delta.npz").open("xb") as f:
+    dest = ROOT/("delta.npz" if tag=="screen" else f"{tag}_delta.npz")
+    with dest.open("xb") as f:
         np.savez_compressed(f,**records)
-    result["paired"]=sha(ROOT/"delta.npz")
-    save(ROOT/"screen.json",result)
+    result["paired"]=sha(dest)
+    save(ROOT/f"{tag}.json",result)
 
 
 if __name__=="__main__":
-    main()
+    evaluate("screen",*fits(),variants)
