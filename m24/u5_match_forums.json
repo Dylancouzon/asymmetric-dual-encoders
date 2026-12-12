@@ -1,0 +1,96 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "training": "8ff593a880941b120c942cdf51f09afdab6ff2638959d84ffe0b0b6e78836efa",
+      "initial_run": "e6cd251b7b1bf7a4804d679a75f3de2a7315d7368080850e18f68746f7c212b9",
+      "lr": 3275.332594513893,
+      "target": 0.04760481044650078,
+      "actual": 0.047608632594347
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "matched": "9757068463ec00489b1c100e7a228dd4c9c19f2c3dc623b6543e408c86c027bc"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "physics": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 1039,
+        "positives": 1933,
+        "sources": {
+          "work/dev/cqadup-physics.json": "0c4cca861b59641f5ecd95c6f893d5297de362ea8d24dee6b3a09868e9441ec8"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "f6f541cf5462a12c382573850623bf955e6e35eecb5688e7eefb7ad7e4e6b8bf",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5996596680947146,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "matched": {
+          "ndcg10": 0.5998954678633717,
+          "delta": 0.0002357997686572721,
+          "wins": 58,
+          "losses": 63
+        }
+      }
+    },
+    "programmers": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 876,
+        "positives": 1675,
+        "sources": {
+          "work/dev/cqadup-programmers.json": "f7a07fdbc38e48a255f861edce266584e03baaa3660446c0e8d02602bd51cb5f"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "ffe710a34514820388dcd8a200f8a94f998b0dab6fb60ea9f7f93dfce576fc83",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5327370431128645,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "matched": {
+          "ndcg10": 0.5344006643557455,
+          "delta": 0.0016636212428809759,
+          "wins": 71,
+          "losses": 52
+        }
+      }
+    }
+  },
+  "paired_sha256": "705f736b98cf2d2717b1af1cd0c3aa1ac34caca6e39cdf340936fcd19c280ba2"
+}

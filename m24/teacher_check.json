@@ -1,0 +1,113 @@
+{
+  "status": "Exploratory diagnostic only",
+  "tasks": {
+    "squad": {
+      "inputs": {
+        "n_docs": 10570,
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "query_order": "80adaa9ca9bffca27d16c63943112de4d2291cc4de030669260f6a32ad43b127",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "script": "ac80855522a88792d7cb9633a6e377b50dc40174b1404aab422b0f12c49d787d",
+        "torch": "2.8.0",
+        "sha256": "782cf76785b7a01f177df3de800561b446b8edc78ff5331a1d3f513114e1adf2",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a"
+      },
+      "v1_ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "n": 10570,
+      "groups": 48,
+      "stella": 0.8781999808886194,
+      "v1": 0.8293651630468214,
+      "delta": 0.04883481784179795,
+      "interval": [
+        0.04153370428098246,
+        0.055761974455464144
+      ],
+      "better": 1936,
+      "worse": 785,
+      "positive": 0.0702625635025225,
+      "negative": -0.021427745660724536
+    },
+    "esci": {
+      "inputs": {
+        "n_docs": 1024,
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "query_order": "b5ea3f344d5fcfdb2799a6d1e9d18361dcc340460008721b5241d490817f18b1",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "script": "ac80855522a88792d7cb9633a6e377b50dc40174b1404aab422b0f12c49d787d",
+        "torch": "2.8.0",
+        "sha256": "9e132c95e7ab97a7d06ae5b173282730938540d00b74474d750a19ba53e43abb",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a"
+      },
+      "v1_ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "n": 1024,
+      "groups": 1024,
+      "stella": 0.7769545446538164,
+      "v1": 0.7471113753476457,
+      "delta": 0.029843169306170647,
+      "interval": [
+        0.021129314879806845,
+        0.0390109664446245
+      ],
+      "better": 356,
+      "worse": 252,
+      "positive": 0.04997442768784059,
+      "negative": -0.02013125838166994
+    },
+    "physics": {
+      "inputs": {
+        "n_docs": 1039,
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "query_order": "97b91b017a01f45c94a99d79f9b79710c72359b05d0f96c1a99316aa1ae3013f",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "script": "ac80855522a88792d7cb9633a6e377b50dc40174b1404aab422b0f12c49d787d",
+        "torch": "2.8.0",
+        "sha256": "8e547e09fd5abbb8af9377a30cce0d1d493aae8d4acf4c2d295b0626b6e28df4",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a"
+      },
+      "v1_ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "n": 1039,
+      "groups": 1039,
+      "stella": 0.7070069876162589,
+      "v1": 0.5996596680947146,
+      "delta": 0.10734731952154435,
+      "interval": [
+        0.09327189957953423,
+        0.1226956130531632
+      ],
+      "better": 397,
+      "worse": 100,
+      "positive": 0.1284683886375986,
+      "negative": -0.02112106911605426
+    },
+    "programmers": {
+      "inputs": {
+        "n_docs": 876,
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "query_order": "a4cab441cdca71b2d8fdf3e818ddf3755741f54059b8a051a389600b4aed0839",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "script": "ac80855522a88792d7cb9633a6e377b50dc40174b1404aab422b0f12c49d787d",
+        "torch": "2.8.0",
+        "sha256": "84c54e93be436fdac2324dbdf057c72893f4facab36cbedff3130e8dbb285977",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a"
+      },
+      "v1_ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "n": 876,
+      "groups": 876,
+      "stella": 0.6667351378637126,
+      "v1": 0.5327370431128645,
+      "delta": 0.13399809475084815,
+      "interval": [
+        0.11685817295260191,
+        0.15174958048013554
+      ],
+      "better": 391,
+      "worse": 75,
+      "positive": 0.15658032423798765,
+      "negative": -0.022582229487139505
+    }
+  },
+  "scores": "88a4bc494eb1ad1e217b86443811392bbb3842ded42b89a338c344a92dd296e5",
+  "script": "ac80855522a88792d7cb9633a6e377b50dc40174b1404aab422b0f12c49d787d",
+  "scorer": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+  "intervals": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1"
+}

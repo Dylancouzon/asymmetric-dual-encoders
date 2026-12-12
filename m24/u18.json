@@ -1,0 +1,185 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "union": 0.8338361856813137,
+        "bias": 0.8384951786618576,
+        "compiled": 0.8388217274054505,
+        "union_rules": 0.8396280825398507
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "union": 0.7547580446668367,
+        "bias": 0.751703629335949,
+        "compiled": 0.753299134913557,
+        "union_rules": 0.7548238198948588
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "union": 0.6054560735433068,
+        "bias": 0.60883217075483,
+        "compiled": 0.6093625686805975,
+        "union_rules": 0.6088968221057562
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "union": 0.5426396330885467,
+        "bias": 0.5384755260133353,
+        "compiled": 0.5417966659734251,
+        "union_rules": 0.5455751042655738
+      }
+    }
+  },
+  "script": "d3618e0d1b51fa2f4dde8a54f6aeb1bbe1e6a0386a0f1efb6c38b4e390e5b939",
+  "u16": "2a3d151a8b56611209fc0c2c0438b36a56992c41a5d147a29b2fcde27e8082d6",
+  "n": 65536,
+  "source": "85b45c94908ae46106036d1b2bbd1b350c80ad172094c6051e6cc9c3dad29ba5",
+  "sample": "0fcedbe37ed5a33545a617fcd1e0a45106a4e596f3ae7c777c8cb85f8bb6a8c4",
+  "relative_error": 3.952978857870095e-15,
+  "models": {
+    "bias": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "10f0fd7d3c2ef841f63d182cb3b41e9df3148906c7c02d5509cfe9b1bc5909dd"
+    },
+    "compiled": {
+      "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+      "model.safetensors": "f073bc80e5266fc2e897cd95c30b1a3fb87621d03cdebc22e42249fa46138c23"
+    }
+  },
+  "warm_us_median_p95": {
+    "v1": [
+      32.0,
+      45.44364999999999
+    ],
+    "union": [
+      34.333,
+      47.94364999999999
+    ],
+    "compiled": [
+      37.292,
+      51.76259999999999
+    ],
+    "union_rules": [
+      116.604,
+      149.22095
+    ]
+  },
+  "changes": {
+    "bias minus v1": [
+      0.007158313790981453,
+      0.004216543391448007,
+      0.010082909091138254
+    ],
+    "bias minus union": [
+      0.00020414194649198865,
+      -0.001979241630350609,
+      0.0024382114454236927
+    ],
+    "bias minus union_rules": [
+      -0.002854331010016881,
+      -0.004716896687549948,
+      -0.0009776487690215329
+    ],
+    "compiled minus v1": [
+      0.008601711842745946,
+      0.005645593058475477,
+      0.011678632153441695
+    ],
+    "compiled minus union": [
+      0.001647539998256483,
+      -0.0007452163353253045,
+      0.004001988787960623
+    ],
+    "compiled minus union_rules": [
+      -0.001410932958252384,
+      -0.00270811659644268,
+      -0.000152653946387624
+    ],
+    "compiled minus bias": [
+      0.001443398051764495,
+      -0.0003057042532538537,
+      0.003273430493385406
+    ]
+  },
+  "paired": "2116372c1cc081ddbba874f247ea2ffdfe48f9ff9438128a8643662c10d0f618"
+}

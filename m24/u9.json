@@ -1,0 +1,258 @@
+{
+  "label": "Exploratory development. Paired pointwise 95% intervals.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "project": "f8cad991004c5171ae70094973f1b41959ef75aa2d49447a16aa07fd2ba96e2b",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "inputs": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "models": {
+    "linear": "27a52695979d218ccfda6b723b42391a882ae56994044c98f701fdacccaebe61",
+    "views": "a6d3ec298e70cf0ab0722b0b2bd91d476ee31156294ffddad1d629528c7a730e",
+    "order": "d86e32b5ab1acd66431ebc7aae2d58eae449b8c5ff4c91ad793a07648e8daead",
+    "slope": "442d7876f641ddb44d642b0fa102f655759065fd8c86ca8df9f9c296e6c63bba"
+  },
+  "fits": {
+    "linear": {
+      "validation_cosine": {
+        "16.0": 0.9014263153076172,
+        "64.0": 0.8974655866622925,
+        "256.0": 0.8923385143280029
+      },
+      "ridge": 16.0,
+      "solve_error": 4.963404762747814e-07,
+      "max_abs_fold_error": 1.6391277313232422e-07,
+      "quantized_cosine": 0.9999777674674988
+    },
+    "views": {
+      "validation_cosine": {
+        "16.0": 0.9042946100234985,
+        "64.0": 0.9006657600402832,
+        "256.0": 0.8966783881187439
+      },
+      "ridge": 16.0,
+      "solve_error": 9.834615184445283e-07,
+      "max_abs_fold_error": 4.023313522338867e-07,
+      "quantized_cosine": 0.9999780058860779
+    },
+    "order": {
+      "validation_cosine": {
+        "16.0": 0.9042772054672241,
+        "64.0": 0.9010016322135925,
+        "256.0": 0.8969563841819763
+      },
+      "ridge": 16.0,
+      "solve_error": 1.205768967338372e-06,
+      "max_abs_fold_error": 4.246830940246582e-07,
+      "quantized_cosine": 0.9999778270721436
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "order": 0.8311365717837071,
+        "u7": 0.8358191706075253,
+        "linear": 0.8329030528722023,
+        "linear_rules": 0.8155534445690532,
+        "views": 0.8311661793484553,
+        "views_rules": 0.8139960496482576
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "order": 0.7432037345358184,
+        "u7": 0.7460207641338601,
+        "linear": 0.7447935975887434,
+        "linear_rules": 0.7393986808256083,
+        "views": 0.7437060368683213,
+        "views_rules": 0.7389628476365742
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "order": 0.6047930807011408,
+        "u7": 0.6025155524195344,
+        "linear": 0.6030081097351883,
+        "linear_rules": 0.5866311886939289,
+        "views": 0.6041048358049894,
+        "views_rules": 0.5886886239785677
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "order": 0.5280796690514704,
+        "u7": 0.5343587902330807,
+        "linear": 0.5280386794065891,
+        "linear_rules": 0.5152929595695295,
+        "views": 0.5271109804844949,
+        "views_rules": 0.5153473388772285
+      }
+    }
+  },
+  "validation_rows": [
+    1637,
+    1250,
+    1311,
+    1288
+  ],
+  "lex_query": {
+    "n_docs": 30522,
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "sha256": "1232f1dc8b38974eb2deb74a92e015d796dedf156686ca9de3a65e658b3b8843",
+    "dtype": "fp16 MPS, fp32 output",
+    "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "torch": "2.8.0"
+  },
+  "lex_doc": {
+    "n_docs": 30522,
+    "prefix": "",
+    "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "sha256": "fc81a61ac20bdee63ac149cdb6049e9bd4e4580883bbcb0e690aa6cba4bfe556",
+    "dtype": "fp16 MPS, fp32 output",
+    "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "torch": "2.8.0"
+  },
+  "reversal_l2": 0.08389819413423538,
+  "changes": {
+    "linear minus v1": [
+      -3.245249983073548e-05,
+      -0.0024494146084223923,
+      0.002359442428814219
+    ],
+    "linear minus u7": [
+      -0.0024927094478193125,
+      -0.004071801880739758,
+      -0.0008425827819168924
+    ],
+    "views minus v1": [
+      -0.0006963042739463631,
+      -0.0032745519783385323,
+      0.0018911258297290936
+    ],
+    "views minus u7": [
+      -0.003156561221934942,
+      -0.005019595584796878,
+      -0.0012652993514605459
+    ],
+    "order minus v1": [
+      -0.000415048382477324,
+      -0.0029659044287364614,
+      0.0022088256936241613
+    ],
+    "order minus u7": [
+      -0.0028753053304659028,
+      -0.004781408223710199,
+      -0.0008429228958352958
+    ],
+    "linear_rules minus v1": [
+      -0.012999243985981544,
+      -0.016609492294044563,
+      -0.009213620891416962
+    ],
+    "linear_rules minus u7": [
+      -0.015459500933970128,
+      -0.018033016038792305,
+      -0.012768146112235274
+    ],
+    "views_rules minus v1": [
+      -0.012969597365354558,
+      -0.016725709970077496,
+      -0.009160980725233959
+    ],
+    "views_rules minus u7": [
+      -0.015429854313343148,
+      -0.018111602239957475,
+      -0.01272652869265757
+    ],
+    "views minus linear": [
+      -0.0006638517741156298,
+      -0.0020209968326249644,
+      0.0006227007993509083
+    ],
+    "order minus views": [
+      0.0002812558914690394,
+      -0.0007419665815949247,
+      0.0012793936772244458
+    ],
+    "linear_rules minus linear": [
+      -0.012966791486150814,
+      -0.01549126040777471,
+      -0.010572643492332346
+    ],
+    "views_rules minus views": [
+      -0.012273293091408203,
+      -0.014744349721052317,
+      -0.009870297036531556
+    ]
+  },
+  "paired": "ade16af746bcc9c9e2ff795aaee725b154a44a8b340cfe6c405367b50c81977b"
+}

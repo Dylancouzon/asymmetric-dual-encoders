@@ -1,0 +1,27 @@
+{
+  "points": 57638,
+  "n": 648,
+  "passes": 3,
+  "ef": 64,
+  "oversampling": 2,
+  "binary_rescore": true,
+  "source": "work/m15/e16-quantization-pilot/storage",
+  "script_sha": "d262024bd8f3cab6d576f0a7a487ffead3c9419e21439e4643230d98d7edc127",
+  "qdrant_sha": "967ce05dac592ede582072f0c335f3c2d095dfe4dd21ab370b89d7d9158d6cc4",
+  "fastembed": "523b86d6532c02ef60631d4936533ba02c455d6f",
+  "v1": {
+    "ndcg10": 0.3580206972364845,
+    "p50_ms": 0.5672705,
+    "p95_ms": 0.6411186999999999
+  },
+  "folded": {
+    "ndcg10": 0.39928463296492267,
+    "p50_ms": 0.5651459999999999,
+    "p95_ms": 0.6367535
+  },
+  "delta": 0.041263935728438124,
+  "paired95": [
+    0.028639148451402936,
+    0.053501194460386536
+  ]
+}

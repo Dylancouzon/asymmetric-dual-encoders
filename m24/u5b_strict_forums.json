@@ -1,0 +1,163 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "data": {
+        "revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+        "source": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+        "n_docs": 2048,
+        "n_queries": 8192,
+        "ids": "2de5a2d996c1856bd0c84837b3a4751dca80463332f90e14cea06c353ec6bc1f",
+        "script": "4d36456ac62934ce6d321684587425c35b16fdb54d6c94718fd1b5dcb41508a0",
+        "filters": "6252185607d4d02d6769f8f5cd12530c8646f6ac5135fc143174c77a126b20cb",
+        "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+        "half": 0,
+        "repeat_script": "b45c849e759ed7535ddac62ea4ab87c5005f1a1b6fe0b7bad20d9dc67ecef2ce",
+        "n_articles": 221,
+        "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "teacher_code": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0",
+        "precision": "MPS fp16, float32 output",
+        "queries": {
+          "sha": "ba69007c07038e490fb2715fc3db1ca41c161d561f9771923f9ddfbb7d24d1c3",
+          "order": "80b05cebf30b2cc204ce320afa0bfdbe5c018caa9bc5b45444994ca83ae87115"
+        },
+        "docs": {
+          "sha": "6678d61cde6c44f9edd7d8ff1490871ac4ca7bec95d48c2991540a48b2d5a26d",
+          "order": "08620c27b11ad9cbe17c03d20695f453728accc235e409aa4a3e4ad1dea0cc50"
+        },
+        "pairs": "02f16d048b29b6b21f1d774088b202e8eafba7afdd7222d2225a57253755bb45",
+        "kept_queries": 6492,
+        "overlap": "2471694068d0386e12275187515f1208e15cf00c8f23382d691d725924e1f3cd",
+        "strict": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b"
+      },
+      "training": "b6626e26989fd1b0698397da47cd87b74d74aefc88da99b87d3dedfdad882d70",
+      "shared": "7ec1a6fd2dbfe8faac7dbbf00966935d59c38c86d135d136c9b77e253743e7d9",
+      "diagnostic": {
+        "v1_wrong": 864,
+        "teacher_wrong": 915,
+        "teacher_fixes": 264,
+        "teacher_breaks": 315
+      },
+      "lr": 2291.171630859375,
+      "steps": 4,
+      "seed": 20261211,
+      "temperature": 0.05,
+      "active_rows": 9396,
+      "runs": {
+        "labels": {
+          "teacher_queries": 0,
+          "hard_weight_sum": 6492,
+          "drift": 0.043305326253175735,
+          "train_wrong_before_export": 397
+        },
+        "every": {
+          "teacher_queries": 6492,
+          "hard_weight_sum": 6492,
+          "drift": 0.04812544584274292,
+          "train_wrong_before_export": 390
+        }
+      }
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "labels": "dfe05795ddc3ee2efbba9d91dbbd9ecb371f464f20857ac0c7ec4c7b2f5a9730",
+      "every": "6bce36036906f79ea6cf796fed3760e8300618f6baa2e6b79f5aba810bd77fdf"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "physics": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 1039,
+        "positives": 1933,
+        "sources": {
+          "work/dev/cqadup-physics.json": "0c4cca861b59641f5ecd95c6f893d5297de362ea8d24dee6b3a09868e9441ec8"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "f6f541cf5462a12c382573850623bf955e6e35eecb5688e7eefb7ad7e4e6b8bf",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5996596680947146,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.6006497324264223,
+          "delta": 0.0009900643317076443,
+          "wins": 55,
+          "losses": 55
+        },
+        "every": {
+          "ndcg10": 0.6013608822861197,
+          "delta": 0.0017012141914053347,
+          "wins": 62,
+          "losses": 55
+        }
+      }
+    },
+    "programmers": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 876,
+        "positives": 1675,
+        "sources": {
+          "work/dev/cqadup-programmers.json": "f7a07fdbc38e48a255f861edce266584e03baaa3660446c0e8d02602bd51cb5f"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "ffe710a34514820388dcd8a200f8a94f998b0dab6fb60ea9f7f93dfce576fc83",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5327370431128645,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "labels": {
+          "ndcg10": 0.5331971654175881,
+          "delta": 0.0004601223047236106,
+          "wins": 62,
+          "losses": 56
+        },
+        "every": {
+          "ndcg10": 0.5328074873300627,
+          "delta": 7.04442171981658e-05,
+          "wins": 61,
+          "losses": 57
+        }
+      }
+    }
+  },
+  "paired_sha256": "49ba6d8e59f5fe62cb0ab3712a4a331cd3a92a7ef6d337ef86e74fc922bb9f6f"
+}

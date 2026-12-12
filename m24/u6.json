@@ -1,0 +1,185 @@
+{
+  "status": "Exploratory query lookup prototype. No online teacher.",
+  "model": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+  "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+  "script": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+  "overlap": "2471694068d0386e12275187515f1208e15cf00c8f23382d691d725924e1f3cd",
+  "scorer": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+  "training": {
+    "inputs": {
+      "u4": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 5,
+        "any_four": 9,
+        "kept": 8183,
+        "total": 8192,
+        "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+      },
+      "u5": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 596,
+        "any_four": 1791,
+        "kept": 6401,
+        "total": 8192,
+        "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+      },
+      "u5b": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 628,
+        "any_four": 1700,
+        "kept": 6492,
+        "total": 8192,
+        "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+      },
+      "u5c": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 631,
+        "any_four": 1939,
+        "kept": 6253,
+        "total": 8192,
+        "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+      }
+    },
+    "n": 27329,
+    "ridge": 256.0,
+    "seed": 20261211,
+    "extra": "717b1168567bc7529573270c2f8f13432d08d56198f680e103ad019ff5a14908",
+    "extra_bytes": 4965080
+  },
+  "tasks": {
+    "squad": {
+      "docs": "d9f9954968fd7feaac6e7dcfca9844bbc7665141dedfa5ebd56f81a6d94b9535",
+      "teacher": "782cf76785b7a01f177df3de800561b446b8edc78ff5331a1d3f513114e1adf2",
+      "ref": "863e841602c8854c1b4d1b45e4ba106e882ea30e181debb1845229c1d35f1527",
+      "scores": {
+        "v1": {
+          "ndcg": 0.8293651630468214,
+          "delta": 0.0,
+          "cosine": 0.7488570809364319
+        },
+        "mean": {
+          "ndcg": 0.8286618533786927,
+          "delta": -0.0007033096681287878,
+          "cosine": 0.7865660190582275
+        },
+        "bag": {
+          "ndcg": 0.8280922630387493,
+          "delta": -0.0012729000080721209,
+          "cosine": 0.7873054146766663
+        },
+        "ordered": {
+          "ndcg": 0.8283974828204523,
+          "delta": -0.0009676802263690166,
+          "cosine": 0.7868473529815674
+        }
+      }
+    },
+    "esci": {
+      "docs": "e9f770b0618290822eb29c5d3b52e3a5c0068e201881e5784785f5e3ef5f0404",
+      "teacher": "9e132c95e7ab97a7d06ae5b173282730938540d00b74474d750a19ba53e43abb",
+      "ref": "863e841602c8854c1b4d1b45e4ba106e882ea30e181debb1845229c1d35f1527",
+      "scores": {
+        "v1": {
+          "ndcg": 0.7471113753476457,
+          "delta": 0.0,
+          "cosine": 0.8592948913574219
+        },
+        "mean": {
+          "ndcg": 0.7470891591184676,
+          "delta": -2.2216229178016115e-05,
+          "cosine": 0.8787319660186768
+        },
+        "bag": {
+          "ndcg": 0.7465113731448517,
+          "delta": -0.0006000022027940034,
+          "cosine": 0.8831664323806763
+        },
+        "ordered": {
+          "ndcg": 0.7467424301949604,
+          "delta": -0.00036894515268528263,
+          "cosine": 0.8830342292785645
+        }
+      }
+    },
+    "physics": {
+      "docs": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+      "teacher": "8e547e09fd5abbb8af9377a30cce0d1d493aae8d4acf4c2d295b0626b6e28df4",
+      "ref": "1f9ed010ba79b855dd484f090d73d1f9d613485bc38a1c20da8e3b9d6d362dca",
+      "scores": {
+        "v1": {
+          "ndcg": 0.5996596680947146,
+          "delta": 0.0,
+          "cosine": 0.7358153462409973
+        },
+        "mean": {
+          "ndcg": 0.6011184419177256,
+          "delta": 0.0014587738230111538,
+          "cosine": 0.7634709477424622
+        },
+        "bag": {
+          "ndcg": 0.6003671284728889,
+          "delta": 0.000707460378174313,
+          "cosine": 0.7630560994148254
+        },
+        "ordered": {
+          "ndcg": 0.6014279746157405,
+          "delta": 0.0017683065210259696,
+          "cosine": 0.7626685500144958
+        }
+      }
+    },
+    "programmers": {
+      "docs": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+      "teacher": "84c54e93be436fdac2324dbdf057c72893f4facab36cbedff3130e8dbb285977",
+      "ref": "1f9ed010ba79b855dd484f090d73d1f9d613485bc38a1c20da8e3b9d6d362dca",
+      "scores": {
+        "v1": {
+          "ndcg": 0.5327370431128645,
+          "delta": 0.0,
+          "cosine": 0.6962221264839172
+        },
+        "mean": {
+          "ndcg": 0.5285712579880286,
+          "delta": -0.004165785124835902,
+          "cosine": 0.725899338722229
+        },
+        "bag": {
+          "ndcg": 0.5265676867308615,
+          "delta": -0.006169356382003085,
+          "cosine": 0.725644052028656
+        },
+        "ordered": {
+          "ndcg": 0.5268397887582752,
+          "delta": -0.005897254354589379,
+          "cosine": 0.724983274936676
+        }
+      }
+    }
+  },
+  "macro": {
+    "mean": [
+      -0.0008581342997828882,
+      -0.002515291721443275,
+      0.0008531990043467358
+    ],
+    "bag": [
+      -0.0018336995536737245,
+      -0.003593794981900962,
+      -6.230024759071063e-05
+    ],
+    "ordered": [
+      -0.0013663933031544278,
+      -0.00309393550451309,
+      0.0004187671802178081
+    ]
+  },
+  "paired": "016efa3dcd64afede56beeae365bab175127a9435f180d32e8a7de9738f63240"
+}

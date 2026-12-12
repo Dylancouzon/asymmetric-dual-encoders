@@ -1,0 +1,192 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "stella": 0.8781999808886194,
+        "bag": 0.8335231756193308,
+        "words": 0.857700844520764
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "stella": 0.7769545446538164,
+        "bag": 0.7394317480007331,
+        "words": 0.7703271514354673
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "stella": 0.7070069876162589,
+        "bag": 0.6281600380850696,
+        "words": 0.6598824310078621
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "stella": 0.6667351378637126,
+        "bag": 0.5754430781520369,
+        "words": 0.6087777530480147
+      }
+    }
+  },
+  "probe": {
+    "script": "9fd25ed0eaf5cb8a03a6cda9a94338b36463f6c2d1c10fd90e3e02d6c7ae0fda",
+    "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "seed": 20261211,
+    "torch": "2.8.0",
+    "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "tasks": {
+      "squad": {
+        "n": 10570,
+        "truncated": 0,
+        "teacher": "782cf76785b7a01f177df3de800561b446b8edc78ff5331a1d3f513114e1adf2",
+        "min_control_cosine": 0.9999995231628418,
+        "files": {
+          "bag": "44cdc76124314613e49da0262420aa7f1d1d38e296fa8676700f7c0a6dca0106",
+          "words": "05d458503d39d65a7de5c7eff4ba0de4d733c1e0fbdce0230848d23947666da2"
+        }
+      },
+      "esci": {
+        "n": 1024,
+        "truncated": 0,
+        "teacher": "9e132c95e7ab97a7d06ae5b173282730938540d00b74474d750a19ba53e43abb",
+        "min_control_cosine": 0.9999997615814209,
+        "files": {
+          "bag": "8ce31441d01512532bd16f12a231daa62d4aecebdfcf15c10796bd485ac9303f",
+          "words": "5ade4b3fd7bfe570ae2a2c82b15261dc89a0687c8e3418390ee87fd1a5c0fd03"
+        }
+      },
+      "physics": {
+        "n": 1039,
+        "truncated": 0,
+        "teacher": "8e547e09fd5abbb8af9377a30cce0d1d493aae8d4acf4c2d295b0626b6e28df4",
+        "min_control_cosine": 0.9999995231628418,
+        "files": {
+          "bag": "bb2ead066576ba2a422610408d40bf62a1d7e6b90453f3a02f431017e1b50177",
+          "words": "0664ab55e61f6dd9d822d1ce0c96e0a79b06a3c5a023476b7344c07cd9a53945"
+        }
+      },
+      "programmers": {
+        "n": 876,
+        "truncated": 0,
+        "teacher": "84c54e93be436fdac2324dbdf057c72893f4facab36cbedff3130e8dbb285977",
+        "min_control_cosine": 0.9999995231628418,
+        "files": {
+          "bag": "dbd2cac3696948386c1652537ec2841f444476e715af064e737cdb1053732273",
+          "words": "280329e3fa423f458b74817115251016c29fd4b1f92ac3d0e2038a8d94936aad"
+        }
+      }
+    }
+  },
+  "changes": {
+    "stella minus v1": [
+      0.0800058503550902,
+      0.07376792221763553,
+      0.0865895724820082
+    ],
+    "bag minus v1": [
+      0.016921197563781055,
+      0.011418122901418942,
+      0.022241732924425692
+    ],
+    "words minus v1": [
+      0.04695373260251552,
+      0.041380552618683245,
+      0.05246227103942379
+    ],
+    "bag minus stella": [
+      -0.06308465279130916,
+      -0.06876126334117506,
+      -0.0575785444854005
+    ],
+    "words minus stella": [
+      -0.03305211775257478,
+      -0.037262586363196896,
+      -0.028882265206265488
+    ],
+    "words minus bag": [
+      0.030032535038734466,
+      0.02605515354257762,
+      0.034082592808625044
+    ]
+  },
+  "paired": "78a4dd5263f78d8c17ed4c9d3755b8f2e29f7999cf0d9dc5b99b6fe2a35d0161"
+}

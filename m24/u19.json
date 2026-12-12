@@ -1,0 +1,195 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "document": 0.8330561925630717,
+        "wp16": 0.8303550212591164,
+        "added32": 0.8308365271652416,
+        "wp32": 0.8314735967618079,
+        "wp64": 0.8326971952049039
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "document": 0.7542313299201356,
+        "wp16": 0.7532686538568228,
+        "added32": 0.7539134756262338,
+        "wp32": 0.7537029938963441,
+        "wp64": 0.7546715904210881
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "document": 0.6055077330666014,
+        "wp16": 0.6010576613560117,
+        "added32": 0.6017129073421281,
+        "wp32": 0.6017485797064945,
+        "wp64": 0.604919307781626
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "document": 0.5426864552369257,
+        "wp16": 0.5338738592839664,
+        "added32": 0.5374388563340126,
+        "wp32": 0.5396849373499543,
+        "wp64": 0.5412973313665229
+      }
+    }
+  },
+  "script": "641bb112a294028cdebc97265379b8285b93e445aea55c4df73208c648d9177e",
+  "parent": "2a3d151a8b56611209fc0c2c0438b36a56992c41a5d147a29b2fcde27e8082d6",
+  "bundles": {
+    "document": {
+      "tokenizer.json": "6137e1ab0d11af441d51a5f95fd89348bffd8f6d8ebd44309d7be1d6a610d817",
+      "model.safetensors": "d73aa7434f3da927d6d052278a2d38d42b743154b33d08934076719fb1a1a1a2"
+    },
+    "wp16": {
+      "tokenizer.json": "dad354a7b17a82e9a614daee12e22e46068cd1a2fc1d1bd00fe3a3243fee943f",
+      "model.safetensors": "5b716393d4b50e99f92d483a80c3c4a0fece57a5387abd4a7c1dbac41d878f57"
+    },
+    "added32": {
+      "tokenizer.json": "38ae9048d1872738cf948e53140283097a4614fe9dd621e14147c3a7c47cc22f",
+      "model.safetensors": "1cab2fd30eb7b4215aaa11781194d3eefa08278aaaf4c142c2991b17301a4802"
+    },
+    "wp32": {
+      "tokenizer.json": "c5e3d2a7b6031dd2a2691b685a04e510c75e7a86906ad7cefa2de8f452154e3a",
+      "model.safetensors": "1cab2fd30eb7b4215aaa11781194d3eefa08278aaaf4c142c2991b17301a4802"
+    },
+    "wp64": {
+      "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+      "model.safetensors": "b6189d50d65e524b777d607d68ca5dbd367ac37336f10191f985ba0cece9e8bb"
+    }
+  },
+  "changes_to_tokenization": {
+    "squad": 474,
+    "esci": 20,
+    "physics": 68,
+    "programmers": 33
+  },
+  "changes": {
+    "wp16 minus v1": [
+      0.0024204865384678466,
+      0.0009899721552104569,
+      0.003956032637781396
+    ],
+    "wp16 minus document": [
+      -0.004231628757704249,
+      -0.005841891737023217,
+      -0.0027311792428644874
+    ],
+    "wp32 minus v1": [
+      0.004434214528138613,
+      0.0026733392453665533,
+      0.006303537043294702
+    ],
+    "wp32 minus document": [
+      -0.0022179007680334815,
+      -0.0034859923583700917,
+      -0.0010264160379842126
+    ],
+    "wp64 minus v1": [
+      0.0061780437930236826,
+      0.004194506768003156,
+      0.008266174670308846
+    ],
+    "wp64 minus document": [
+      -0.0004740715031484105,
+      -0.0014506340102449307,
+      0.00045822228825040016
+    ],
+    "added32 minus v1": [
+      0.0037571292163924774,
+      0.002169511373668383,
+      0.005406724054506678
+    ],
+    "added32 minus document": [
+      -0.0028949860797796165,
+      -0.0041501420326215555,
+      -0.0016838326146858273
+    ],
+    "wp32 minus added32": [
+      0.0006770853117461354,
+      -0.00018533398649500467,
+      0.001525955124611126
+    ]
+  },
+  "paired": "394286bf3333c6862ee2d04f439e518f2853198baa2c5bf98dccdb0d53d97adb"
+}

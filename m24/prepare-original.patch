@@ -1,0 +1,13 @@
+--- m24/prepare.py
++++ m24/prepare.py
+@@ -55,8 +55,8 @@
+             if not (r["product_title"] or "").strip():
+                 missing += 1
+                 continue
+-            title = r["product_title"]
+-            products[doc] = min(products.get(doc,title),title)
++            if products.setdefault(doc,r["product_title"]) != r["product_title"]:
++                raise ValueError("inconsistent product")
+             if r["esci_label"] == "Exact":
+                 gold.setdefault(q,set()).add(doc)
+         if len(texts) != 1024:

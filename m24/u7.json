@@ -1,0 +1,170 @@
+{
+  "training": {
+    "script": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "cpp": "401136bc533956e7b36c06c4c5fd771c9f22674d2c53274e0db837c995f48740",
+    "library": "a766d60a0eee313382d7fdee55ae1768c13a02a9ba36a6c703995042cae9b79a",
+    "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+    "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "inputs": {
+      "u4": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 5,
+        "any_four": 9,
+        "kept": 8183,
+        "total": 8192,
+        "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+      },
+      "u5": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 596,
+        "any_four": 1791,
+        "kept": 6401,
+        "total": 8192,
+        "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+      },
+      "u5b": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 628,
+        "any_four": 1700,
+        "kept": 6492,
+        "total": 8192,
+        "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+      },
+      "u5c": {
+        "exact": 0,
+        "bags": 0,
+        "eight": 0,
+        "cross_length_four": 631,
+        "any_four": 1939,
+        "kept": 6253,
+        "total": 8192,
+        "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+      }
+    },
+    "models": {
+      "standalone": {
+        "sha": "384c662a84a081d9f6dd56c071ab78f2c189017f901a232ddb0e833959f265e6",
+        "bytes": 16777344,
+        "training_cosine": 0.5852355360984802
+      },
+      "correction": {
+        "sha": "38b1ec2a2521db325ecdbcbf1b0b9f0a3efe2ef43ecd4f1004f85ec4dd13b496",
+        "bytes": 16777344,
+        "training_cosine": 0.8988562822341919
+      }
+    },
+    "loader": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)"
+  },
+  "script": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scorer": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+  "tasks": {
+    "squad": {
+      "ref": "863e841602c8854c1b4d1b45e4ba106e882ea30e181debb1845229c1d35f1527",
+      "docs": "d9f9954968fd7feaac6e7dcfca9844bbc7665141dedfa5ebd56f81a6d94b9535",
+      "scores": {
+        "v1": {
+          "ndcg": 0.8293651630468214,
+          "delta": 0.0
+        },
+        "standalone": {
+          "ndcg": 0.047250053588257714,
+          "delta": -0.7821151094585639
+        },
+        "correction": {
+          "ndcg": 0.8358191706075253,
+          "delta": 0.006454007560703842
+        }
+      }
+    },
+    "esci": {
+      "ref": "863e841602c8854c1b4d1b45e4ba106e882ea30e181debb1845229c1d35f1527",
+      "docs": "e9f770b0618290822eb29c5d3b52e3a5c0068e201881e5784785f5e3ef5f0404",
+      "scores": {
+        "v1": {
+          "ndcg": 0.7471113753476457,
+          "delta": 0.0
+        },
+        "standalone": {
+          "ndcg": 0.052667957603518396,
+          "delta": -0.6944434177441273
+        },
+        "correction": {
+          "ndcg": 0.7460207641338601,
+          "delta": -0.001090611213785576
+        }
+      }
+    },
+    "physics": {
+      "ref": "1f9ed010ba79b855dd484f090d73d1f9d613485bc38a1c20da8e3b9d6d362dca",
+      "docs": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+      "scores": {
+        "v1": {
+          "ndcg": 0.5996596680947146,
+          "delta": 0.0
+        },
+        "standalone": {
+          "ndcg": 0.009982074557241255,
+          "delta": -0.5896775935374732
+        },
+        "correction": {
+          "ndcg": 0.6025155524195344,
+          "delta": 0.002855884324819862
+        }
+      }
+    },
+    "programmers": {
+      "ref": "1f9ed010ba79b855dd484f090d73d1f9d613485bc38a1c20da8e3b9d6d362dca",
+      "docs": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+      "scores": {
+        "v1": {
+          "ndcg": 0.5327370431128645,
+          "delta": 0.0
+        },
+        "standalone": {
+          "ndcg": 0.010091982675097146,
+          "delta": -0.5226450604377674
+        },
+        "correction": {
+          "ndcg": 0.5343587902330807,
+          "delta": 0.0016217471202161825
+        }
+      }
+    }
+  },
+  "status": "Exploratory rule encoder, exact retrieval",
+  "macro": {
+    "standalone": [
+      -0.6472202952944857,
+      -0.658580512140965,
+      -0.6357288107389039
+    ],
+    "correction": [
+      0.0024602569479885757,
+      0.00015651969310124267,
+      0.004781092598666286
+    ]
+  },
+  "warm_us": {
+    "v1": [
+      32.125,
+      44.5525
+    ],
+    "standalone": [
+      112.125,
+      133.0
+    ],
+    "correction": [
+      135.791,
+      159.64575
+    ]
+  },
+  "paired": "6c8836f9aa4ae7c2cd4fa10b418756a6538572e98dbfc705eb88b69da4d66fe3"
+}

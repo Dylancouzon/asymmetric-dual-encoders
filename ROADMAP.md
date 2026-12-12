@@ -1,8 +1,7 @@
 # Project roadmap
 
 Reset 2026-09-10 on Dylan's request and extended by later owner-directed work. This changes scope
-and navigation, not results, registered constants or access rules. **M20 is the active execution
-milestone** (opened 2026-09-16 under R22, evaluation-only), but its measurement work is finished:
+and navigation, not results, registered constants or access rules. **M24 is the active Zero v2 exploration** ([status](m24/STATUS.md)). **M20 is the archive milestone** (opened 2026-09-16 under R22, evaluation-only), but its measurement work is finished:
 stages A, B and C are complete and only the archive (stage D) remains, blocked on object storage.
 **M22 (official release) is ready but deferred by Dylan (2026-10-07).** Object storage blocks M22's
 storage-retirement recommendation, not card preparation, staging, verification or release
@@ -30,6 +29,7 @@ with confirmation sealed and released Zero v1 retained.
 | M21 | Research-preview polish: cards, one benchmark table, README, plain-English page, Nano float64, FastEmbed PR-readiness | **Closed 2026-09-15**; cards published, `constella-research-preview` branch pushed; `m21/STATUS.md` |
 | M22 | Official Nano release: card revision with M20 tables, verification, storage-retirement request | **Deferred by owner (2026-10-07)**; measurements are complete, object storage blocks storage retirement only. `instructions-m22.md` |
 | M23 | Upstream FastEmbed PRs (padding, dtype, registrations) | **Complete, verified 2026-10-07**: padding fixed upstream; registrations #751 and dtype fix #754 included in FastEmbed 0.9.0 on PyPI. `instructions-m23.md`, `m22/UPSTREAM_FASTEMBED.md` |
+| M24 | Zero v2, one publishable static model for all Stella indexes | **Exploratory, opened 2026-12-11**. [Instructions](instructions-m24.md), [status](m24/STATUS.md), [log](m24/LOG.md) |
 
 ## Migration map
 

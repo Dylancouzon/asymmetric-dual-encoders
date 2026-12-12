@@ -1,0 +1,148 @@
+{
+  "inputs": {
+    "training_keys": 498828,
+    "requested": 36972,
+    "eligible": 2219,
+    "inputs": {
+      "allowed.json": "2dcb003db2e428f2c6f449d4ba842cbcb8e62a350705737a2e0986a8a0a86166",
+      "keys.json": "26f726ac98524eb11ad09c4e685339b4f1f015ba1bba719ef03e3a3056a73c82",
+      "diagnostic.npy": "cade7ca0b099bc09f6c6f27cd8c43e63346077b54c09d664a90699f20d19f8db"
+    },
+    "script": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "teacher": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+    "prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+    "torch": "2.8.0",
+    "precision": "MPS fp16 with float32 output",
+    "teacher_code": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+    "overlap": "2471694068d0386e12275187515f1208e15cf00c8f23382d691d725924e1f3cd"
+  },
+  "script": "9ec5928dd8d72167474d4f7d174bccab490145c45481557c80513d36970c0eee",
+  "scorer": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+  "model": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+  "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+  "status": "Exploratory ideal phrase coverage and training eligibility.",
+  "tasks": {
+    "squad": {
+      "n": 10570,
+      "one_block": 12,
+      "full_queries": 1,
+      "token_coverage": 0.07488160935982473,
+      "ref": "863e841602c8854c1b4d1b45e4ba106e882ea30e181debb1845229c1d35f1527",
+      "docs": "d9f9954968fd7feaac6e7dcfca9844bbc7665141dedfa5ebd56f81a6d94b9535",
+      "scores": {
+        "ideal_pool": {
+          "delta": -0.0011699261263457786,
+          "single": -0.09276226606378819,
+          "multiple": -0.0010658242055985433
+        },
+        "ideal_residual": {
+          "delta": 0.01100595761143017,
+          "single": 0.0,
+          "multiple": 0.011018466750598305
+        },
+        "eligible_residual": {
+          "delta": -0.0032520082549270615,
+          "single": 0.0,
+          "multiple": -0.0032557044188841673
+        }
+      },
+      "baseline_changes": 0
+    },
+    "esci": {
+      "n": 1024,
+      "one_block": 551,
+      "full_queries": 39,
+      "token_coverage": 0.10163453478625314,
+      "ref": "863e841602c8854c1b4d1b45e4ba106e882ea30e181debb1845229c1d35f1527",
+      "docs": "e9f770b0618290822eb29c5d3b52e3a5c0068e201881e5784785f5e3ef5f0404",
+      "scores": {
+        "ideal_pool": {
+          "delta": 0.02359095206383951,
+          "single": 0.03786224099818648,
+          "multiple": 0.00696625818894483
+        },
+        "ideal_residual": {
+          "delta": 0.024892233158771947,
+          "single": 0.037163813399622464,
+          "multiple": 0.010597009664673359
+        },
+        "eligible_residual": {
+          "delta": -0.0014076615043538095,
+          "single": 0.0014652313205480972,
+          "multiple": -0.004754308325751167
+        }
+      },
+      "baseline_changes": 0
+    },
+    "physics": {
+      "n": 1039,
+      "one_block": 66,
+      "full_queries": 0,
+      "token_coverage": 0.06095481670929241,
+      "ref": "1f9ed010ba79b855dd484f090d73d1f9d613485bc38a1c20da8e3b9d6d362dca",
+      "docs": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+      "scores": {
+        "ideal_pool": {
+          "delta": 0.03518407213840025,
+          "single": 0.08658810103664658,
+          "multiple": 0.03169726236729619
+        },
+        "ideal_residual": {
+          "delta": 0.03344768588897955,
+          "single": 0.0652801669408304,
+          "multiple": 0.03128844256994342
+        },
+        "eligible_residual": {
+          "delta": -0.0034390689040132752,
+          "single": 0.0,
+          "multiple": -0.003672345931418081
+        }
+      },
+      "baseline_changes": 0
+    },
+    "programmers": {
+      "n": 876,
+      "one_block": 32,
+      "full_queries": 0,
+      "token_coverage": 0.047427336999214455,
+      "ref": "1f9ed010ba79b855dd484f090d73d1f9d613485bc38a1c20da8e3b9d6d362dca",
+      "docs": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+      "scores": {
+        "ideal_pool": {
+          "delta": 0.049257989757535627,
+          "single": 0.0478396305785815,
+          "multiple": 0.04931176640887038
+        },
+        "ideal_residual": {
+          "delta": 0.058316828295172936,
+          "single": 0.03532179581557963,
+          "multiple": 0.05918867786785895
+        },
+        "eligible_residual": {
+          "delta": -0.0015921975570761069,
+          "single": 0.0,
+          "multiple": -0.0016525652369652484
+        }
+      },
+      "baseline_changes": 0
+    }
+  },
+  "macro": {
+    "ideal_pool": [
+      0.026715771958357407,
+      0.021365584201422642,
+      0.03230570728317303
+    ],
+    "ideal_residual": [
+      0.03191567623858865,
+      0.026954987807399047,
+      0.03679369928102013
+    ],
+    "eligible_residual": [
+      -0.0024227340550925626,
+      -0.0038621222117101455,
+      -0.0009837374987362103
+    ]
+  },
+  "paired": "2d964e5802e019d898e7cab380a23a035732c476951eca50dbdf35c3c50bd670"
+}

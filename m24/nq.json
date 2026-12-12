@@ -1,0 +1,41 @@
+{
+  "seconds": 130.51594291598303,
+  "postings": 180840172,
+  "tokens": 286954895,
+  "status": "exploratory NQ exact search",
+  "n": 3452,
+  "source": {
+    "n_docs": 2681468,
+    "encoded_on": "NVIDIA RTX 3080 (CUDA), fp32 compute; parity vs Mac MPS: min cosine 0.99994 on 256 passages",
+    "doc_vecs.npy": "7206d481cacdd0a201b2d1372f5e54e2d8038e7c87a90c5faa7ffe91eb456048",
+    "doc_ids.json": "420ed0387257af26557af809e2a2d058734ec0b8bdc4734d5764123bdcf1b3bd"
+  },
+  "baseline_diff": 2.0082109480477098e-05,
+  "baseline_match": 0.9997103128621089,
+  "ndcg": {
+    "zero": 0.5173396345623736,
+    "folded_int8": 0.5316915480256581,
+    "idf": 0.5211798602775846
+  },
+  "delta": 0.014351913463284438,
+  "ci95": [
+    0.009765814375124603,
+    0.01896187048350375
+  ],
+  "folded": {
+    "n_calibration_matches": 4096,
+    "k": 0.36344075202941895,
+    "int8_and_scale_bytes": 31376616
+  },
+  "idf": {
+    "n_calibration_matches": 4096,
+    "k": 0.4873046576976776,
+    "int8_and_scale_bytes": 31376616
+  },
+  "rss_raw": 6963822592,
+  "hashes": {
+    "fold": "c456e939965693dfda392f1b607fd13940823fea4ebc0b7b7e1fedaa5800f620",
+    "shared": "bc89c607b91c7e8aeef39b2cbe450400702f12475b7a2507033dae0bbc2ce4bb",
+    "nq": "37fe118bcb4e40b514b5dcd8f92e99e5318fb165d5f818d7d4ca82461125b792"
+  }
+}

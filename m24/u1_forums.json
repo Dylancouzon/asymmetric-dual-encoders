@@ -1,0 +1,202 @@
+{
+  "label": "Exploratory development only. No confirmation.",
+  "manifest": {
+    "inputs": {
+      "tokenizer": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+      "base": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "script": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+      "lex_doc": {
+        "n_docs": 30522,
+        "prefix": "",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "fc81a61ac20bdee63ac149cdb6049e9bd4e4580883bbcb0e690aa6cba4bfe556",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "lex_query": {
+        "n_docs": 30522,
+        "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "1232f1dc8b38974eb2deb74a92e015d796dedf156686ca9de3a65e658b3b8843",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      }
+    },
+    "models": {
+      "v1": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+      "norm0.0": "79d6659e1adb82151b3f0901ba2b2e1f8b53ea8dc5efd918e0cce4203479ade7",
+      "norm0.5": "c90dfd209cc8bb8949da4ed5befa0eaa4e45d7070c2a7f83895bea372a5445bc",
+      "norm1.5": "443afaf4d766ea1e0ec330f2ecdd9a32bbb0efdf306353d3f1834f53a2bbb9c3",
+      "pc8": "e6e34aba39550ed98c40de4b6a85f9600040d5b808ca67b6d47995933f81f788",
+      "lex_doc0.15": "dc4b05f9b792fc80aa7f18e2fdf0d0604fc6a118719eedb76c2e8fd74dbcc114",
+      "lex_doc0.5": "46964cede0a88ffff72bf874c97aaf4068cc6b654321a6d3e4cee225bf61397a",
+      "lex_query0.15": "3dc0172ba9657a2d354f5786061d58cb357262853397037f46c33d4782a2c99c",
+      "lex_query0.5": "2d70002a4815edee1cb05afcafd214db57d6f15e6e3b60235081e8008bee56ae"
+    }
+  },
+  "git": "5ad9e9fc427cc65f77e410f1ae66a8fcb9d82c92",
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "fastembed_static": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "scripts": {
+    "screen.py": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "prepare.py": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums.py": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+    "universal.py": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2"
+  },
+  "tasks": {
+    "physics": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 1039,
+        "positives": 1933,
+        "sources": {
+          "work/dev/cqadup-physics.json": "0c4cca861b59641f5ecd95c6f893d5297de362ea8d24dee6b3a09868e9441ec8"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "f6f541cf5462a12c382573850623bf955e6e35eecb5688e7eefb7ad7e4e6b8bf",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "978ad3ea298751a9a83d516ca3fc745706b6aa277e28cd3f2a10f341a8e6c1ec",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5996596680947146,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "norm0.0": {
+          "ndcg10": 0.5842857415467021,
+          "delta": -0.015373926548012324,
+          "wins": 175,
+          "losses": 222
+        },
+        "norm0.5": {
+          "ndcg10": 0.6010378282732368,
+          "delta": 0.001378160178522233,
+          "wins": 143,
+          "losses": 135
+        },
+        "norm1.5": {
+          "ndcg10": 0.5881950452342831,
+          "delta": -0.011464622860431395,
+          "wins": 80,
+          "losses": 151
+        },
+        "pc8": {
+          "ndcg10": 0.600192349198144,
+          "delta": 0.0005326811034295175,
+          "wins": 103,
+          "losses": 106
+        },
+        "lex_doc0.15": {
+          "ndcg10": 0.5982116167508988,
+          "delta": -0.0014480513438156779,
+          "wins": 99,
+          "losses": 99
+        },
+        "lex_doc0.5": {
+          "ndcg10": 0.5894328959555472,
+          "delta": -0.010226772139167391,
+          "wins": 128,
+          "losses": 186
+        },
+        "lex_query0.15": {
+          "ndcg10": 0.5990284102534662,
+          "delta": -0.0006312578412482554,
+          "wins": 98,
+          "losses": 94
+        },
+        "lex_query0.5": {
+          "ndcg10": 0.5905708169949085,
+          "delta": -0.009088851099805994,
+          "wins": 132,
+          "losses": 179
+        }
+      }
+    },
+    "programmers": {
+      "inputs": {
+        "n_docs": 4096,
+        "n_queries": 876,
+        "positives": 1675,
+        "sources": {
+          "work/dev/cqadup-programmers.json": "f7a07fdbc38e48a255f861edce266584e03baaa3660446c0e8d02602bd51cb5f"
+        },
+        "forum_script": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348",
+        "doc_order": "ffe710a34514820388dcd8a200f8a94f998b0dab6fb60ea9f7f93dfce576fc83",
+        "revision": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+        "sha256": "7e0bc99207a44606f7a970d1b4706cb84b08c68b075e247ad2a7b6856a762f2f",
+        "dtype": "fp16 MPS, fp32 output",
+        "script": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "torch": "2.8.0"
+      },
+      "scores": {
+        "v1": {
+          "ndcg10": 0.5327370431128645,
+          "delta": 0.0,
+          "wins": 0,
+          "losses": 0
+        },
+        "norm0.0": {
+          "ndcg10": 0.5042451421547443,
+          "delta": -0.02849190095812035,
+          "wins": 141,
+          "losses": 201
+        },
+        "norm0.5": {
+          "ndcg10": 0.5319719591609088,
+          "delta": -0.0007650839519556769,
+          "wins": 126,
+          "losses": 124
+        },
+        "norm1.5": {
+          "ndcg10": 0.5232623674186956,
+          "delta": -0.009474675694169031,
+          "wins": 84,
+          "losses": 126
+        },
+        "pc8": {
+          "ndcg10": 0.528054104262351,
+          "delta": -0.004682938850513564,
+          "wins": 81,
+          "losses": 112
+        },
+        "lex_doc0.15": {
+          "ndcg10": 0.5320501873235265,
+          "delta": -0.0006868557893381069,
+          "wins": 90,
+          "losses": 86
+        },
+        "lex_doc0.5": {
+          "ndcg10": 0.532731703787146,
+          "delta": -5.339325718560387e-06,
+          "wins": 135,
+          "losses": 150
+        },
+        "lex_query0.15": {
+          "ndcg10": 0.5326448399131553,
+          "delta": -9.220319970925381e-05,
+          "wins": 92,
+          "losses": 79
+        },
+        "lex_query0.5": {
+          "ndcg10": 0.5320540618891662,
+          "delta": -0.0006829812236983674,
+          "wins": 127,
+          "losses": 137
+        }
+      }
+    }
+  },
+  "paired_sha256": "1f9ed010ba79b855dd484f090d73d1f9d613485bc38a1c20da8e3b9d6d362dca"
+}

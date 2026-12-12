@@ -1,0 +1,182 @@
+# Constella Zero. Universal experiments
+
+See [the report](UNIVERSAL.md), [dated methods](LOG.md), and [published model identity](constella.json). All U1 to U3 files belong to Constella Zero. Each experiment exports one static int8 table per variant. Each table stays fixed across all four development tasks. D1 and D2 compare the released table with Stella. Model weights and raw texts stay outside Git.
+
+## Recompute the development summary
+
+Run from the repository root. Use a new output path. The first command checks the paired hit files and reconstructs the scores and intervals. It only needs the local SQuAD validation Parquet for article groups. The second command checks that the result matches the recorded summary.
+
+```sh
+scratch=$(mktemp -d)
+.venv/bin/python m24/compare.py "$scratch/comparison.json" u1 u2 u3
+cmp "$scratch/comparison.json" m24/comparison.json
+```
+
+## Replay a full run
+
+Use a separate checkout with the two M7 forum caches, local Hugging Face snapshots, and an empty work/m24 directory. Use fresh destinations for all receipts. The scripts refuse existing outputs. Use the M15.1 Mac environment with PyTorch 2.8.0 and Transformers 4.57.6 for Stella. Use the main environment with [FastEmbed 523b86d](https://github.com/qdrant/fastembed/tree/523b86d6532c02ef60631d4936533ba02c455d6f) first on PYTHONPATH for scoring. Confirm the static_embedding.py hash against the receipt.
+
+```sh
+export PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.7 PYTORCH_MPS_LOW_WATERMARK_RATIO=0.5
+.venv-mac/bin/python m24/prepare.py squad esci lex_doc lex_query
+.venv-mac/bin/python m24/forums.py
+.venv/bin/python m24/universal.py
+.venv/bin/python m24/contrast.py
+.venv/bin/python m24/morph.py
+.venv/bin/python m24/test_screen.py
+for tag in u1 u2 u3; do
+    .venv/bin/python m24/screen.py "$tag" "$scratch/${tag}_source.json" squad esci
+    .venv/bin/python m24/screen.py "$tag" "$scratch/${tag}_forums.json" physics programmers
+done
+.venv-mac/bin/python m24/teacher_check.py encode
+.venv/bin/python m24/teacher_check.py "$scratch/teacher_check.json"
+.venv-mac/bin/python m24/external_data.py MLQuestions TempReasonL1
+.venv/bin/python m24/external.py "$scratch/external.json"
+.venv/bin/python m24/check_external.py "$scratch/check_external.json"
+```
+
+The summary, D1, and precision check read the original receipts under m24. To rebuild those dependencies end to end, use the new receipts in an isolated copy. GPU reductions can change hashes. The SQuAD preparation predates the ESCI title correction. The only source change was in the ESCI branch. [The patch](prepare-original.patch) reconstructs that earlier source from prepare.py.
+
+Each NPZ contains query IDs or refers to a matching baseline order. The two bytes per query encode ten binary hits, most significant bit first. Scores use full matrix search, stable document ID ties, and binary nDCG@10. Each JSON links to its paired file by SHA-256. U1 to U3 export paths under work/m24 are temporary development artifacts. Keep the D2 files separate from training.
+
+# M24 archive. Collection-specific experiments
+
+These historical experiments fall outside the [release goal](../instructions-m24.md). All scores here are exploratory.
+
+# Build and reproduction
+
+## Build an experimental table locally
+
+[build_table.py](build_table.py) needs NumPy, SciPy, tokenizers, and safetensors. It uses the pinned v1 model.safetensors and tokenizer.json from [the original release](https://huggingface.co/DylanCouzon/zero-query-encoder-v1/tree/d06c1cc2b0cbf77be922459bfffe063873e69a3b). It checks both file hashes. Use normalized or unnormalized 1,024-dimensional Stella document vectors and exactly the text used to create each vector. Check document IDs first. The builder checks shape and finite values but cannot detect a reordered matrix.
+
+Run from the repository root. Supply aligned document texts and vectors from one collection. Use a representative sample of unlabeled queries for calibration. Use an output path that does not exist.
+
+```python
+from m24.build_table import build_table
+from fastembed import TextEmbedding
+
+build_table(
+    base=zero_v1_directory,
+    texts=document_texts,
+    vectors=stella_document_vectors,
+    calibration_queries=unlabeled_queries,
+    output="work/my-collection-zero",
+)
+encoder = TextEmbedding(
+    "Qdrant/constella-zero",
+    specific_model_path="work/my-collection-zero",
+    local_files_only=True,
+)
+query_vector = next(encoder.query_embed("how do I change a port?"))
+```
+
+Use [FastEmbed main at 523b86d](https://github.com/qdrant/fastembed/tree/523b86d6532c02ef60631d4936533ba02c455d6f) for this example. The v0.9.1 release expects an ONNX file. The output contains the int8 rows and scales, tokenizer, and build metadata. The builder uses temporary local disk for compressed-by-type token counts and streams the vectors twice. Keep these files and the table under the same permissions as the collection. Use only documents you can process this way. No deployment or distribution is part of M24.
+
+[test_builder.py](test_builder.py) checks malformed inputs, output protection, and retrieval with the real FastEmbed class. On FiQA, it reproduced 0.40571652672939784 using a separate chunked implementation. Floating-point reduction order can change rows slightly.
+
+## Research scripts
+
+Use the repository root, .venv/bin/python, and the existing local caches. The scripts and receipts share file stems. Preserve the original receipts when rerunning. Use a scratch directory for outputs. For scripts with fixed destinations, use a separate copy of m24 with the Python files only.
+
+| Script | Purpose |
+|---|---|
+| [diagnostic.py](diagnostic.py) | Reads saved M17 and M20 scores. Checks the six public query ID sets and the single-positive rank calculation. |
+| [weight_probe.py](weight_probe.py) | Fits per-query weights using the cached teacher at evaluation time. This measures an opportunity and cannot serve traffic. |
+| [shared.py](shared.py) | Loads v1, verifies M15.1 vectors and document order, and scores the four small sets. |
+| [context.py](context.py), [pairs.py](pairs.py) | Fit alternatives on a deterministic sample of the stand-in training list. See the matching notes for details. |
+| [lexical.py](lexical.py), [fold.py](fold.py) | Compute corpus statistics, compare the two sums and the quantized table, and run matched controls. Both accept an output filename. |
+| [nq.py](nq.py) | Streams the pinned local NQ Arrow corpus and verified M15 document vectors. Computes exact scores in tiles. |
+| [coverage.py](coverage.py) | Measures random partial collection coverage while searching the full index. |
+| [fastembed_probe.py](fastembed_probe.py), [fast_path.py](fast_path.py) | Compare the public API with a process-local prototype. Pass stable or main and an optional output filename. |
+| [nano_check.py](nano_check.py) | Checks Core ML separately on short Nano queries. |
+| [check_graph.py](check_graph.py) | Starts Qdrant on loopback with a temporary copy of M15's E16 storage. Checks original-vector parity before approximate search. |
+
+The M15.1 stand-in fit list is local and differs from the original M8 fit list. The Mac cache locations and hashes are in shared.py and the individual receipts. The experimental scripts require the project environment. Only build_table.py is independent of that environment.
+
+For the FastEmbed tests, set PYTHONPATH to the source root of the stated revision before starting Python. The source archives used here are in ~/Documents/Codex/2026-12-11/zero-v2. Do not run two timing jobs simultaneously.
+
+```sh
+sources="$HOME/Documents/Codex/2026-12-11/zero-v2"
+export RAYON_NUM_THREADS=4
+PYTHONPATH="$sources/fastembed-stable" .venv/bin/python m24/fastembed_probe.py stable /tmp/m24-stable.json
+export PYTHONPATH="$sources/fastembed-main"
+.venv/bin/python m24/fastembed_probe.py main /tmp/m24-main.json
+.venv/bin/python m24/test_builder.py
+```
+
+## Independent V2 work
+
+[The V2 report](V2.md) supersedes the original universal screen. Keep the original receipts and run in a scratch checkout. All paths below are relative to the repository root. The scoring and comparison scripts refuse existing outputs. The Mac environment runs pinned Stella. Use the main environment and FastEmbed snapshot specified above for scoring.
+
+| Step | Script and output |
+|---|---|
+| U4 | Run judgments.py in the Mac environment, then selective.py in the main environment. The output tag is u4. |
+| U5 | Run paragraphs.py in the Mac environment, then listwise.py. The output tag is u5. |
+| Repeats | Run replicate.py prepare in the Mac environment. Run replicate.py b and replicate.py c in the main environment. Use tags u5b and u5c. Run audit_samples.py with a new output path. |
+| Learning rate | Run matched.py with each U5 tag. Append _match to its score tag. |
+| Query overlap | Run overlap.py audit once. Run overlap.py with each U5 tag. Append _strict to its score tag. |
+| Score | For each tag, run screen.py twice as in the preceding instructions. Use m24 as the output directory inside the scratch checkout. Run compare.py m24/TAG.json TAG for each tag. |
+| Compare | Run paired.py and sensitivity.py with new JSON paths. They reconstruct the comparisons from the score receipts and compressed hits. |
+| D3 | Run capacity.py with a new output path. It needs the D1 teacher caches. |
+| U6 | Run directions.py, then check_directions.py. The latter checks the real word-order example and D3 projection. |
+| D4 | Run blocks.py in the Mac environment and block_scores.py in the main environment. The cache contains diagnostic vectors derived from evaluation inputs. Never use it for training or publication. |
+
+The new numerical tests are test_selective.py, test_listwise.py, and test_capacity.py. U4 and U5 tests compare analytic gradients against PyTorch autograd. The D3 test checks the nonnegative solution, signed projection, degenerate fallback, and the order feature. The main environment with the pinned FastEmbed path runs them all.
+
+## Query architecture and native search
+
+Run the following from the root in a scratch checkout after U4, U5, their strict repeats, and U6. Keep the pinned FastEmbed source first on PYTHONPATH. The local C++ library uses a fixed 1,024-coordinate layout and expects encoder-generated token IDs and locally compiled trees. Never load an untrusted model into this prototype. The standalone model uses the tokenizer only at inference. Its evaluation harness also loads the v1 comparator.
+
+```sh
+clang++ -O3 -std=c++17 -Wall -Wextra -dynamiclib m24/rules.cpp -o work/m24/rules.dylib
+.venv/bin/python m24/rules.py
+.venv/bin/python m24/rule_scores.py
+.venv/bin/python m24/rule_controls.py
+.venv/bin/python m24/compose.py
+.venv/bin/python m24/native_search.py
+```
+
+The native search check expects the existing local M15 Qdrant binary and E16 storage. It starts an isolated server on loopback with a temporary copy. It never queries the original service. The score receipts separate exact relevance from ANN overlap and client timings. See [WSL access](WSL.md) only for optional future GPU work.
+
+## U8 to U14 and D5
+
+Use the same environment and U7 inputs. Run in a scratch checkout. Every scoring command expects unused output paths. The replay check below verifies all point estimates and paired intervals from stored binary hits and the baseline receipts.
+
+```sh
+.venv/bin/python m24/verify_changes.py u8 u9 u10_11 d5 u12 u13
+.venv/bin/python m24/ranking.py
+.venv/bin/python m24/project.py
+.venv/bin/python m24/breadth.py u10_11
+.venv-mac/bin/python m24/order_probe.py
+.venv/bin/python m24/probe_scores.py d5
+.venv/bin/python m24/studio_input.py
+```
+
+Run kernels.py and transport.py from the directory containing inputs.npz, using the input digest printed by studio_input.py. Use NumPy 2.0.2 and separate thread limits of eight and seven for the two processes. The laptop expects the numerical outputs under work/m24/studio. Use kernel_check.py for U12. The original breadth.py u12 path has a single-precision cross-check that fails before scoring. The corrected check uses double precision and a separate Cholesky solve. Use probe_scores.py u13 for U13. The optional gpu_probe.py takes mps or cuda and runs synthetic data only. For U14, run words.py in the Mac teacher environment and word_scores.py with pinned FastEmbed.
+
+## Vocabulary scale, compact export, and retrieval latency
+
+Use the same pinned FastEmbed path and the main environment unless indicated. See LOG.md before replay. For U14 repeats, run word_repeat.py then check_combined.py. For U15, run counterfactual.py in the teacher environment then counter_scores.py in the main one. U16 and U17 use mine_vocab.py, vocab_worker.py in the teacher environment, then vocab_scores.py with arguments u16 and u17 separately. The worker takes numeric token IDs only. Generate them from the second element of each words.json and pairs.json row. Its receipts and vectors belong in work/m24/doc_vocab. D6 uses ideal_words.py collect in the teacher environment then ideal_words.py score in the main one. Never use the D6 directory for training or deployment.
+
+Run compile_rules.py, compact.py, cost.py, e2e.py timing, and e2e.py quality in that order. Use the same local server conditions as native_search.py. The U20 packed evaluator compiles its own intervals from the hash-checked U7 tree at startup. Only load the trusted original model. The packed file is a research artifact. No public model loader is included.
+
+```sh
+clang++ -O3 -std=c++17 -Wall -Wextra -dynamiclib m24/masks.cpp -o work/m24/masks.dylib
+.venv/bin/python m24/masks.py
+.venv/bin/python m24/verify_changes.py u14 u14_repeat u15 u16 u17 d6 u18 u19 compact_rule
+```
+
+## Studio inputs and U21
+
+Run omit_input.py after U18 and U19. It writes work/m24/omit/omit.json with numeric sequences, deletion positions, and raw vector lengths. Keep compact.json on the laptop. Run omit_worker.py in the isolated offline environment with omit.json, local.json, and the matching m7src/{_paths,teacher,encoders}.py. Return omit_out.npz and omit_receipt.json to work/m24/omit. Run omit_scores.py in the laptop FastEmbed environment, then verify_changes.py u21.
+
+The Studio uses a private working directory with its own HOME, TMPDIR, Python, Hugging Face cache, and package environment. The teacher environment pins Python 3.12.12, torch 2.8.0, transformers 4.57.6, NumPy 2.3.5, huggingface-hub 0.36.2, safetensors 0.8.0, and einops 0.8.2. Use the ten verified files from the pinned teacher snapshot, including the 1,024-dimensional dense layer. Limit to one MPS process, with lower priority and resource checks. Remove temporary numeric inputs and outputs on the Studio after checking the laptop receipts. No password, user key, or shared configuration belongs in this repository.
+
+## Quick synthetic and receipt checks
+
+```sh
+PYTHONPATH="m24:$PYTHONPATH" .venv/bin/python -m unittest test_breadth test_capacity test_screen test_selective test_listwise
+.venv/bin/python m24/verify_changes.py u8 u9 u10_11 u12 u13 d5 u14 u14_repeat u15 u16 u17 d6 u18 u19 compact_rule
+```
+
+The binary hit verifier recomputes the scores from flags using an independent discount expression. It uses the original article grouping and resampling function for the paired intervals. Use the independent NumPy traversal in check_combined.py to verify the U14 combination from the fitted files.

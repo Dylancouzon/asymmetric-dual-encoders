@@ -1,0 +1,16 @@
+{
+  "script": "5389a91c27a3a120fcc7a5fa1118491acf275c4c63dec312220ce567390bb4aa",
+  "parent": "f5ab1c524aaf2bf19e4249e1989e3f564676bb90f92680c137e1a9d5f313bc49",
+  "mismatches": {
+    "squad": 0,
+    "esci": 0,
+    "physics": 0,
+    "programmers": 0
+  },
+  "n": {
+    "squad": 10570,
+    "esci": 1024,
+    "physics": 1039,
+    "programmers": 876
+  }
+}

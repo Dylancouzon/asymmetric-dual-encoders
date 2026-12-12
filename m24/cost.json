@@ -1,0 +1,354 @@
+{
+  "script": "a54f5d92d15cb43b5a6cea575742a5fa663107044916919113e21026eb803509",
+  "seed": 20261211,
+  "machine": "Apple M5 Pro",
+  "os": "26.6.2",
+  "models": {
+    "added32": {
+      "files": {
+        "tokenizer.json": "38ae9048d1872738cf948e53140283097a4614fe9dd621e14147c3a7c47cc22f",
+        "model.safetensors": "1cab2fd30eb7b4215aaa11781194d3eefa08278aaaf4c142c2991b17301a4802"
+      },
+      "bytes": 71748953,
+      "runs": [
+        {
+          "ready_sec": 0.12041954099549912,
+          "n": 1536,
+          "us": [
+            31.896,
+            44.9895
+          ],
+          "rss_change": 155353088,
+          "uss_change": 152846336,
+          "peak_rss": 272531456
+        },
+        {
+          "ready_sec": 0.12128554200171493,
+          "n": 1536,
+          "us": [
+            32.25,
+            44.7605
+          ],
+          "rss_change": 155451392,
+          "uss_change": 152944640,
+          "peak_rss": 272072704
+        }
+      ],
+      "us": [
+        32.073,
+        44.875
+      ],
+      "private_bytes": 152895488.0
+    },
+    "compiled": {
+      "files": {
+        "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+        "model.safetensors": "f073bc80e5266fc2e897cd95c30b1a3fb87621d03cdebc22e42249fa46138c23"
+      },
+      "bytes": 236009668,
+      "runs": [
+        {
+          "ready_sec": 0.6046053330064751,
+          "n": 1536,
+          "us": [
+            31.75,
+            44.4795
+          ],
+          "rss_change": 558219264,
+          "uss_change": 528793600,
+          "peak_rss": 723976192
+        },
+        {
+          "ready_sec": 0.6181185420136899,
+          "n": 1536,
+          "us": [
+            32.375,
+            47.3435
+          ],
+          "rss_change": 558284800,
+          "uss_change": 528859136,
+          "peak_rss": 724205568
+        }
+      ],
+      "us": [
+        32.0625,
+        45.911500000000004
+      ],
+      "private_bytes": 528826368.0
+    },
+    "document": {
+      "files": {
+        "tokenizer.json": "6137e1ab0d11af441d51a5f95fd89348bffd8f6d8ebd44309d7be1d6a610d817",
+        "model.safetensors": "d73aa7434f3da927d6d052278a2d38d42b743154b33d08934076719fb1a1a1a2"
+      },
+      "bytes": 190814297,
+      "runs": [
+        {
+          "ready_sec": 0.46147574999486096,
+          "n": 1536,
+          "us": [
+            31.9375,
+            44.68775
+          ],
+          "rss_change": 453672960,
+          "uss_change": 423804928,
+          "peak_rss": 606093312
+        },
+        {
+          "ready_sec": 0.4637691670213826,
+          "n": 1536,
+          "us": [
+            31.979,
+            44.6455
+          ],
+          "rss_change": 453787648,
+          "uss_change": 423919616,
+          "peak_rss": 606191616
+        }
+      ],
+      "us": [
+        31.95825,
+        44.666624999999996
+      ],
+      "private_bytes": 423862272.0
+    },
+    "union": {
+      "files": {
+        "tokenizer.json": "c9b0bb54a62ca03b26d2c2de49f4482579aa4e4d6f11177c4711069797238a4a",
+        "model.safetensors": "27e782dbaa0fc41324a1c4386e359307c5030dd6c833b546ac38f46289e544b9"
+      },
+      "bytes": 236009668,
+      "runs": [
+        {
+          "ready_sec": 0.6012641249981243,
+          "n": 1536,
+          "us": [
+            31.3955,
+            44.16625
+          ],
+          "rss_change": 558022656,
+          "uss_change": 528596992,
+          "peak_rss": 723976192
+        },
+        {
+          "ready_sec": 0.5969950839935336,
+          "n": 1536,
+          "us": [
+            31.875,
+            44.458
+          ],
+          "rss_change": 557957120,
+          "uss_change": 528531456,
+          "peak_rss": 724058112
+        }
+      ],
+      "us": [
+        31.63525,
+        44.312124999999995
+      ],
+      "private_bytes": 528564224.0
+    },
+    "v1": {
+      "files": {
+        "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee",
+        "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0"
+      },
+      "bytes": 31996248,
+      "runs": [
+        {
+          "ready_sec": 0.015608582994900644,
+          "n": 1536,
+          "us": [
+            31.042,
+            43.2185
+          ],
+          "rss_change": 48283648,
+          "uss_change": 46252032,
+          "peak_rss": 155156480
+        },
+        {
+          "ready_sec": 0.015131457999814302,
+          "n": 1536,
+          "us": [
+            31.792,
+            44.34425
+          ],
+          "rss_change": 48136192,
+          "uss_change": 46104576,
+          "peak_rss": 154976256
+        }
+      ],
+      "us": [
+        31.417,
+        43.781375
+      ],
+      "private_bytes": 46178304.0
+    },
+    "word": {
+      "files": {
+        "model.safetensors": "76e300e04d1237cc7f58b2733d0b82e0f034a732b81757393816c9fadc025377",
+        "tokenizer.json": "ce3ef4563a030a0caa2e4bda16fdb8408c69ed06358d7a7534baf3f90b8d137b"
+      },
+      "bytes": 111426383,
+      "runs": [
+        {
+          "ready_sec": 0.23331204199348576,
+          "n": 1536,
+          "us": [
+            31.917,
+            44.3015
+          ],
+          "rss_change": 264421376,
+          "uss_change": 261914624,
+          "peak_rss": 392986624
+        },
+        {
+          "ready_sec": 0.23365762500907294,
+          "n": 1536,
+          "us": [
+            32.0835,
+            44.5725
+          ],
+          "rss_change": 264257536,
+          "uss_change": 261750784,
+          "peak_rss": 393134080
+        }
+      ],
+      "us": [
+        32.00025,
+        44.437
+      ],
+      "private_bytes": 261832704.0
+    },
+    "wp16": {
+      "files": {
+        "tokenizer.json": "dad354a7b17a82e9a614daee12e22e46068cd1a2fc1d1bd00fe3a3243fee943f",
+        "model.safetensors": "5b716393d4b50e99f92d483a80c3c4a0fece57a5387abd4a7c1dbac41d878f57"
+      },
+      "bytes": 48952632,
+      "runs": [
+        {
+          "ready_sec": 0.02212179100024514,
+          "n": 1536,
+          "us": [
+            31.3125,
+            43.8855
+          ],
+          "rss_change": 72171520,
+          "uss_change": 70139904,
+          "peak_rss": 180109312
+        },
+        {
+          "ready_sec": 0.022424833005061373,
+          "n": 1536,
+          "us": [
+            30.9795,
+            42.95775
+          ],
+          "rss_change": 72384512,
+          "uss_change": 70352896,
+          "peak_rss": 180142080
+        }
+      ],
+      "us": [
+        31.146,
+        43.421625
+      ],
+      "private_bytes": 70246400.0
+    },
+    "wp32": {
+      "files": {
+        "tokenizer.json": "c5e3d2a7b6031dd2a2691b685a04e510c75e7a86906ad7cefa2de8f452154e3a",
+        "model.safetensors": "1cab2fd30eb7b4215aaa11781194d3eefa08278aaaf4c142c2991b17301a4802"
+      },
+      "bytes": 66064123,
+      "runs": [
+        {
+          "ready_sec": 0.029921166016720235,
+          "n": 1536,
+          "us": [
+            31.583,
+            44.4275
+          ],
+          "rss_change": 100401152,
+          "uss_change": 98369536,
+          "peak_rss": 209846272
+        },
+        {
+          "ready_sec": 0.0300662090012338,
+          "n": 1536,
+          "us": [
+            31.3125,
+            43.31275
+          ],
+          "rss_change": 100368384,
+          "uss_change": 98336768,
+          "peak_rss": 209715200
+        }
+      ],
+      "us": [
+        31.44775,
+        43.870125
+      ],
+      "private_bytes": 98353152.0
+    },
+    "wp64": {
+      "files": {
+        "tokenizer.json": "c84bb2cadb19fa4aea247d1b6437ef784be0001eb0242ec6d812a1e7a92385c2",
+        "model.safetensors": "b6189d50d65e524b777d607d68ca5dbd367ac37336f10191f985ba0cece9e8bb"
+      },
+      "bytes": 100290190,
+      "runs": [
+        {
+          "ready_sec": 0.046962082997197285,
+          "n": 1536,
+          "us": [
+            31.396,
+            43.8015
+          ],
+          "rss_change": 149143552,
+          "uss_change": 147111936,
+          "peak_rss": 261177344
+        },
+        {
+          "ready_sec": 0.046558417001506314,
+          "n": 1536,
+          "us": [
+            31.0625,
+            42.4685
+          ],
+          "rss_change": 149127168,
+          "uss_change": 147095552,
+          "peak_rss": 261341184
+        }
+      ],
+      "us": [
+        31.22925,
+        43.135
+      ],
+      "private_bytes": 147103744.0
+    }
+  },
+  "panel": "155d43c0287faabe262a51ad981c5bacfac5b84124931e1e75a304857b5381e0",
+  "order": [
+    "added32",
+    "wp32",
+    "wp64",
+    "word",
+    "v1",
+    "wp16",
+    "union",
+    "compiled",
+    "document",
+    "document",
+    "compiled",
+    "union",
+    "wp16",
+    "v1",
+    "word",
+    "wp64",
+    "wp32",
+    "added32"
+  ],
+  "note": "Two separate processes per bundle, 512 queries each, three warm passes. Median/p95 microseconds. Resident and private bytes measured after warm calls minus pre-load."
+}

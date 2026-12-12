@@ -1,0 +1,43 @@
+{
+  "status": "exploratory random split, full-index retrieval",
+  "builder": "ad73eb61ea67c5e47dce4654153fbfc7129eabe5465068f54a91866490c2afb4",
+  "script": "1b0502b1ef6e94d66c013234d773e579789f47ace4202e0399f48fa2f7ad2346",
+  "scifact": {
+    "n": 300,
+    "zero": 0.6096943021470217,
+    "mean_of_two_half_indexes": 0.6726849334836,
+    "single_positive": {
+      "n": 277,
+      "zero": 0.6106857020462886,
+      "included": 0.6953920973246902,
+      "absent": 0.6553531171372354,
+      "included_minus_absent_ci": [
+        0.02438660812520877,
+        0.056027516421510465
+      ],
+      "absent_minus_zero_ci": [
+        0.024238737288894554,
+        0.06738678872239016
+      ]
+    }
+  },
+  "fiqa": {
+    "n": 648,
+    "zero": 0.3727623009067084,
+    "mean_of_two_half_indexes": 0.4051127800513353,
+    "single_positive": {
+      "n": 220,
+      "zero": 0.37880233501842436,
+      "included": 0.41932339060403373,
+      "absent": 0.40577701311987807,
+      "included_minus_absent_ci": [
+        0.006532600537251956,
+        0.021283424561796282
+      ],
+      "absent_minus_zero_ci": [
+        0.008020221583519182,
+        0.04625929663998782
+      ]
+    }
+  }
+}
