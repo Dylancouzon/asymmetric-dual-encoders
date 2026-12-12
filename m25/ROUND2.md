@@ -55,3 +55,11 @@ December 12, 2026. A small direction change can reorder close documents even if 
 * D8 tests the opposite mechanism. Train the label term only where the teacher ranks the negative at least as high. This asks whether correcting teacher mistakes beats imitation.
 
 Report disagreement rates, per-source changes and direct comparisons with Nano. Follow the C pilot rule and original three-fit stops. The A diagnostic is excluded from claims about D because matched rows can overlap. Use clean development gain alone for D triage.
+
+## R2.5. Does spelling transfer survive retrieval and export?
+
+December 12, 2026. C4, C5 and C7 passed the spelling trigger. Repeat all three on clean queries at the two additional seeds. Use the original three-fit rule unchanged. Independently of that outcome, freeze C4 seed 25 for an engineering diagnostic. This is the first qualifying arm by number. Never promote it from the diagnostic.
+
+E1 tests whether clean-target spelling agreement transfers to exact nDCG. E2 checks the cost on brief inputs. E3 checks query noise outside the edit generator. Use rows 256 through 511 in original development order on each task. Use the first eligible substitution from the randomized sub routine with seed 251215, the brief routine and the literal request suffix " thanks in advance". Use the same labels and compare against Nano on identical edits. Count changed strings. Also report the unedited control. Use the original statistic and pairing. Treat these as dependent stress tests only. Stop any robustness claim on a nonpositive change or conflicting task directions. Cap scoring at ten minutes. Do not select on any of these results.
+
+E4 replays that exact fit and requires identical weights before testing the export. Write changed parameters into a private copy of the original ONNX graph. Require maximum absolute error at most 0.00001, cosine at least 0.9999, finite unit vectors, boundary truncation, and mixed batches. Verify deployed parameter count and the six files. Stop on any mismatch. Do not change the document side.

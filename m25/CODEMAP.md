@@ -29,3 +29,7 @@ Run m25/gradcheck.py before the C fits. The ln control intentionally reproduces 
 Use m25/stage.py continued after the C pilot. Only this stage file governs fit and repeat eligibility. The older screen flag and eligible.py apply to round one only. Run additional fits in separate processes for the listed arms at seeds 26 and 27. Use learn.py score continued3 25,26,27 C4 C5 C7 then stage.py continued3 continued.
 
 For the D pilots run m25/preferences.py 25 smoke, then omit smoke. Run m25/ranking.py D2 25 cpu smoke and repeat on mps. Run D1 through D8 individually with 25 mps and no smoke. Use learn.py score preferences 25 D1 D2 D3 D4 D5 D6 D7 D8 then stage.py preferences. The first three pilot fits used the helper from a73c77f. The next helper version adds authorization checks to the C training entry point and shared scoring. Keep full document banks and predictions private.
+
+Run m25/roster.py continued or preferences before acting on the corresponding pilot receipt. This checks every planned arm and every prediction hash and reconciles paired means. Call roster.reconcile on the three-seed report before relying on it.
+
+Run m25/replay.py smoke to check the unmodified export. Pass C4 to replay the fixed spelling fit and write its private ONNX package. Run m25/edits.py only after successful weight and parity checks.
