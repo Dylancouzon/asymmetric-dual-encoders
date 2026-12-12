@@ -1,0 +1,66 @@
+{
+  "name": "Qdrant/constella-nano",
+  "revision": "ef9f8585f665b5a2eff02f2db773f1a233d98348",
+  "cached_revision": "6bb167dc6f60d3992602235b8e8aaa374a309168",
+  "files": {
+    "config.json": "98fad585a266cd31954a97923401d745e971044cceb8edafde041057526980a4",
+    "model.onnx": "9ba0acf57b71dc31bc5512c5445078a797fa51cf3e85587d6b8a506bfc55dbc2",
+    "special_tokens_map.json": "0c995ed077668e947c7a9eeb9547d422dd1c772fe62423438ad94cba6cb8e13f",
+    "tokenizer.json": "c8e5d69002efaed707fbbc7a56c7e9743e83ff6d04ff55b1c351eb430e3d095a",
+    "tokenizer_config.json": "f200fb1884378ce61e48f716aeb66f7cb243a5d6f58927ae45a6e18e2526f817",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "package_bytes": 138747311,
+  "graph_initializers": 34392832,
+  "source": "25b3a8461e1f3201a094a8d8b240d8861108bf33fc7cb9b198b53ec2e5cda0a8",
+  "python": "3.12.13",
+  "numpy": "2.5.5",
+  "ort": "1.32.0",
+  "fastembed": "0.9.1",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "family": "PooledNormalizedEmbedding",
+  "dtype": "float32",
+  "prompt": "",
+  "raw_lengths": [
+    4,
+    2,
+    5,
+    3,
+    4,
+    511,
+    512,
+    513,
+    600
+  ],
+  "served_lengths": [
+    4,
+    2,
+    5,
+    3,
+    4,
+    511,
+    512,
+    512,
+    512
+  ],
+  "pooling": "masked mean, L2",
+  "batches": {
+    "1": {
+      "error": 8.940696716308594e-08,
+      "cosine": 0.9999999999997816,
+      "norm_error": 0.0
+    },
+    "2": {
+      "error": 8.940696716308594e-08,
+      "cosine": 0.9999999999997816,
+      "norm_error": 0.0
+    },
+    "9": {
+      "error": 7.450580596923828e-08,
+      "cosine": 0.9999999999999322,
+      "norm_error": 0.0
+    }
+  }
+}
