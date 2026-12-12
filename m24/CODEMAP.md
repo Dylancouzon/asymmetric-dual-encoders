@@ -194,3 +194,9 @@ Run edge_effects.py collect with .venv-mac, then edge_effects.py score with Fast
 ## U25
 
 Use sketch_inputs.py with the U24 source under work/m24/roles, then sketch.py fit and sketch.py score. The fit includes an explicit third-order tensor check. Run verify_changes.py u25. Both seeded hash maps use the same teacher targets.
+
+## U26 and U27
+
+Run dict_inputs.py in the FastEmbed environment after U24, then dict_worker.py job. Transfer edge_job.json, edge_keys.npz and dict_worker.py to the private Studio directory. Run dict_worker.py run in the isolated teacher environment. Bring edge_receipt.json and edge_out.npz back to work/m24/edge_dictionary. Independently run dict_reference.py in the laptop teacher environment. Run dict_scores.py and marginal.py in the FastEmbed environment. Check the paired results with verify_changes.py u26 u27. The small lookup arm uses the same denominator as the full dictionary, including edges absent from training.
+
+Run test_interaction.py in the FastEmbed environment for synthetic checks of U24 through U27. The tests do not read training examples, evaluation cases or result receipts. Imports currently require the U7 native library.
