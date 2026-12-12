@@ -1,0 +1,243 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "public": 0.8365086306855304,
+        "offset": 0.8358404606987238,
+        "half_a": 0.8377363808244438,
+        "half_b": 0.837892368176512,
+        "grammar": 0.8372538080225066
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "public": 0.7539128402455244,
+        "offset": 0.7534459586803339,
+        "half_a": 0.7534915158109321,
+        "half_b": 0.754106313498581,
+        "grammar": 0.7539742211810138
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "public": 0.609206035136274,
+        "offset": 0.609015907923485,
+        "half_a": 0.6082915168882818,
+        "half_b": 0.6089663492302886,
+        "grammar": 0.6069555151786115
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "public": 0.5457597363838359,
+        "offset": 0.5346464724982427,
+        "half_a": 0.5350391486288656,
+        "half_b": 0.536315799046673,
+        "grammar": 0.5360966400618087
+      }
+    }
+  },
+  "script": "abd893fe53d99e550171fe2cdf5c2c1e65d068aa3a65d4eec09855ed4e53c53c",
+  "model": {
+    "build": {
+      "command": [
+        "clang++",
+        "-O3",
+        "-std=c++17",
+        "-dynamiclib",
+        "m24/rules.cpp",
+        "-o",
+        "work/m24/synthetic/synthetic.dylib"
+      ],
+      "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+      "cpp": "401136bc533956e7b36c06c4c5fd771c9f22674d2c53274e0db837c995f48740",
+      "library": "c522b990a0117ebf28a12e1b3622736986261ab3d5d6ace8b10777620574ce56"
+    },
+    "script": "41953bd6c0e1a68bf11656ae87058bf12576d694d3de4ed370211433f0d2c05b",
+    "encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "teacher": {
+      "inputs": {
+        "script": "5c8c3913a1a38f597a04c41155df2924cb1a6f087dc688a96237a2b6126124e0",
+        "table": "0ecbc53b8d2c1694e4fb1ac41eb1d322d2d244c3b24d97c315cedc9b85fdcbde",
+        "seeds": [
+          20261221,
+          20261222
+        ],
+        "data": "da1c5384466fb9fb1f573d9c4d17984f8bf228b3df87cb643e8fa0d317cfe2c6",
+        "n": 65536,
+        "numpy": "2.5.2",
+        "elapsed": 15.368978084006812,
+        "totals": [
+          32799,
+          43834
+        ],
+        "eligible": 282505
+      },
+      "helper": "8f0f1761d0f20737acbbdabfe961cfa7307ec86874122ebafde24e20f3ef1483",
+      "teacher": {
+        "teacher": "873a4040536c8f90e2b4aa9d7ec34c6e0dd784da5e4a6530a3310d5ad738079a",
+        "_paths": "02907db427add704a3aea996fed6fc42700092329f8d310f3eb56d0f5592abbe",
+        "encoders": "e3c88e04cbcb62b12d9f0cad735d00b673f23cfa1628752d3804f0d3356be9d3"
+      },
+      "prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery: ",
+      "rev": "ffeb2b7ee715c226d4ffe5e4619f7dbb48624c20",
+      "torch": "2.8.0",
+      "parts": [
+        "4a0b57ede7174419d2bd2b0a70197af3aab664dff00a30ada17d48ece61a568c",
+        "97eb55fb86a76d8f9c725a51c05b669d23000acbf9b8e5ddf80871763945a729",
+        "387e42e7620eb938a768e35a26f93780edede299466e665fbf39b8e3028a75fb",
+        "b98f612b68b0a2fb5ea6419cdba0fd32b287c1af9a673db6b08b6bfc51bac1d4",
+        "34df2fd8ee51ffff6e1f654a53b543776d6b871a1e9c67d01dc37ea8a5e26643",
+        "ab8adacf6e2405f065914a9d4a83e9c493ec05921c02a10d1af6750d90f05804",
+        "2b817ad091e160fa9c2a049e48c350034704e3b711bfba190a85c1a798ed110f",
+        "82e3c1a71d7bbbf9cfa4aba60dfdccabee9b7cd95e6fbd461fd68e0729ff9ead",
+        "ca452090233fcbd21165acf4ee9dbf32d084c248c610cec779fbebd5130473a9",
+        "b0fd4e5ece00d06508d58fe43cf206657b77828059eaf73558a9decd3dae1e97",
+        "75b81b7f0a823d085c8ff0f9c0b5d8c888db1f1e3999f96b390a048fb005edd1",
+        "1347226529c507114e13f4942d905038a21c7b919efe6bb523b5401b2fef06e2",
+        "8a3537ad36905125cb32c931e76314a66b7d375f4fb0d48151295137a9b077d3",
+        "235aba0f4fbe614d990ae90103d9ce1874f9e3215578052e9a04573bb302726d",
+        "686acccdd03606fb868092747b61983799d5ea8702d37a6c7636d3f846b9083f",
+        "ccd62fc91000a71af1780479e0263dcdab7e56bc7b48a3fbb696a61de240009e"
+      ],
+      "agreement": 0.9999991655349731,
+      "out": "6cff63f94d01697e8809e6f55898dd9209f997d0db18ee891bf6c65bd9512559",
+      "elapsed": 313.298788916989
+    },
+    "files": {
+      "offset": "187b7026cdfb128e53ed6643a384efbfc39c782caaf9d7e91a95a3fd683b896a",
+      "half_a": "f1cdc0113729ddfe8f135933221eac7b4e98662ffd35e7a2dab071d71a7bbb9f",
+      "half_b": "f0e05eb70009d3277804672bff6db48d1031a4bae3a7453c096bfcb34e5abd9c",
+      "grammar": "49064ee8e76669e63a24011aad6435bb40bd9a6fba9edfb033d33be6501dc879"
+    },
+    "numpy": "2.5.2",
+    "seconds": 62.549374750000425
+  },
+  "build": "453610f86ecb9d69d5ea700dbf557907c63abd6e8382d42a8aa41722cf3a9511",
+  "u42": "7b9e669ac22131f8f9c8c5791fde103f3cb23afdfc42ad6493839ead97ba7c8c",
+  "changes": {
+    "offset minus v1": [
+      0.006018887549684807,
+      0.003088107738773054,
+      0.00910868178334214
+    ],
+    "offset minus public": [
+      -0.0031096106625947972,
+      -0.00536162038231548,
+      -0.0008319139314564257
+    ],
+    "half_a minus v1": [
+      0.006421328137619248,
+      0.0033840499114804377,
+      0.009529750479859394
+    ],
+    "half_a minus public": [
+      -0.002707170074660353,
+      -0.004984548788147571,
+      -0.00039034069037706723
+    ],
+    "half_b minus v1": [
+      0.0071018950875021015,
+      0.004018181589889045,
+      0.010176556568547037
+    ],
+    "half_b minus public": [
+      -0.0020266031247775027,
+      -0.004336105723956121,
+      0.00020949215752814196
+    ],
+    "grammar minus v1": [
+      0.006351733710473572,
+      0.003277093386591823,
+      0.00944074173168121
+    ],
+    "grammar minus public": [
+      -0.0027767645018060283,
+      -0.005135056069164068,
+      -0.0005112570217165667
+    ],
+    "grammar minus offset": [
+      0.0003328461607887682,
+      -0.0012626119187292056,
+      0.0018741655742069083
+    ]
+  },
+  "paired": "3b36b09dd74dddbda4f28dc7e1d136116e3139fc529c1933b1aa616420d13e4e"
+}
