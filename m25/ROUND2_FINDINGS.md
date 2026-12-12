@@ -30,7 +30,7 @@ The layer-six and character-edit seed standard deviations were 0.00027 and 0.000
 
 ## Evidence boundaries
 
-The student remains private. SQuAD and ESCI are development proxies with prior exposure. The approved training sources and attribution remain in the [input record](../m24/INPUTS.md). Repeated experiments can overfit these two tasks. Prior transfer, known BEIR and protected evaluations contributed no selection scores. No current result establishes broad generalization. The historical BEIR roster and deployment baseline remain in the [first decision](FINDINGS.md).
+The student remains private. SQuAD and ESCI are development proxies with prior exposure. The approved training sources and attribution remain in the [input record](https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/67de1de9be6bd0db94cca584bf3f2d4ffdaeba5c/m24/INPUTS.md). Repeated experiments can overfit these two tasks. Prior transfer, known BEIR and protected evaluations contributed no selection scores. No current result establishes broad generalization. The historical BEIR roster and deployment baseline remain in the [first decision](FINDINGS.md).
 
 The normalization-only path needed a gradient fix. The [CPU replay](gradcheck.json) shows why a forward test alone was insufficient. The original spelling-fit replay missed its exact weight hash. A separate seed 28 retained its checkpoint before export. Its [new graph](export.json) passed mixed-batch and truncation checks. It remains an engineering diagnostic. No intact seed 25 spelling artifact is claimed.
 

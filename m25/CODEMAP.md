@@ -1,5 +1,15 @@
 # M25 code map
 
+M25 used the M24 helpers and input manifests from commit `67de1de9be6bd0db94cca584bf3f2d4ffdaeba5c`. For reproduction, use a separate worktree at the [complete Nano research snapshot](https://github.com/Dylancouzon/asymmetric-dual-encoders/tree/698d75583005f82e21cdded124f30f6fd21450b2). This keeps the pinned dependencies together without bringing the Zero milestone into main.
+
+```sh
+git fetch origin m25-nano-v2
+git worktree add --detach ../nano-m25-replay 698d75583005f82e21cdded124f30f6fd21450b2
+cd ../nano-m25-replay
+```
+
+The synthetic selection test imports `m24/prepare.py` and loads the Nano tokenizer. Run it after the first setup step below.
+
 Use Python 3.12 in a separate .venv. Keep all private inputs, model files, and logs in ignored work/m25. Start from [the plan](../instructions-m25.md). M24 prepare.py defines both public development tasks. Its ROOT must never target a writable M24 location.
 
 Use a fresh ignored work/m25 directory. Install [requirements.txt](requirements.txt) into .venv. Use umask 077. Set M24_INPUT to the read-only M24 work directory containing only the approved inputs. Set HF_HUB_OFFLINE=1, OMP_NUM_THREADS=2, OPENBLAS_NUM_THREADS=2, VECLIB_MAXIMUM_THREADS=2, and RAYON_NUM_THREADS=2. Use four ORT threads. Run from the repository root with Python assertions enabled.
@@ -14,7 +24,7 @@ Use a fresh ignored work/m25 directory. Install [requirements.txt](requirements.
 7. Run m25/stress.py after the quality decision. Run m25/recheck.py prepare to extract grouped paired scores. Run recheck.py replay with only paired.json in a private directory. The second bootstrap uses an independent random number generator.
 8. Run m25/providers.py release, then m25/providers.py main with PYTHONPATH pointing at the pinned FastEmbed main checkout in work/m25/main. Keep separate compilation caches. Combine the profile JSON files with jq -s 'map(del(.traces[]?.ops))'. Each ORT session includes its own model_run count. The main Core ML session runs once during warmup. An execution during warmup alone does not establish dispatch.
 9. Set M15_INPUT to the read-only input root with the approved qdrant/qdrant binary, e16-quantization-pilot/storage, and hub_vectors/fiqa. Use a free local port pair. Run m25/serve.py smoke, then m25/serve.py timing in a confirmed window. Unset PYTHONPATH for the launcher. The script selects each worker's checkout, verifies the graph, and removes only its own disposable server copy. It never changes the source collection. The M24 historical order proof at c187558 supplies the FiQA ID and text hashes.
-10. Use [the input inventory](../m24/INPUTS.md) for approved training revisions and attribution. The only training sources used in M25 were SQuAD by Rajpurkar et al. (CC BY-SA 4.0) and Amazon Science ESCI (Apache 2.0). Keep these notices and the MIT notices from Qdrant and NovaSearch for any future distribution. The private scripts require the completed M24 caches. They cannot rebuild those caches from a standalone clone.
+10. Use [the input inventory](https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/67de1de9be6bd0db94cca584bf3f2d4ffdaeba5c/m24/INPUTS.md) for approved training revisions and attribution. The only training sources used in M25 were SQuAD by Rajpurkar et al. (CC BY-SA 4.0) and Amazon Science ESCI (Apache 2.0). Keep these notices and the MIT notices from Qdrant and NovaSearch for any future distribution. The private scripts require the completed M24 caches. They cannot rebuild those caches from a standalone clone.
 
 Run m25/export_check.py for separate hidden-state parity and unprofiled Core ML reproduction. Run .venv/bin/python m25/verify.py timing to check recorded results and print timing medians. The initial screen hash is checked against Git commit bc73b34. The later generic scorer reuses the same metric and uncertainty calculation.
 

@@ -10,7 +10,7 @@ The original research targets and loss limits remain unchanged. Only the two old
 
 ## R2.1. Locate the bottleneck before training
 
-Use [U56](../m24/u56.json) rows from both licensed sources with balanced deterministic splits. Shuffle each source independently with seed 251213. Use the first 8,192 per source for this screen, the next 2,048 per source for the diagnostic, and leave the rest available. The diagnostic estimates behavior on additional training-distribution strings. It cannot confirm generalization. Use [Nano's layer contract](../m10src/nano10.py) and [the historical recipe](../m13/build_config.json).
+Use [U56](https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/67de1de9be6bd0db94cca584bf3f2d4ffdaeba5c/m24/u56.json) rows from both licensed sources with balanced deterministic splits. Shuffle each source independently with seed 251213. Use the first 8,192 per source for this screen, the next 2,048 per source for the diagnostic, and leave the rest available. The diagnostic estimates behavior on additional training-distribution strings. It cannot confirm generalization. Use [Nano's layer contract](../m10src/nano10.py) and [the historical recipe](../m13/build_config.json).
 
 * A1. Reconstruct all attention and feed-forward operations from the frozen ONNX constants. Require CPU agreement within 1e-5 on single, mixed, long and boundary cases, and inspect MPS parity separately. Otherwise stop before training.
 * A2. Measure how much error lies outside the range of individual projection blocks and their unions. An orthonormal projection of target vectors gives a geometric bound. Use no query labels. Stop a proposed reduction if the bound is below Nano's measured cosine.
