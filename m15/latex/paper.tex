@@ -41,6 +41,8 @@
   \KOMAoptions{parskip=half}}
 \makeatother
 \usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
 \newcounter{none} % for unnumbered tables
 \usepackage{calc} % for calculating minipage widths
 % Correct order of tables after \paragraph or \subparagraph
@@ -225,7 +227,7 @@ Among the ten registered models, gte-large-en-v1.5 ranked first with its
 original encoder and last with its fitted lookup table. Stella produced
 the highest-scoring table. Both models used 1,024-dimensional vectors.
 Part of the reversal comes from a direction that all of a model's query
-vectors share, as the following paragraphs show. We tested 16 more
+vectors share, as the paragraph after Figure 2 shows. We tested 16 more
 models to see whether the pattern held beyond the original ten. Across
 all 26, a model's original retrieval rank gave little indication of
 where its lookup table would rank {[}1{]}.
@@ -242,24 +244,19 @@ We also tested whether query-vector similarity could predict retrieval
 quality. We measured similarity as the mean cosine similarity between
 each table's query vectors and its original encoder's vectors. Both e5
 tables matched their original encoders more closely than Stella's table
-did, but both scored lower on retrieval. Raw cosine similarity hides a
-shared component. Many models place every query vector near one common
-direction, and a fitted table copies that mean direction in full. It
-copies only part of what separates one query from another. When we
-subtracted the mean query vector before comparing, similarity tracked
-how much of its original model's score a table kept (Spearman +0.81 over
-26 models). Raw similarity did not (−0.13) {[}1{]}.
-
-This points to a simple correction. At search time, subtract the
-original model's mean query vector from the table's query vector and
-normalize the result again. The index does not change, and the mean
-comes from unlabeled training queries. In an exploratory test on
-SciFact, NFCorpus, ArguAna, and SCIDOCS, the correction raised 24 of the
-26 fitted tables by 0.053 nDCG@10 on average. The other two changed by
-less than 0.002. The same step lowered the original models' own scores.
-Stella's table still scored highest, and the rank correlation between
-original and table scores rose from +0.20 to +0.50. The released Zero
-table, which we trained instead of fitting, did not improve {[}1{]}.
+did, but both scored lower on retrieval. The cause is a direction that
+all of an encoder's query vectors share. Embedding models often place
+their vectors in a narrow cone, a property called anisotropy {[}21{]}. A
+fitted table copies that shared direction but only part of what
+separates one query from another, so raw similarity overstates the
+match. Removing the shared direction at search time corrects much of the
+loss: subtract the original encoder's mean query vector from the table's
+vector, then normalize again. This step, called centering, is a standard
+way to post-process embeddings {[}22{]}. In an exploratory test on four
+of the six datasets, this raised 24 of the 26 fitted tables by 0.053
+nDCG@10 on average, without changing the index. Stella's table still
+scored highest. The released Zero table, which we trained instead of
+fitting, did not improve {[}1{]}.
 
 The table that ranked first on the development queries also ranked first
 on the evaluation datasets. A predictor based on the original encoder's
@@ -267,11 +264,13 @@ retrieval score and vector dimension picked a weaker table. In a
 follow-up with seven new models with completed table fits, the two
 methods picked tables with the same evaluation score {[}1{]}.
 
-For an existing index, use its original model as the teacher. Compare
-replacement encoders on separate queries with relevance judgments. In
-our registered comparison, fitting a table took four to seven minutes
-per model on an A100. That time included encoding the training queries,
-except for Stella, whose vectors were already cached {[}1{]}.
+For an existing index, use its original model as the teacher. If you fit
+a lookup table, subtract the original model's mean query vector at
+search time. Compare replacement encoders on separate queries with
+relevance judgments. In our registered comparison, fitting a table took
+four to seven minutes per model on an A100. That time included encoding
+the training queries, except for Stella, whose vectors were already
+cached {[}1{]}.
 
 \subsubsection{How we fitted the candidate
 encoders}\label{how-we-fitted-the-candidate-encoders}
@@ -1009,5 +1008,14 @@ results}.
 Questions search sweep}.
 \href{https://github.com/Dylancouzon/asymmetric-dual-encoders/blob/02b49de2ae04e4012d5219782433a7d539b27103/m15/MEASUREMENTS.md\#L746-L772}{Benchmark
 methods}.
+
+{[}21{]} Kawin Ethayarajh. How Contextual are Contextualized Word
+Representations? Comparing the Geometry of BERT, ELMo, and GPT-2
+Embeddings. EMNLP-IJCNLP, 2019.
+\href{https://arxiv.org/abs/1909.00512}{arXiv:1909.00512}
+
+{[}22{]} Jiaqi Mu, Suma Bhat, and Pramod Viswanath. All-but-the-Top:
+Simple and Effective Postprocessing for Word Representations. ICLR,
+2018. \href{https://arxiv.org/abs/1702.01417}{arXiv:1702.01417}
 
 \end{document}
