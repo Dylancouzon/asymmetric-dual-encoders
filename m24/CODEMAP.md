@@ -335,3 +335,7 @@ After synthetic.py generate and U43, run geometry_input.py prepare locally, then
 ## D14
 
 Diagnostic only. missing_limits.py collect in the offline Mac environment creates private query outputs from development terms. Run missing_limits.py score with FastEmbed. No file from this experiment may be used by a build.
+
+## U48
+
+Run forms.py prepare locally, forms.py probe in the offline Mac teacher environment, and forms_fit.py train locally. Use forms_scores.py with FastEmbed for independent spot checks and paired hit verification. The seed dump is identical to U42. No queries enter vocabulary construction.
