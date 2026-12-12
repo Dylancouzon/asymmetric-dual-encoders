@@ -35,3 +35,5 @@ Run m25/roster.py continued or preferences before acting on the corresponding pi
 Run m25/replay.py smoke to check the unmodified export. Pass C4 to replay the fixed spelling fit and write its private ONNX package. Run m25/edits.py only after successful weight and parity checks.
 
 Run m25/headroom.py with the two authenticated M24 query matrices. Run m25/paired.py headroom continued3 preferences middle to replay paired intervals. Run m25/gates.py with smoke, fit, then score. The scoring command skips execution when no arm passes. The gates use the A probes and never need new document vectors.
+
+The original E4 replay failed exact weight identity. Never substitute replayed weights. E5 starts from a fresh seed with m25/retained.py, then runs m25/edits.py on that private package. For H1 through H8 use m25/repair.py grad H1 then train H1, replacing the arm name in order. Use a separate process per command. Finish with repair.py score.
