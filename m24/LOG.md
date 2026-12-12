@@ -1059,3 +1059,7 @@ Nano released the local M5 at 13:02:03 UTC, ahead of schedule. See [instructions
 ### G4 through G6. December 12
 
 [The short-code follow-up](GENERALIZATION.md#g6-results) found complete representation of the tested short letter-digit combinations and partial literal recovery. The offline teacher gained 31 net hits over V2 for longer missing codes. Stop the spacing, centering, and overlapping-window variants. Preserve all four negative static tests. Keep the same model and frozen comparisons.
+
+### Second round. December 12
+
+[G7 to G10](ROUND2.md) isolate the term cutoff, test conservative spelling repair, challenge the first synthetic results with different message layouts and edit positions, and stop a direct ranking refit. Keep the larger context and spelling ideas for replication. The best score on a single template failed on other layouts. No changes to the selection or the locked model.

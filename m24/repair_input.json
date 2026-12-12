@@ -1,0 +1,141 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "original": 0.8445501430261532,
+        "original_fix": 0.844626378240651,
+        "swap": 0.7963145382315394,
+        "swap_fix": 0.8239128868967008,
+        "space": 0.811213120075172,
+        "space_fix": 0.8187456939210764,
+        "combined": 0.6973592075919363,
+        "combined_fix": 0.7348089360559231
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "original": 0.7602599382429769,
+        "original_fix": 0.7599340848491509,
+        "swap": 0.6465527271544224,
+        "swap_fix": 0.7164059909231759,
+        "space": 0.6900827091438357,
+        "space_fix": 0.7199570558031629,
+        "combined": 0.4178415785086555,
+        "combined_fix": 0.4762915207825412
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "original": 0.6268929918289577,
+        "original_fix": 0.6271790743698175,
+        "swap": 0.5668955727829275,
+        "swap_fix": 0.6003410941450948,
+        "space": 0.5851294341841042,
+        "space_fix": 0.5962299818443162,
+        "combined": 0.49621869715246963,
+        "combined_fix": 0.5300969527266799
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "original": 0.5603462434592635,
+        "original_fix": 0.56031158104167,
+        "swap": 0.49790821234770144,
+        "swap_fix": 0.5299562738675956,
+        "space": 0.5162964601263752,
+        "space_fix": 0.5231900229170646,
+        "combined": 0.3984140004438551,
+        "combined_fix": 0.4403798119572752
+      }
+    }
+  },
+  "parent": "611bef19733044da7c00daaf849a89ab8e9a972477c7b81329d30520737d76e3",
+  "source": "bb3e5ed07b141408f3729cb442e7a086fa7fd64beaf8b1f3be196d3c5889e455",
+  "helper": "d7cb0198b14e42dbfb852fad223707bb9d5a4ee3fe17060d2a0dc462f77bd578",
+  "words": 431855,
+  "edits": {
+    "squad": {
+      "original": 128,
+      "swap": 5750,
+      "space": 3233,
+      "combined": 5695
+    },
+    "esci": {
+      "original": 51,
+      "swap": 659,
+      "space": 491,
+      "combined": 330
+    },
+    "physics": {
+      "original": 20,
+      "swap": 633,
+      "space": 337,
+      "combined": 544
+    },
+    "programmers": {
+      "original": 15,
+      "swap": 513,
+      "space": 262,
+      "combined": 448
+    }
+  },
+  "changes": {
+    "original_fix minus original": [
+      4.5048598449633436e-07,
+      -0.0004224558780041354,
+      0.0004602793307148488
+    ],
+    "swap_fix minus swap": [
+      0.040736298828994204,
+      0.03662609541331595,
+      0.045088731832881736
+    ],
+    "space_fix minus space": [
+      0.013850257739033162,
+      0.011513189036281912,
+      0.016456591979629967
+    ],
+    "combined_fix minus combined": [
+      0.04293593445637575,
+      0.03853468017808656,
+      0.047255390420255006
+    ],
+    "original_fix minus v1": [
+      0.020794467224810813,
+      0.017240473229041833,
+      0.024370130718398397
+    ]
+  },
+  "paired": "1594119d34213d8acad2122a44df7bfc4725640f34444e630e08e1a40afadc22"
+}

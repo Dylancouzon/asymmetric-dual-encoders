@@ -1,0 +1,153 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "public_eval": "095b2cd0a5276acbf296dab8a3e215686edbe1a3e949e6a06e66bcbfb0c802d9",
+    "public_words": "141f1cfa190c168e70f1fd74a7658853a21f94f723f34311edee206c607509ae",
+    "public_encoder": "e647014edebd72d734b294c87cd865224980492c4a579ef0eb5eb15198418af1",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "v1": {
+    "model.safetensors": "fa798c355d9bc602f8314d7ca411c27467787cee19ad15e25390c2f9aaec37d0",
+    "tokenizer.json": "997eaeff157a7d4db899b8f2278ad3db6e323e609ae956b9c5035550f581eeee"
+  },
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "full": 0.8445501430261532,
+        "rank": 0.8457242851979059,
+        "shared": 0.8364416463314974,
+        "shared_rank": 0.8377960435281079
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "full": 0.7602599382429769,
+        "rank": 0.7599395969639552,
+        "shared": 0.7497246715762897,
+        "shared_rank": 0.7499685342257402
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "full": 0.6268929918289577,
+        "rank": 0.6266064279461734,
+        "shared": 0.6113984115441624,
+        "shared_rank": 0.6117311475458013
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "full": 0.5603462434592635,
+        "rank": 0.5609360371815393,
+        "shared": 0.5390822429645621,
+        "shared_rank": 0.5398734001880197
+      }
+    }
+  },
+  "script": "34273e1263c2ad73f9e3b78fe9f2c4d4b086313f06cb2aeb584fed60202f46d2",
+  "helper": "d7cb0198b14e42dbfb852fad223707bb9d5a4ee3fe17060d2a0dc462f77bd578",
+  "cpp": "c4e844048b48f86ec293d5a8c708d3aae2ccb8d85a521b944f5489d636a5b14a",
+  "overlap": "2471694068d0386e12275187515f1208e15cf00c8f23382d691d725924e1f3cd",
+  "u57": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+  "fit": {
+    "a": {
+      "steps": 3,
+      "converged": true,
+      "before": {
+        "accuracy": 0.8311419527635748,
+        "loss": 0.3931886870570501
+      },
+      "after": {
+        "accuracy": 0.8311419527635748,
+        "loss": 0.39159081729978945
+      },
+      "digest": "698434c21d8a0131bda61fb82f666e8341ef8728ccc65da99f16965b99c6f012"
+    },
+    "b": {
+      "steps": 4,
+      "converged": true,
+      "before": {
+        "accuracy": 0.8293670264965658,
+        "loss": 0.3813672900092442
+      },
+      "after": {
+        "accuracy": 0.8302870461236511,
+        "loss": 0.37976377620545576
+      },
+      "digest": "8a3dae750d02f3d3d484152b6de480319521c2b8671f31626f9810c716f5e6b1"
+    },
+    "full": {
+      "steps": 3,
+      "converged": true,
+      "before": {
+        "accuracy": 0.8302578516436518,
+        "loss": 0.3873003802787467
+      },
+      "after": {
+        "accuracy": 0.8310827324941956,
+        "loss": 0.38516461455232887
+      },
+      "digest": "82c07d3da4c3ddda8eaa0468711601416dd2126d9b78d52565df37c5fe6d16a5"
+    }
+  },
+  "bank": {
+    "exact": 0,
+    "bags": 0,
+    "eight": 0,
+    "cross_length_four": 5,
+    "any_four": 9,
+    "kept": 8183,
+    "total": 8192,
+    "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+  },
+  "split": "44ee3871958705f21bfd388c99c31f23d225125f16c65dd12581bea02d988f40",
+  "pairs": 25709,
+  "sizes": [
+    4076,
+    4107
+  ],
+  "vectors": "4c534bd13ed2c2f9bcf625ad88f45ced4fec1273a3a339df3eeb382139b5a3f2",
+  "changes": {
+    "rank minus full": [
+      0.0002892576830555597,
+      -0.0005112275923485351,
+      0.0010715704145933844
+    ],
+    "rank minus v1": [
+      0.021083274421881883,
+      0.017559421025995985,
+      0.024717357226163583
+    ],
+    "shared_rank minus shared": [
+      0.0006805382677893523,
+      -0.00018463789302424315,
+      0.001604944621770977
+    ],
+    "shared_rank minus v1": [
+      0.007623968971405744,
+      0.004780906485655025,
+      0.010430419805291724
+    ]
+  },
+  "paired": "d2763b181696c2c2ec77c3f8bc31b3d7c28ccc9f03c1d44351772b1e55cd7025"
+}
