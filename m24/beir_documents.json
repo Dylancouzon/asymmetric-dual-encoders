@@ -1,0 +1,319 @@
+{
+  "source": "d25c1bcea5c0bfe6eecb0e3492e684d1e49e43729dee87f1bae0495f2c814331",
+  "archive": "7338538fd2984d0905c8e459d43005c36c9efc25b4deed43403088b3e0a353dd",
+  "registry": "6d881d8d0b9ad3aebb042a10016e4d4a3ef4df674e08b4bada6114b932278193",
+  "data": {
+    "scifact": {
+      "source": "BeIR/scifact",
+      "revision": "b3b5335604bf5ee3c4447671af975ea25143d4f5",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 4469916,
+          "sha": "243324b35f03d82bd6d98a5f575966876e86cad7ce16e5333a35b1b793dc4f45",
+          "git": "c73228b3b84d8db9dba4c5ec5474045128a97e7a"
+        }
+      },
+      "count": 5183
+    },
+    "nfcorpus": {
+      "source": "BeIR/nfcorpus",
+      "revision": "b5026a0e96e8a7ac4f95f482a596389289d46269",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 3157570,
+          "sha": "f2a1c0b570a5efdf23cfa36f5e573d062cc113c6e7251e22c69b323a33ea895e",
+          "git": "fb95dd1534682599fbe7350acd98369d100b44b5"
+        }
+      },
+      "count": 3633
+    },
+    "scidocs": {
+      "source": "BeIR/scidocs",
+      "revision": "acebceec772628c6679d76d6cff30ad517d17f4e",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 18673258,
+          "sha": "e1855cbf47a19e4ff1fc870674c3c441bc5a32a76ecc151851d4452a9aa43a28",
+          "git": "48f94f2fcb91301da82e21801ed265c7880f5aa8"
+        }
+      },
+      "count": 25657
+    },
+    "trec-covid": {
+      "source": "BeIR/trec-covid",
+      "revision": "7e16fde3016c639c7f856e803f4bab92645562c4",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 110609513,
+          "sha": "d76cea1b2304dbe67a1a54f7376a61de294976682a1d7d58d82de27141f3ba4a",
+          "git": "abe8319a38bacf9a08c08c02e62754016fd88ffb"
+        }
+      },
+      "count": 171332
+    },
+    "fiqa": {
+      "source": "BeIR/fiqa",
+      "revision": "979c07a7cb5ccc6ca009792241fa1250b98055dd",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 27700817,
+          "sha": "b36bb07dab3bfad488190818828e749a52faf5ba391c1d51dac8b06064576f99",
+          "git": "b27ad19fabf506264262ecb102fadbe654b9e7d8"
+        }
+      },
+      "count": 57638
+    },
+    "arguana": {
+      "source": "BeIR/arguana",
+      "revision": "9bcf8fc0320c4e3860e25b8b85fa205fcdd7078f",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 4993889,
+          "sha": "18eedd19306ea9adbf83110d74a844dc9501a1bf084def48bfa5a8eab5600b86",
+          "git": "11bb72e8882a1f0f43b2c87e9086f21ccfb1c64b"
+        }
+      },
+      "count": 8674
+    },
+    "fever": {
+      "source": "BeIR/fever",
+      "revision": "426aea4d30c65c041f093ae072e25fb5a0e64659",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 1946483381,
+          "sha": "9a5d5f46d47ab1ae1557a9fce2748d80b1c7ecfb534aae2c4ab04a61552c1e4b",
+          "git": "5d234eb72166cff467bc15c74c98252288bfc425"
+        }
+      },
+      "count": 5416568
+    },
+    "dbpedia-entity": {
+      "source": "BeIR/dbpedia-entity",
+      "revision": "6029bd92b4a912ce92b2b0972999e297f76dbcbc",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 984212601,
+          "sha": "83c3208622875a87dad08b3f18cb9261c04f6e1a97e59404fc276d8e2958bc5d",
+          "git": "978e3ae51716ddc38a75ddf0bddd3f079faa7489"
+        }
+      },
+      "count": 4635922
+    },
+    "msmarco": {
+      "source": "BeIR/msmarco",
+      "revision": "a918e0d11a77ed33f42f29d98340b655593b96ad",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 1632573546,
+          "sha": "57d6fc19851d4a363fff8b3e9acb0b549d97d4b141bd2aedd1522149dfeb8bd6",
+          "git": "a2d74febce7fc6db782c8df4c166800421bc79bd"
+        }
+      },
+      "count": 8841823
+    },
+    "nq": {
+      "source": "BeIR/nq",
+      "revision": "b7253e6c379163d024ddb1d6948152a91a2e3b46",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 764191851,
+          "sha": "b7e8d5a99cfe94a1a0f175e274ae6d8f33fe0630f1ab529cd8537e82bd0aaa9e",
+          "git": "6a541898c2e56c34fc4b130f481785124b653ab8"
+        }
+      },
+      "count": 2681468
+    },
+    "hotpotqa": {
+      "source": "BeIR/hotpotqa",
+      "revision": "a7e8bab212f5a89f9be1bc9b654aa6dfa317f32b",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 975977704,
+          "sha": "23975eb1ce371778a38b49a4cc0ca23998b4e1979ee31d02b3032a3e0cd5d62e",
+          "git": "d040328f9c3a641c204573dc4b6ec533cb74a33f"
+        }
+      },
+      "count": 5233329
+    },
+    "webis-touche2020": {
+      "source": "BeIR/webis-touche2020",
+      "revision": "7ebed360c2743a0024cb96a404eb89e27c931ebc",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 356779687,
+          "sha": "73cceb94101bdd250a97baaf279446ca9b22ca08e6e2b742e13176306f2613f0",
+          "git": "fbd8d2d24fec72c5d4ba2a942d6ac1bbb8a2c2bd"
+        }
+      },
+      "count": 382545
+    },
+    "quora": {
+      "source": "BeIR/quora",
+      "revision": "54934c6ffc800b0928b057f047315b5d1a1d71d8",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 23601001,
+          "sha": "acabe3fb0a48ee43af17fbc155daf0ffae3d1089ce6a435e538e0c331d8289c5",
+          "git": "804a299afe33448f26202508706ece07e802590d"
+        }
+      },
+      "count": 522931
+    },
+    "climate-fever": {
+      "source": "BeIR/climate-fever",
+      "revision": "d4edc15f76aef202e29b730b4d6801a7dd70df01",
+      "files": {
+        "corpus/corpus-00000-of-00001.parquet": {
+          "size": 1946515492,
+          "sha": "3d3b8332f0146c4a5415dcba8a851ef61ccbb793790f4431a5ee2b47c90897fd",
+          "git": "2ddee7c69ebeb22e4d42b30a1b87c868304e86e3"
+        }
+      },
+      "count": 5416593
+    },
+    "cqadup-android": {
+      "source": "mteb/cqadupstack-android",
+      "revision": "e03f271e3f4a75f49787c838a62f671b35bc9004",
+      "files": {
+        "corpus.jsonl": {
+          "size": 14649473,
+          "sha": "2300f8885d3b0b8b614b3b166f1b69ed381faaefd28b69caa7127d05cd198006",
+          "git": "6b57f34dd7804c1cef1994e290e648b7bb9b3f53"
+        }
+      },
+      "count": 22998
+    },
+    "cqadup-english": {
+      "source": "mteb/cqadupstack-english",
+      "revision": "fa6afc4ce926dafd42b7b7c0a19ae40c4632d895",
+      "files": {
+        "corpus.jsonl": {
+          "size": 21516154,
+          "sha": "a828d718c40dd436a3dfd5ab6f5991a59cbb2c43ec90e183f6a593c12835a686",
+          "git": "e3963c9785b256daaf036bb3fc54592718baac2e"
+        }
+      },
+      "count": 40221
+    },
+    "cqadup-gaming": {
+      "source": "mteb/cqadupstack-gaming",
+      "revision": "1c9769860b1d666aae049c6ba60d76ecb244253e",
+      "files": {
+        "corpus.jsonl": {
+          "size": 24115962,
+          "sha": "8d4b279e1c825c66385ffa02f80d1b40620eed162c9b8bd144e320924e041b6d",
+          "git": "01a5abed3f5b3557f9d835b679b1ecf765cd3291"
+        }
+      },
+      "count": 45301
+    },
+    "cqadup-gis": {
+      "source": "mteb/cqadupstack-gis",
+      "revision": "080d0534a7c9fa7b856e77b752c042a6ddbd9714",
+      "files": {
+        "corpus.jsonl": {
+          "size": 39955855,
+          "sha": "dad17e0c065599b52ec97f3bd1640c20c1d15d4a0668c880c4894bffe82f0e7b",
+          "git": "59563b77b7eee770815bcbb26ec57fb16c7e44c4"
+        }
+      },
+      "count": 37637
+    },
+    "cqadup-mathematica": {
+      "source": "mteb/cqadupstack-mathematica",
+      "revision": "fc1af0b6c82dfd3a2aabfb4d9606ba7226268f05",
+      "files": {
+        "corpus.jsonl": {
+          "size": 20179408,
+          "sha": "df548167e3440135e2e8edfaac8f52f4c55d43759bd4fe2f3c131b2511a6cfef",
+          "git": "6e60ff71886f40c03c8ae494941dbf5fb6e01975"
+        }
+      },
+      "count": 16705
+    },
+    "cqadup-physics": {
+      "source": "mteb/cqadupstack-physics",
+      "revision": "9c2faaa08d173bccf24e1cc3fc1e39bf3caea961",
+      "files": {
+        "corpus.jsonl": {
+          "size": 33339323,
+          "sha": "82e45070b77af4f98d2c47c8afc44501f8b4543bd182a5ccab9cba26b3eb51ef",
+          "git": "30eb3e03500536501e90cf6690f432f1cb898d6a"
+        }
+      },
+      "count": 38316
+    },
+    "cqadup-programmers": {
+      "source": "mteb/cqadupstack-programmers",
+      "revision": "339629ee116f204b54b1cfd50b9084199a6d415c",
+      "files": {
+        "corpus.jsonl": {
+          "size": 35424817,
+          "sha": "8ccab1a30048df7a873dcd1d41ee441f44cbbad430d427fc148051fe3836abd7",
+          "git": "515f88b5e46bf27b9bfe35787cff690f4252f215"
+        }
+      },
+      "count": 32176
+    },
+    "cqadup-stats": {
+      "source": "mteb/cqadupstack-stats",
+      "revision": "6b474f6f6dca1fe17f197f04500b537417692250",
+      "files": {
+        "corpus.jsonl": {
+          "size": 46674553,
+          "sha": "aed80c72173ea443c8c5ee1f7c9a82d1470b7cd20e940435f71643047232feae",
+          "git": "f6dd414a9fba5f1b22ff20b3783d6e2c1a7d84a3"
+        }
+      },
+      "count": 42269
+    },
+    "cqadup-tex": {
+      "source": "mteb/cqadupstack-tex",
+      "revision": "2b6f1e278efc77f54ab343b200f5fc7fcd2fc934",
+      "files": {
+        "corpus.jsonl": {
+          "size": 93803215,
+          "sha": "bd4de687fde897ccf6d69a75d6e48cb776f790b362d2791ed7ae4be316a03dc8",
+          "git": "fa111a989edb8bd7676dffad960196bc5987284f"
+        }
+      },
+      "count": 68184
+    },
+    "cqadup-unix": {
+      "source": "mteb/cqadupstack-unix",
+      "revision": "3197b09145642430d9db451fcdc1e1987e54d74c",
+      "files": {
+        "corpus.jsonl": {
+          "size": 49881412,
+          "sha": "fd1c0922dc036962440cfc9d440574ca0e22bfcbc5f6059072e7339fdb8d569e",
+          "git": "8c51640d0dd05b341c27535fefb324f1580cab99"
+        }
+      },
+      "count": 47382
+    },
+    "cqadup-webmasters": {
+      "source": "mteb/cqadupstack-webmasters",
+      "revision": "c691d4af16c19a79df7ee93bfbd12cc186a5bc92",
+      "files": {
+        "corpus.jsonl": {
+          "size": 13091333,
+          "sha": "a9a6805b080fbee8d0b42d4a351db22dedd8e4dec33dc2ad70a293fa5d62155d",
+          "git": "af074673c541039e861d093d4a90e8d2a99331fc"
+        }
+      },
+      "count": 17405
+    },
+    "cqadup-wordpress": {
+      "source": "mteb/cqadupstack-wordpress",
+      "revision": "6117bc4829afb46d0af6ad6106d1f942e1048281",
+      "files": {
+        "corpus.jsonl": {
+          "size": 57032437,
+          "sha": "089b11077372513eca8cc16653485aff1f232f8be18d8c6263be4b3b2bda0078",
+          "git": "83e0a7b0da0ac92b5bf2a999bf360750bf744929"
+        }
+      },
+      "count": 48605
+    }
+  }
+}

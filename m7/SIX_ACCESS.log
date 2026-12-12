@@ -645,3 +645,10 @@
 {"ts": "2026-12-11T19:57:47-05:00", "dataset": "fiqa", "argv": ["m24/test_builder.py"], "pid": 71632}
 {"ts": "2026-12-11T19:58:17-05:00", "dataset": "scifact", "argv": ["m24/coverage.py"], "pid": 71751}
 {"ts": "2026-12-11T19:58:19-05:00", "dataset": "fiqa", "argv": ["m24/coverage.py"], "pid": 71751}
+{"ts": "2026-12-12T07:33:54-05:00", "dataset": "scifact", "argv": ["m24/B1", "post-access audit", "Studio corpus-only rehearsal. Three isolated roots, download, pinned hashes, encode and resume, no queries or labels."], "pid": 22351}
+{"ts": "2026-12-12T07:33:54-05:00", "dataset": "fiqa", "argv": ["m24/B1", "post-access audit", "Local FiQA M15 hub vector and ID checksums and cloned local deployment graph, no queries or labels."], "pid": 22351}
+{"ts": "2026-12-12T07:37:22-05:00", "dataset": "scifact", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
+{"ts": "2026-12-12T07:37:22-05:00", "dataset": "nfcorpus", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
+{"ts": "2026-12-12T07:37:22-05:00", "dataset": "arguana", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
+{"ts": "2026-12-12T07:37:22-05:00", "dataset": "scidocs", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
+{"ts": "2026-12-12T07:37:22-05:00", "dataset": "trec-covid", "argv": ["m24/beir_batch.sh", "B1 Studio corpus-only recovery and ID/text checks, no queries or labels"], "pid": 23466}
