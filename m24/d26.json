@@ -1,0 +1,47 @@
+{
+  "script": "43c0f74f501535ea6cf79b05fa313fd51b78b7a157f7c74348ac3a5e39c0658e",
+  "stages": {
+    "term_features": {
+      "code": "55a92d8c7a0a522e6f5f40fc8dca7f28a0859f7aaa236efbacedab5437d3d64f",
+      "reference": "ab69f6bc140cc8c56528780664368dd2fb0e4ef8af1cfde989c6da0a5541a420",
+      "original": "9f7d212f3035de2143a31d50f76038d7274d2fe006a5d1066c396216021de215",
+      "repeat": "9b084e08fd4bbe9736f08ac9babaf38978d92f8bb2a046a85fa3d81fd8d6b6d0",
+      "seconds": 19.782848333998118,
+      "shards": 32,
+      "n": 131072,
+      "terms": 977717
+    },
+    "term_fit": {
+      "code": "96c926bc52d5351b528d184676e22b5744ef79f558d9409cbff5d4775e8ebd14",
+      "reference": "ab69f6bc140cc8c56528780664368dd2fb0e4ef8af1cfde989c6da0a5541a420",
+      "original": "1a9b6d8b37147e9979e72be4e2aa9adbb99f3a36d04cecd767b76e9bc5273cd7",
+      "repeat": "801702019320ee7d46577a45536cabe714230f007df5149b33453e5e595d64fb",
+      "seconds": 17.34669741700054,
+      "exports": {
+        "even": "47db90bd16c94e30f95c12e61b4d10baf1b9e4348848b34430e2a21fe1bf0ad5",
+        "odd": "eaf898c038de764a75d7d13e6a89e4bcfdf53d960961bdb0719408eb76ff25ec",
+        "full": "1199ce05077789ee4e1482c3f6af200b5708d4c2990cbcf17293ac88570128fd"
+      }
+    },
+    "term_build": {
+      "code": "5bb0dc2b43ea19cf55a68b862eb7e3eb4290e3ba6c67b81c5506625bd48cb250",
+      "reference": "0d8b1f7acf732d6c79c30c0db51fde720dae232654ee9959c75e564427ee7703",
+      "original": "367187471e9e0cae9642f83bb72e35d58a27786806fe1a857af5589dffcb5d46",
+      "repeat": "e5c06af4803bc0bd44bf3d4e08f32d67716fa29aec41d2a08677e89e5887223f",
+      "seconds": 14.787476458994206,
+      "exports": {
+        "terms4": "35e1bd65dfd79f5b11d80faa3bc57e86a1fbacae929db3bb9d0c57f8851b7e03",
+        "terms2": "6c75952a8f25bdb79c53bb5755a7bc8e17bd0cb7d89bbbaab958b5f0c0d13785"
+      },
+      "library": "1a471ecf3e411cd476c15e5d4bab31d9f986f15dc2b134363198f3ffadd609a2"
+    },
+    "fastzero_pack": {
+      "code": "be95a8fcde118b601988be4806fd4a68f6a183220f39d8566aa0bf4b2adea814",
+      "reference": "0bfa4759a3922c210f545c52385e47d74dddca0dcd73f2b8c632fec38ba6dd80",
+      "original": "e88a0cedb3d3ecf64a9a08d2c7298691468c49a4d72d07cdb744cb322c3f0399",
+      "repeat": "e88a0cedb3d3ecf64a9a08d2c7298691468c49a4d72d07cdb744cb322c3f0399",
+      "seconds": null,
+      "model": "44759213a808d9d20578ee404c18a47fdade7c8268c6d0a068c8ac7734781fcb"
+    }
+  }
+}

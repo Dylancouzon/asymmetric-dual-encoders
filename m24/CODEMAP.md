@@ -460,3 +460,7 @@ work/m24/zero-preview/query "how does a heat pump work?"
 ```
 
 It emits one JSON array of 1,024 numbers per argument. For repeated requests use the [D19 Python interface](#d19) to keep the encoder warm. Check the preview with `m24/preview.py verify` in the D19 environment. To build it once on a separate checkout, use the same script without arguments after D19. The command refers to absolute paths for Python and FastEmbed. It assumes trusted code and dependencies. Keep the preview private.
+
+### D26
+
+Use `refit.py` in a separate checkout with the U56 thread limits and environment, cached training inputs, lexical parents, original metadata and pinned FastEmbed. It refuses an existing d26.json. The temporary directory contains the new arrays. After checking metadata equality apart from elapsed time, the script links the original metadata for downstream hash checks. The repeat times in [d26.json](d26.json) allow reconstruction of the new metadata hashes from u56.json, u57.json and d19.json.
