@@ -395,3 +395,9 @@ The wrapper uses NumPy and tokenizers. It shares the structure layout in native_
 ### U58
 
 Run `cross_terms.py train` with the U56 environment and inputs, then `cross_terms.py score` in the scoring environment. The training stage checks the U54 inputs and U56 features. It predicts each half with the other half's trees. The scoring stage compares with the native terms2 package and verifies its hit flags. Use `public_eval.py u58` to replay the saved contrasts.
+
+### T1
+
+[Transfer registration](TRANSFER.md) governs the complete comparison. Run `.venv/bin/python m24/transfer_check.py` for synthetic tests. Use `.venv/bin/python m24/transfer.py verify` to replay the paired scores and intervals without opening source data. The latter requires the saved T1 receipts.
+
+To reproduce separately, use the original pinned translation and an empty destination. Use the same FastEmbed and MPS environments described above. Run `transfer_data.py prepare` once to check the nine blobs and export ordered documents. It prints each job hash. Run `transfer_docs.py TASK HASH MACHINE smoke` and then `transfer_docs.py TASK HASH MACHINE run` for each task. Use the MPS interpreter. MACHINE is local or studio. The Studio only needs the Govt document job, the pinned teacher and its three modules, transfer_docs.py and transfer_pins.json. Verify output hashes before moving its matrix and metadata back. The scoring command is `transfer.py run` in the U57 scoring environment. It requires the checked U54 question inventory, four development sources for overlap, and both encoders. Only the replay command is needed for existing receipts.
