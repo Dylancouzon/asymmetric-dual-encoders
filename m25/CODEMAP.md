@@ -33,3 +33,5 @@ For the D pilots run m25/preferences.py 25 smoke, then omit smoke. Run m25/ranki
 Run m25/roster.py continued or preferences before acting on the corresponding pilot receipt. This checks every planned arm and every prediction hash and reconciles paired means. Call roster.reconcile on the three-seed report before relying on it.
 
 Run m25/replay.py smoke to check the unmodified export. Pass C4 to replay the fixed spelling fit and write its private ONNX package. Run m25/edits.py only after successful weight and parity checks.
+
+Run m25/headroom.py with the two authenticated M24 query matrices. Run m25/paired.py headroom continued3 preferences middle to replay paired intervals. Run m25/gates.py with smoke, fit, then score. The scoring command skips execution when no arm passes. The gates use the A probes and never need new document vectors.

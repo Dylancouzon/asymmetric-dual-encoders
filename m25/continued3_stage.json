@@ -1,0 +1,55 @@
+{
+  "input": "e45da192bef57d31172fd5249835634cf8ce2dc81bbfce0b7f2df921dd11d746",
+  "source": "0c12953031f2ca896faf1113793921ade1097934d149321f00950688df6578d5",
+  "arms": {
+    "C4": {
+      "first": "100c89f499af6d8e22e1c58834e433935d523ae5128282501df64a9cd5b09835",
+      "seeds": [
+        25,
+        26,
+        27
+      ],
+      "spelling": [
+        0.016336053609848022,
+        0.01696634292602539,
+        0.01678842306137085
+      ],
+      "refit": true,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C5": {
+      "first": "7c0ffaec4a47176e51484a9b9786a5151cae695e73cab7f16cb4ba99e86ff8e6",
+      "seeds": [
+        25,
+        26,
+        27
+      ],
+      "spelling": [
+        0.017738163471221924,
+        0.017641007900238037,
+        0.01768779754638672
+      ],
+      "refit": true,
+      "conservative_parameters": 34540672,
+      "advance": false
+    },
+    "C7": {
+      "first": "21e8b6a36d39de75dbaee8964ba59cfa01ab2c40f388bf1ad7093f74cab582b6",
+      "seeds": [
+        25,
+        26,
+        27
+      ],
+      "spelling": [
+        0.014507144689559937,
+        0.014335483312606812,
+        0.014558136463165283
+      ],
+      "refit": true,
+      "conservative_parameters": 34540672,
+      "advance": false
+    }
+  },
+  "prior": "31b968ddb7d75f741c9deb6292c0dc12deb74cf0827cf4967b5cb5753d783da2"
+}
