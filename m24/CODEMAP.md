@@ -234,3 +234,7 @@ Build after U30 with the commands below. These create local scratch assets and u
 ## U32
 
 Keep the two U28 float32 mean arrays from the Studio until this check completes. Copy them into work/m24/random_queries, verify their digests, and run control_repeat.py. The compact and union tables share spellings under different row IDs. Some initial quantized probes differ slightly. Use both the updated-row and starting-row transfers. Run verify_changes.py u28 u32.
+
+## U33
+
+Run wide.py prepare and wide_penalty.py in the FastEmbed environment. Transfer only wide.py, wide_job.json, and wide_inputs.npz to the isolated Studio with dict_worker.py and the pinned teacher. Run wide.py worker there. Return wide_out.npy and wide_receipt.json to work/m24/wide. Run wide_scores.py on the laptop and verify_changes.py u33. The means from U28 set the fixed scale. The new input rows come from U16. Run wide.py check for a synthetic check of the centering.
