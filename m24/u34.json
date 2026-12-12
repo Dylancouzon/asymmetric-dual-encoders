@@ -1,0 +1,160 @@
+{
+  "label": "Exploratory. Pointwise intervals. No release test.",
+  "seed": 20261211,
+  "draws": 5000,
+  "scripts": {
+    "probe_scores": "f69821c8f6c031ca6619af8ed81bb942a9508ce9080a0b82bbbbbd9cb9e381b4",
+    "directions": "5483ce9a885944c015a413bb5ba0d90f10bda3b508cffb6e2f0bd7a798959e57",
+    "overlap": "deb3b0914e89d96a7f7bc0e8cf4bbc12167a3dc48442522e9f8e0893783bad8b",
+    "rules": "17809e4a3ca13cea0cfd8f87a7d90459c666729c17ef306a23415c2a9ec658de",
+    "rule_scores": "f6356fb81f424e9bdaec22e15dee755d673ea57f8d063ece292e2c46b7be5c65",
+    "compare": "0c54899f72fff15f78b0f25341b840748018753c4c30923f7498aa76f333a3a1",
+    "screen": "a2b5919d3dfde11cf31f89960b43663bb29a63558f09d0897dbe3e4a0d490b92",
+    "universal": "2125ba963db1c5a622d94b3e900484e8193fb52083123656941e2838ca63eda2",
+    "blocks": "974429c93479b75892bddf5046e0f1c00531b737084461e8d5a152e147e2d817",
+    "prepare": "31c090c6a5afcd409eae1e8083b08f6a42a7c77d28ad77773c62d63a1dadddf0",
+    "forums": "6d9237d362a827d36a2b95ebf62bdf98ec6053488baac410883f9869cb13d348"
+  },
+  "numpy": "2.5.2",
+  "u7": "112123ae7b5eba6de0a0f2b86a2a08f42a2177aa2172843bfa24d530042ed619",
+  "fastembed": "ae76143d202542ac719c7aa908ef513ac14812902be6c22d54064bbb2111ef4b",
+  "training": {
+    "u4": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 5,
+      "any_four": 9,
+      "kept": 8183,
+      "total": 8192,
+      "input": "ec0b41ef1b3c3f8f3f72faa425bc0fb59ec4a15078b517ef851ce856480cf71d"
+    },
+    "u5": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 596,
+      "any_four": 1791,
+      "kept": 6401,
+      "total": 8192,
+      "input": "4bd72c89f60c0f4a0a68adeb4d75de1dfde1db8385c576647816ef56ced3bd35"
+    },
+    "u5b": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 628,
+      "any_four": 1700,
+      "kept": 6492,
+      "total": 8192,
+      "input": "ea1b0d299c56b231e5d83cd810cb909042291d76e814d3ff367993ba1e37be95"
+    },
+    "u5c": {
+      "exact": 0,
+      "bags": 0,
+      "eight": 0,
+      "cross_length_four": 631,
+      "any_four": 1939,
+      "kept": 6253,
+      "total": 8192,
+      "input": "92e8639d54a0303df0b34037bc032598146c3177a0a8d073ad3fb50e541e1cb6"
+    }
+  },
+  "tasks": {
+    "squad": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 48,
+      "ndcg": {
+        "v1": 0.8293651630468214,
+        "u7": 0.8358191706075253,
+        "wp64_rules": 0.8392285709281249,
+        "literal": 0.8385348934537433,
+        "semantic": 0.8382780309139652
+      }
+    },
+    "esci": {
+      "ref": "97b3fde22be26372a564322da87031a64c003b72106d3f459bb838710c115ef6",
+      "groups": 1024,
+      "ndcg": {
+        "v1": 0.7471113753476457,
+        "u7": 0.7460207641338601,
+        "wp64_rules": 0.7549804293926192,
+        "literal": 0.754833101509341,
+        "semantic": 0.7534283474019329
+      }
+    },
+    "physics": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 1039,
+      "ndcg": {
+        "v1": 0.5996596680947146,
+        "u7": 0.6025155524195344,
+        "wp64_rules": 0.6074368051678587,
+        "literal": 0.6068922373315137,
+        "semantic": 0.6074072866993947
+      }
+    },
+    "programmers": {
+      "ref": "6c41646c5d286e6a5a9dbc52756598557173c8eaa6e8bdecc1675c32796b135e",
+      "groups": 876,
+      "ndcg": {
+        "v1": 0.5327370431128645,
+        "u7": 0.5343587902330807,
+        "wp64_rules": 0.5445371359255929,
+        "literal": 0.5461448123403935,
+        "semantic": 0.5440027675874454
+      }
+    }
+  },
+  "fit": {
+    "script": "95464ee1645e8f40984530e9e83f66f572a9a075c03078490d2f757daf5e3095",
+    "u24": "5c5a022bb57615a3b7c2a61e3348eeaba93594b23e5eaf94972a29dff0d908d8",
+    "seed": 20261214,
+    "trees": 32,
+    "depth": 6,
+    "samples": 32768,
+    "penalty": 128,
+    "models": {
+      "literal": {
+        "sha": "dc0c76ed086f581e4fac8f2841969b979b020644ac83a58fa25477a91f46bae1",
+        "bytes": 9182630,
+        "error": 5.843560407070229e-08,
+        "semantic": 0
+      },
+      "semantic": {
+        "sha": "0f91eeae9dd27e7d3242dca99cef50d0214b0388c78c5999b44c872cc48c318e",
+        "bytes": 9182630,
+        "error": 3.571072462579102e-08,
+        "semantic": 423
+      }
+    }
+  },
+  "changes": {
+    "literal minus wp64_rules": [
+      5.5525805198886904e-05,
+      -0.001161460180864047,
+      0.0012673642082127682
+    ],
+    "literal minus v1": [
+      0.00938294875823632,
+      0.006382564544158277,
+      0.01253914014119208
+    ],
+    "semantic minus wp64_rules": [
+      -0.000766627202864469,
+      -0.002119520411547727,
+      0.000548778972284578
+    ],
+    "semantic minus v1": [
+      0.00856079575017296,
+      0.005566226273981608,
+      0.011719237311219814
+    ],
+    "semantic minus literal": [
+      -0.0008221530080633559,
+      -0.0019180849086027068,
+      0.00022463754461735281
+    ]
+  },
+  "paired": "0c96f23ccfb66045658a957e2facc6d22b3f6e85b4bcad6c1b63a471676278d5"
+}
