@@ -93,7 +93,12 @@ def smoke():
 
 def fit(arm,seed):
     t=time.monotonic()
-    assert arm in [f"I{j}" for j in range(1,7)] and seed==25
+    assert arm in [f"I{j}" for j in range(1,7)]
+    if seed!=25:
+        assert arm=="I5" and seed in (26,27)
+        report=read("m25/sources_decision.json")
+        assert report["input"]==sha("m25/sources.json") and report["arms"]["M6"]["refit"]
+        assert read("m25/sources.json")["arms"]["M6"]["macro"][0]>=.002
     torch.manual_seed(seed)
     views,y,d,doc,r=cohort(seed)
     net=Nano().to(DEV)
@@ -138,4 +143,4 @@ if __name__=="__main__":
         from learn import evaluate
         evaluate("multiview",[f"I{i}" for i in range(1,7)],[25])
     else:
-        fit(sys.argv[1],25)
+        fit(sys.argv[1],int(sys.argv[2]) if len(sys.argv)>2 else 25)

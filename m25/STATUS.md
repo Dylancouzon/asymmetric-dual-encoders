@@ -1,6 +1,6 @@
 # M25 status
 
-**Round two in progress, December 12, 2026.** Retain Nano. The [continuation findings](ROUND2_FINDINGS.md) cover repeated denoising losses, ranking objectives, the retained diagnostic and the teacher reference. The clean scale comparison and another quiet timing attempt remain open. See the [continuation](ROUND2.md) and [new log](ROUND2_LOG.md).
+**Round two in progress, December 12, 2026.** Retain Nano. The [continuation findings](ROUND2_FINDINGS.md) cover learning, pooling, the teacher reference, and real serving costs. Check whether the combined model repeats across three training samples. See the [continuation](ROUND2.md) and [new log](ROUND2_LOG.md).
 
 ## First round
 

@@ -1,0 +1,36 @@
+{
+  "source": "e23d944fe6e0b5545787f7dbf4160eb578a9890206b53c1be5cdc1fff51e2831",
+  "input": "8ec62013292d9d77fdccefd26fc262203a961fd75354ea7537eebc34555ab279",
+  "arms": {
+    "M1": {
+      "delta_from_K2": -0.0029257569513572446,
+      "refit": false,
+      "repeat": false
+    },
+    "M3": {
+      "delta_from_K2": -8.311542891784301e-05,
+      "refit": false,
+      "repeat": false
+    },
+    "M4": {
+      "delta_from_K2": 7.73780440188024e-05,
+      "refit": false,
+      "repeat": false
+    },
+    "M2": {
+      "delta_from_K2": 0.00015933892933235605,
+      "refit": false,
+      "repeat": false
+    },
+    "M5": {
+      "delta_from_K2": -0.0018483572801763124,
+      "refit": false,
+      "repeat": false
+    },
+    "M6": {
+      "delta_from_K2": 0.0006135873744598916,
+      "refit": true,
+      "repeat": false
+    }
+  }
+}
